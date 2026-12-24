@@ -4,6 +4,7 @@ const ALBUNS=[
   "id": "laguna-torre",
   "nome": "Sendero Laguna Torre",
   "texto": "El Chaltén, no Parque Nacional Los Glaciares, Argentina.",
+  "pais": "AR",
   "capa": "laguna-torre-06.jpg",
   "foco": "50% 74%",
   "relato": "Sendero Laguna Torre em pleno inverno patagônico.",
@@ -237,6 +238,7 @@ const ALBUNS=[
   "id": "fitz-roy",
   "nome": "Fitz Roy",
   "texto": "El Chaltén, no Parque Nacional Los Glaciares, Argentina.",
+  "pais": "AR",
   "capa": "fitz-roy-26.jpg",
   "foco": "50% 40%",
   "relato": "Fitz Roy, um amanhecer frio, silencioso e emocionante.",
@@ -482,6 +484,7 @@ const ALBUNS=[
   "id": "antigua",
   "nome": "Antigua Guatemala",
   "texto": "Sacatepéquez, Guatemala.",
+  "pais": "GT",
   "capa": "antigua-01.jpg",
   "foco": "50% 72%",
   "abertura": [
@@ -532,6 +535,7 @@ const ALBUNS=[
   "id": "yaxha",
   "nome": "Yaxhá",
   "texto": "Cidade maia em Petén, Guatemala.",
+  "pais": "GT",
   "capa": "yaxha-01.jpg",
   "foco": "12% 50%",
   "abertura": [
@@ -656,6 +660,7 @@ const ALBUNS=[
   "id": "tikal",
   "nome": "Cidade Maia de Tikal",
   "texto": "Petén, Guatemala.",
+  "pais": "GT",
   "capa": "tikal-01.jpg",
   "foco": "50% 70%",
   "abertura": [
@@ -884,6 +889,7 @@ const ALBUNS=[
   "id": "ushuaia",
   "nome": "Ushuaia, o fim do mundo",
   "texto": "Terra do Fogo, Argentina.",
+  "pais": "AR",
   "capa": "ushuaia-07.jpg",
   "foco": "50% 40%",
   "abertura": [
@@ -980,6 +986,7 @@ const ALBUNS=[
   "id": "tierra-del-fuego",
   "nome": "Parque Nacional Tierra del Fuego",
   "texto": "Perto de Ushuaia, na Terra do Fogo, Argentina.",
+  "pais": "AR",
   "capa": "tierra-del-fuego-07.jpg",
   "foco": "50% 72%",
   "abertura": [
@@ -1136,6 +1143,7 @@ const ALBUNS=[
   "id": "intipunku",
   "nome": "Intipunku, a Porta do Sol",
   "texto": "Ollantaytambo, região de Cusco, Peru.",
+  "pais": "PE",
   "capa": "intipunku-3.jpg",
   "foco": "50% 35%",
   "relato": "Minha experiência acampando sozinho nesse lugar foi incrível. É um lugar único no mundo, diferente de acordar em qualquer outro: abrir a barraca pela manhã e ter de frente uma construção emblemática, por sua localização na crista de um cerro, de frente para o Nevado Verónica, imponente, soprando seu ar gelado.",
@@ -1222,6 +1230,7 @@ const ALBUNS=[
   "id": "vale-sagrado",
   "nome": "Rota pelo alto Vale Sagrado dos Incas",
   "texto": "Região de Cusco, Peru.",
+  "pais": "PE",
   "capa": "vale-sagrado-08.jpg",
   "foco": "50% 45%",
   "fotos": [
@@ -1555,6 +1564,7 @@ const ALBUNS=[
   "id": "huayhuash",
   "nome": "Circuito de Huayhuash",
   "texto": "Cordilheira Huayhuash, Peru.",
+  "pais": "PE",
   "capa": "huayhuash-06.jpg",
   "foco": "50% 45%",
   "relato": "O circuito de trekking de Huayhuash é um daqueles lugares onde as fotos falam por si: o trekking mais lindo do mundo.",
@@ -1796,6 +1806,7 @@ const ALBUNS=[
   "id": "quatro-lagunas",
   "nome": "Circuito 4 Lagunas",
   "texto": "Huaraz, no Parque Nacional Huascarán, Peru. Também conhecido como Sendero Paso del Zorro.",
+  "pais": "PE",
   "capa": "quatro-lagunas-06.jpg",
   "foco": "50% 62%",
   "relato": "Escolher esse roteiro foi um acaso do destino. Na noite anterior, no hostel onde estava hospedado, conheci um grupo de franceses que ia fazer esse percurso e fui convidado para somar passos. Uma subida interminável por rochas enormes, somada aos quase 5 mil metros de altitude, resultou em um grande esforço físico, recompensado com a incrível vista de duas lagunas de cores distintas, alimentadas pelo glaciar do Nevado Vallunaraju. Depois veio a descida por um vale incrível, e fui contemplado com um pôr do sol de cinema.",
@@ -1925,6 +1936,7 @@ const ALBUNS=[
   "id": "palcacocha",
   "nome": "Laguna Palcacocha",
   "texto": "Parque Nacional Huascarán, Peru.",
+  "pais": "PE",
   "capa": "palcacocha-4.jpg",
   "fotos": [
    {
