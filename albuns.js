@@ -100,8 +100,8 @@ const ALBUNS=[
   "id": "tierra-del-fuego",
   "nome": "Parque Nacional Tierra del Fuego",
   "texto": "Perto de Ushuaia, na Terra do Fogo, Argentina.",
-  "capa": "tierra-del-fuego-01.jpg",
-  "foco": "50% 50%",
+  "capa": "tierra-del-fuego-07.jpg",
+  "foco": "50% 72%",
   "abertura": [
    "A entrada do parque fica a 12 quilômetros do centro de Ushuaia. Ele foi criado em 1960 e tem 68.909 hectares, que vão das montanhas até a costa do Canal Beagle.",
    "A Senda Costera, a trilha da costa, começa na Ensenada Zaratiegui, ao lado do correio do fim do mundo. São 8 quilômetros, cerca de 4 horas de caminhada, com dificuldade média.",
@@ -130,6 +130,12 @@ const ALBUNS=[
     "altura": 2016
    },
    {
+    "arquivo": "tierra-del-fuego-11.jpg",
+    "legenda": "A barraca coberta de gelo ao pé da montanha",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
     "arquivo": "tierra-del-fuego-05.jpg",
     "legenda": "Cavalos na estrada de pedras",
     "largura": 1512,
@@ -144,12 +150,6 @@ const ALBUNS=[
    {
     "arquivo": "tierra-del-fuego-08.jpg",
     "legenda": "Pasto aberto entre as montanhas",
-    "largura": 1512,
-    "altura": 2016
-   },
-   {
-    "arquivo": "tierra-del-fuego-11.jpg",
-    "legenda": "A barraca montada ao pé da montanha",
     "largura": 1512,
     "altura": 2016
    },
