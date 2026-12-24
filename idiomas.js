@@ -396,7 +396,20 @@ const TRADUCOES={
     "huayhuash-13.jpg": "Glacier, stone wall and thatched house",
     "huayhuash-14.jpg": "Houses at the foot of the mountain",
     "huayhuash-15.jpg": "Mud-brick house beside the path",
-    "huayhuash-16.jpg": "Lake and mountains under the clouds"
+    "huayhuash-16.jpg": "Lake and mountains under the clouds",
+    "huayhuash-17.jpg": "Laguna Carhuacocha under a stormy sky",
+    "huayhuash-18.jpg": "Yerupajá, on the left, and Yerupajá Chico reflected in the lake",
+    "huayhuash-19.jpg": "Mountains and clouds mirrored in the water",
+    "huayhuash-20.jpg": "Golden grass growing in the clear water",
+    "huayhuash-21.jpg": "The shore of Carhuacocha, with the snowy peaks in the background",
+    "huayhuash-22.jpg": "The trail follows the edge of the lake",
+    "huayhuash-23.jpg": "The path between the hillside and the water",
+    "huayhuash-24.jpg": "Yerupajá, Yerupajá Chico and Jirishanca, from left to right",
+    "huayhuash-25.jpg": "The green water of the lake at the foot of the range",
+    "huayhuash-26.jpg": "The narrow trail on the hillside, above the lake",
+    "huayhuash-27.jpg": "The snowy tip of Jirishanca among the clouds",
+    "huayhuash-28.jpg": "The lake looking the other way, far from the snowy peaks",
+    "huayhuash-29.jpg": "The open valley in front of the Cordillera Huayhuash"
    }
   },
   "quatro-lagunas": {
@@ -843,7 +856,20 @@ const TRADUCOES={
     "huayhuash-13.jpg": "Glaciar, muro de piedra y casa de paja",
     "huayhuash-14.jpg": "Casas al pie de la montaña",
     "huayhuash-15.jpg": "Casa de barro a la orilla del camino",
-    "huayhuash-16.jpg": "Laguna y montañas bajo las nubes"
+    "huayhuash-16.jpg": "Laguna y montañas bajo las nubes",
+    "huayhuash-17.jpg": "La Laguna Carhuacocha con el cielo cerrado",
+    "huayhuash-18.jpg": "El Yerupajá, a la izquierda, y el Yerupajá Chico reflejados en la laguna",
+    "huayhuash-19.jpg": "Las montañas y las nubes en el espejo del agua",
+    "huayhuash-20.jpg": "Pasto dorado dentro del agua transparente",
+    "huayhuash-21.jpg": "La orilla de la Carhuacocha, con los picos nevados al fondo",
+    "huayhuash-22.jpg": "El sendero acompaña la orilla de la laguna",
+    "huayhuash-23.jpg": "El camino entre la ladera y el agua",
+    "huayhuash-24.jpg": "Yerupajá, Yerupajá Chico y Jirishanca, de izquierda a derecha",
+    "huayhuash-25.jpg": "El agua verde de la laguna a los pies de la cordillera",
+    "huayhuash-26.jpg": "El sendero estrecho en la ladera, sobre la laguna",
+    "huayhuash-27.jpg": "La punta nevada del Jirishanca entre las nubes",
+    "huayhuash-28.jpg": "La laguna vista hacia el otro lado, lejos de los picos nevados",
+    "huayhuash-29.jpg": "El valle abierto frente a la Cordillera Huayhuash"
    }
   },
   "quatro-lagunas": {

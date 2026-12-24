@@ -1641,6 +1641,85 @@ const ALBUNS=[
     "legenda": "Laguna e montanhas sob as nuvens",
     "largura": 2016,
     "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-17.jpg",
+    "legenda": "A Laguna Carhuacocha com o tempo fechado",
+    "largura": 2576,
+    "altura": 1449
+   },
+   {
+    "arquivo": "huayhuash-18.jpg",
+    "legenda": "O Yerupajá, à esquerda, e o Yerupajá Chico refletidos na laguna",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-19.jpg",
+    "legenda": "As montanhas e as nuvens no espelho da água",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-20.jpg",
+    "legenda": "Capim dourado dentro da água transparente",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-21.jpg",
+    "legenda": "A margem da Carhuacocha, com os picos nevados ao fundo",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-22.jpg",
+    "legenda": "A trilha acompanha a beira da laguna",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-23.jpg",
+    "legenda": "O caminho entre a encosta e a água",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-24.jpg",
+    "legenda": "Yerupajá, Yerupajá Chico e Jirishanca, da esquerda para a direita",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-25.jpg",
+    "legenda": "A água verde da laguna aos pés da cordilheira",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-26.jpg",
+    "legenda": "A trilha estreita na encosta, acima da laguna",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-27.jpg",
+    "legenda": "A ponta nevada do Jirishanca entre as nuvens",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-28.jpg",
+    "legenda": "A laguna vista para o outro lado, longe dos picos nevados",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-29.jpg",
+    "legenda": "O vale aberto diante da Cordilheira Huayhuash",
+    "largura": 2576,
+    "altura": 1122,
+    "destaque": true
    }
   ]
  },

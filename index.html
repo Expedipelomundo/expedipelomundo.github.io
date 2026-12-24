@@ -109,11 +109,13 @@ const galeria=()=>{
   if(!at)return;const W=$('fotos').clientWidth,alvo=W<600?250:380,h=f=>W/f.reduce((s,j)=>s+R(j),0),R=j=>at.fotos[j].largura/at.fotos[j].altura;
   if(!W)return;
   const F=[];let f=[];
+  // Sobra pequena entra na fileira de cima, para não deixar buraco.
+  const fecha=()=>{if(!f.length)return;const u=F.at(-1);if(u&&h(f)>alvo*1.6&&!at.fotos[u[0]].destaque)u.push(...f);else F.push(f);f=[]};
   at.fotos.forEach((x,j)=>{
-    if(x.destaque){if(f.length)F.push(f);F.push([j]);f=[];return}
+    if(x.destaque){fecha();F.push([j]);return}
     if(f.length&&Math.abs(h(f)-alvo)<=Math.abs(h([...f,j])-alvo)){F.push(f);f=[]}
     f.push(j)});
-  if(f.length){const u=F.at(-1);if(u&&h(f)>alvo*1.6&&!at.fotos[u[0]].destaque)u.push(...f);else F.push(f)}
+  fecha();
   const nova=at.id+JSON.stringify(F);if(nova==forma)return;forma=nova;
   $('fotos').innerHTML=F.map(f=>`<div class="fila">${f.map(j=>{const x=at.fotos[j];return`<button data-j="${j}" style="--r:${R(j)}" aria-label="${U.abrir}: ${E(x.legenda)}"><img src="mini/${E(x.arquivo)}" alt="${E(x.legenda)}" loading="lazy"></button>`}).join('')}</div>`).join('');
 };
