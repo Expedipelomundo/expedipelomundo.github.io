@@ -4,8 +4,8 @@ const ALBUNS=[
   "id": "fitz-roy",
   "nome": "Fitz Roy",
   "texto": "El Chaltén, no Parque Nacional Los Glaciares, Argentina.",
-  "capa": "fitz-roy-03.jpg",
-  "foco": "50% 35%",
+  "capa": "fitz-roy-26.jpg",
+  "foco": "50% 40%",
   "relato": "Fitz Roy, um amanhecer frio, silencioso e emocionante.",
   "abertura": [
    "O Fitz Roy tem 3.405 metros de altitude e fica na Patagônia, na fronteira entre a Argentina e o Chile. Ao pé dele está a vila de El Chaltén.",
@@ -180,6 +180,66 @@ const ALBUNS=[
    {
     "arquivo": "fitz-roy-25.jpg",
     "legenda": "O Fitz Roy visto de longe, entre as nuvens",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-26.jpg",
+    "legenda": "Um passarinho pousado no tripé, com o Fitz Roy ao fundo",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-27.jpg",
+    "legenda": "Um carancho-de-garganta-branca na neve, com o Fitz Roy ao fundo",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "fitz-roy-28.jpg",
+    "legenda": "O carancho em frente à Aguja Poincenot e ao Fitz Roy",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-29.jpg",
+    "legenda": "O carancho visto mais de perto, sob o céu azul",
+    "largura": 1539,
+    "altura": 1539
+   },
+   {
+    "arquivo": "fitz-roy-30.jpg",
+    "legenda": "O carancho parado sobre a pedra",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-31.jpg",
+    "legenda": "O carancho observa as montanhas",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-32.jpg",
+    "legenda": "O bosque sem folhas e o Fitz Roy com neve",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-33.jpg",
+    "legenda": "O vale no inverno, com o Fitz Roy ao fundo",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "fitz-roy-34.jpg",
+    "legenda": "A mochila na neve, com o Fitz Roy no horizonte",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "fitz-roy-35.jpg",
+    "legenda": "O pôr do sol, com o Cerro Torre, a agulha fina no centro, e o Fitz Roy à direita",
     "largura": 2016,
     "altura": 1512
    }

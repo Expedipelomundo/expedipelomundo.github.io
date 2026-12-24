@@ -42,7 +42,17 @@ const TRADUCOES={
     "fitz-roy-22.jpg": "Blue sky over Fitz Roy and wind-carved snow",
     "fitz-roy-23.jpg": "The trail sign points the way to Laguna de los Tres",
     "fitz-roy-24.jpg": "Laguna Capri frozen at the end of the day, with Fitz Roy in the background",
-    "fitz-roy-25.jpg": "Fitz Roy seen from afar, among the clouds"
+    "fitz-roy-25.jpg": "Fitz Roy seen from afar, among the clouds",
+    "fitz-roy-26.jpg": "A small bird perched on the tripod, with Fitz Roy in the background",
+    "fitz-roy-27.jpg": "A white-throated caracara on the snow, with Fitz Roy in the background",
+    "fitz-roy-28.jpg": "The caracara in front of Aguja Poincenot and Fitz Roy",
+    "fitz-roy-29.jpg": "A closer view of the caracara, under a blue sky",
+    "fitz-roy-30.jpg": "The caracara standing on the rock",
+    "fitz-roy-31.jpg": "The caracara looks out over the mountains",
+    "fitz-roy-32.jpg": "The leafless forest and snowy Fitz Roy",
+    "fitz-roy-33.jpg": "The valley in winter, with Fitz Roy in the background",
+    "fitz-roy-34.jpg": "The backpack in the snow, with Fitz Roy on the horizon",
+    "fitz-roy-35.jpg": "Sunset, with Cerro Torre, the thin needle in the center, and Fitz Roy on the right"
    }
   },
   "antigua": {
@@ -426,7 +436,17 @@ const TRADUCOES={
     "fitz-roy-22.jpg": "El cielo azul sobre el Fitz Roy y la nieve marcada por el viento",
     "fitz-roy-23.jpg": "El cartel del sendero indica el camino a la Laguna de los Tres",
     "fitz-roy-24.jpg": "La Laguna Capri congelada al final del día, con el Fitz Roy al fondo",
-    "fitz-roy-25.jpg": "El Fitz Roy visto de lejos, entre las nubes"
+    "fitz-roy-25.jpg": "El Fitz Roy visto de lejos, entre las nubes",
+    "fitz-roy-26.jpg": "Un pajarito posado en el trípode, con el Fitz Roy al fondo",
+    "fitz-roy-27.jpg": "Un matamico blanco en la nieve, con el Fitz Roy al fondo",
+    "fitz-roy-28.jpg": "El matamico frente a la Aguja Poincenot y el Fitz Roy",
+    "fitz-roy-29.jpg": "El matamico visto más de cerca, bajo el cielo azul",
+    "fitz-roy-30.jpg": "El matamico quieto sobre la piedra",
+    "fitz-roy-31.jpg": "El matamico observa las montañas",
+    "fitz-roy-32.jpg": "El bosque sin hojas y el Fitz Roy con nieve",
+    "fitz-roy-33.jpg": "El valle en invierno, con el Fitz Roy al fondo",
+    "fitz-roy-34.jpg": "La mochila en la nieve, con el Fitz Roy en el horizonte",
+    "fitz-roy-35.jpg": "La puesta de sol, con el Cerro Torre, la aguja fina en el centro, y el Fitz Roy a la derecha"
    }
   },
   "antigua": {
