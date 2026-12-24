@@ -4,8 +4,8 @@ const ALBUNS=[
   "id": "laguna-torre",
   "nome": "Sendero Laguna Torre",
   "texto": "El Chaltén, no Parque Nacional Los Glaciares, Argentina.",
-  "capa": "laguna-torre-19.jpg",
-  "foco": "50% 39%",
+  "capa": "laguna-torre-06.jpg",
+  "foco": "50% 74%",
   "relato": "Sendero Laguna Torre em pleno inverno patagônico.",
   "abertura": [
    "A trilha sai de El Chaltén e tem 9 quilômetros só de ida, quase sempre com subidas suaves. Ela acompanha o vale do rio Fitz Roy até o lugar onde ele nasce, a Laguna Torre.",
