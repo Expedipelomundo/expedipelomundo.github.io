@@ -104,10 +104,15 @@ const ALBUNS=[
   "foco": "50% 50%",
   "abertura": [
    "A entrada do parque fica a 12 quilômetros do centro de Ushuaia. Ele foi criado em 1960 e tem 68.909 hectares, que vão das montanhas até a costa do Canal Beagle.",
-   "Segundo a administração do parque, este é o único lugar da Argentina onde a floresta andino-patagônica chega ao mar. As árvores mais comuns são a lenga e o guindo, e mais de cem espécies de aves vivem ali.",
-   "É também o fim da Ruta 3, a estrada que sai de Buenos Aires e termina dentro do parque, na Baía Lapataia."
+   "A Senda Costera, a trilha da costa, começa na Ensenada Zaratiegui, ao lado do correio do fim do mundo. São 8 quilômetros, cerca de 4 horas de caminhada, com dificuldade média.",
+   "Os primeiros humanos chegaram à Terra do Fogo há cerca de 10.200 anos. O nível do mar era bem mais baixo, e a ilha ainda estava ligada ao continente. Os povos que viveram na costa comiam sobretudo lobos-marinhos, aves e peixes, e também caçavam guanacos.",
+   "Segundo a administração do parque, este é o único lugar da Argentina onde a floresta andino-patagônica chega ao mar. As árvores mais comuns são a lenga e o guindo, e o parque tem mais de cem espécies de aves.",
+   "Na Baía Lapataia termina a Ruta 3. A placa marca 3.079 quilômetros até Buenos Aires e 17.848 até o Alasca."
   ],
   "fontes": [
+   {
+    "nome": "Placas e painéis do parque"
+   },
    {
     "nome": "Parques Nacionais da Argentina, informação ao visitante",
     "url": "https://argentina.gob.ar/sites/default/files/2019/03/1_informacion_al_visitante_pntdf_23-05-24_espanol.pdf"
@@ -115,13 +120,81 @@ const ALBUNS=[
    {
     "nome": "Parques Nacionais da Argentina, trilhas do parque",
     "url": "https://www.argentina.gob.ar/node/306441"
-   },
-   {
-    "nome": "Wikipédia em espanhol",
-    "url": "https://es.wikipedia.org/wiki/Parque_nacional_Tierra_del_Fuego"
    }
   ],
   "fotos": [
+   {
+    "arquivo": "tierra-del-fuego-09.jpg",
+    "legenda": "O rio ao pé da montanha nevada",
+    "largura": 2371,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tierra-del-fuego-05.jpg",
+    "legenda": "Cavalos na estrada de pedras",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tierra-del-fuego-07.jpg",
+    "legenda": "Um cavalo malhado na luz do fim de tarde",
+    "largura": 1080,
+    "altura": 1628
+   },
+   {
+    "arquivo": "tierra-del-fuego-08.jpg",
+    "legenda": "Pasto aberto entre as montanhas",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tierra-del-fuego-11.jpg",
+    "legenda": "A barraca montada ao pé da montanha",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tierra-del-fuego-10.jpg",
+    "legenda": "Água coberta de gelo diante da montanha",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tierra-del-fuego-06.jpg",
+    "legenda": "Um pica-pau de cabeça vermelha no tronco seco",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tierra-del-fuego-13.jpg",
+    "legenda": "O correio do fim do mundo, na Ensenada Zaratiegui",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tierra-del-fuego-12.jpg",
+    "legenda": "Distâncias a partir do correio do fim do mundo",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tierra-del-fuego-14.jpg",
+    "legenda": "Painel sobre os primeiros humanos na Terra do Fogo. Ilustração de Nita Hidalgo",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tierra-del-fuego-15.jpg",
+    "legenda": "O começo da Senda Costera",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tierra-del-fuego-16.jpg",
+    "legenda": "Painel sobre a alimentação dos povos originários. Ilustração de Nita Hidalgo",
+    "largura": 2016,
+    "altura": 1512
+   },
    {
     "arquivo": "tierra-del-fuego-01.jpg",
     "legenda": "Uma enseada de água verde, à beira da floresta",
@@ -135,10 +208,22 @@ const ALBUNS=[
     "altura": 1512
    },
    {
+    "arquivo": "tierra-del-fuego-17.jpg",
+    "legenda": "Pedras cobertas de líquen e água transparente",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
     "arquivo": "tierra-del-fuego-03.jpg",
     "legenda": "Praia de pedrinhas à beira da água",
     "largura": 2016,
     "altura": 1512
+   },
+   {
+    "arquivo": "tierra-del-fuego-21.jpg",
+    "legenda": "Pedras e mar azul, com as montanhas ao longe",
+    "largura": 1512,
+    "altura": 2016
    },
    {
     "arquivo": "tierra-del-fuego-04.jpg",
@@ -147,14 +232,20 @@ const ALBUNS=[
     "altura": 2016
    },
    {
-    "arquivo": "tierra-del-fuego-06.jpg",
-    "legenda": "Um pica-pau de cabeça vermelha no tronco seco",
-    "largura": 1512,
+    "arquivo": "tierra-del-fuego-18.jpg",
+    "legenda": "Dois patos-vapor na chuva",
+    "largura": 1483,
     "altura": 2016
    },
    {
-    "arquivo": "tierra-del-fuego-05.jpg",
-    "legenda": "Cavalos na estrada de pedras",
+    "arquivo": "tierra-del-fuego-19.jpg",
+    "legenda": "Fim de tarde sobre a água",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "tierra-del-fuego-20.jpg",
+    "legenda": "Baía Lapataia, onde termina a Ruta 3",
     "largura": 1512,
     "altura": 2016
    }
