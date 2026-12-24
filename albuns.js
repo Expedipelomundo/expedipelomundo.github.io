@@ -11,6 +11,7 @@ const ALBUNS=[
    "O Salar de Uyuni fica no sudoeste da Bolívia, a cerca de 3.650 metros de altitude. É o maior deserto de sal do mundo, com mais de 10.000 quilômetros quadrados.",
    "Lagos muito antigos cobriam a região. Quando secaram, deixaram no lugar uma crosta de sal. Depois da chuva, uma camada fina de água transforma tudo em um grande espelho.",
    "Os desenhos no chão são comuns em desertos de sal. Um estudo de 2023 explica que a água salgada circula embaixo da crosta, e o sal se acumula mais nas bordas de cada figura.",
+   "No meio do salar fica a Isla Incahuasi, a “casa do inca”, com cerca de 24 hectares. Ela é o topo de um vulcão antigo, que ficou debaixo d’água quando um grande lago cobria a região. Os cactos gigantes da ilha crescem cerca de 1 centímetro por ano e podem chegar a 12 metros. O mirante fica a 3.742 metros de altitude.",
    "O monumento Dakar foi feito com blocos de sal em 2014, quando o rali passou pela Bolívia pela primeira vez. Ao lado dele ficam as bandeiras, muitas deixadas por visitantes.",
    "A 3 quilômetros da cidade de Uyuni fica o Cemitério de Trens, com locomotivas abandonadas desde a crise da mineração, nos anos 1940. As esculturas de metal aparecem perto dos trens. Um grupo de artistas de Uyuni, o Metal Art Uyuni, faz esse tipo de peça com sucata recolhida na região."
   ],
@@ -18,6 +19,10 @@ const ALBUNS=[
    {
     "nome": "Wikipédia em inglês",
     "url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+   },
+   {
+    "nome": "Wikipédia, Isla Incahuasi",
+    "url": "https://en.wikipedia.org/wiki/Isla_Incahuasi"
    },
    {
     "nome": "Science News",
@@ -86,6 +91,84 @@ const ALBUNS=[
     "legenda": "Os desenhos do sal vão até o horizonte",
     "largura": 1512,
     "altura": 2016
+   },
+   {
+    "arquivo": "uyuni-10.jpg",
+    "legenda": "Cactos gigantes na Isla Incahuasi, no meio do salar",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "uyuni-11.jpg",
+    "legenda": "A encosta coberta de cactos e, lá embaixo, os carros parados no sal",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "uyuni-12.jpg",
+    "legenda": "Os espinhos de um cacto jovem, vistos de cima",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "uyuni-13.jpg",
+    "legenda": "O salar visto do alto da ilha",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "uyuni-14.jpg",
+    "legenda": "A ponta da ilha, o branco do sal e as montanhas ao longe",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "uyuni-15.jpg",
+    "legenda": "Duas pessoas no alto da rocha, diante da imensidão do salar",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "uyuni-16.jpg",
+    "legenda": "Um cacto de vários braços entre as pedras da ilha",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "uyuni-17.jpg",
+    "legenda": "Os espinhos dourados contra a luz",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "uyuni-18.jpg",
+    "legenda": "Um cacto com a ponta aberta em leque",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "uyuni-19.jpg",
+    "legenda": "Onde a ilha encontra o sal",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "uyuni-20.jpg",
+    "legenda": "Lhamas com filhotes no altiplano",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "uyuni-21.jpg",
+    "legenda": "Casas e muros de pedra ao pé das rochas",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "uyuni-22.jpg",
+    "legenda": "Casas de pedra com teto de palha",
+    "largura": 2016,
+    "altura": 1512
    }
   ]
  },

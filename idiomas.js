@@ -7,11 +7,13 @@ const TRADUCOES={
     "The Salar de Uyuni is in southwestern Bolivia, at about 3,650 meters above sea level. It is the largest salt flat in the world, covering more than 10,000 square kilometers.",
     "Ancient lakes once covered the region. When they dried up, they left a crust of salt behind. After rain, a thin layer of water turns it all into a huge mirror.",
     "The patterns on the ground are common in salt flats. A 2023 study explains that salty water circulates beneath the crust, and salt builds up faster along the edges of each shape.",
+    "In the middle of the salt flat is Isla Incahuasi, the “house of the Inca”, covering about 24 hectares. It is the top of an ancient volcano that was underwater when a great lake covered the region. The island’s giant cacti grow about 1 centimeter a year and can reach 12 meters. The viewpoint is 3,742 meters above sea level.",
     "The Dakar monument was built from blocks of salt in 2014, when the rally came through Bolivia for the first time. Next to it are the flags, many of them left by visitors.",
     "The Train Cemetery is 3 kilometers from the town of Uyuni, with locomotives abandoned since the mining collapse of the 1940s. The metal sculptures stand near the trains. A group of artists from Uyuni, Metal Art Uyuni, makes pieces like these from scrap collected in the area."
    ],
    "fontes": [
     "Wikipedia in English",
+    "Wikipedia, Isla Incahuasi",
     "Science News",
     "Huillca Expedition",
     "eju.tv"
@@ -25,7 +27,20 @@ const TRADUCOES={
     "uyuni-06.jpg": "An old truck outside a guesthouse",
     "uyuni-07.jpg": "The salt monument to the Dakar Rally, on the Salar de Uyuni",
     "uyuni-08.jpg": "Flags of many countries in the wind, including Brazil’s",
-    "uyuni-09.jpg": "The patterns in the salt stretch to the horizon"
+    "uyuni-09.jpg": "The patterns in the salt stretch to the horizon",
+    "uyuni-10.jpg": "Giant cacti on Isla Incahuasi, in the middle of the salt flat",
+    "uyuni-11.jpg": "The hillside covered in cacti and, down below, cars parked on the salt",
+    "uyuni-12.jpg": "The spines of a young cactus, seen from above",
+    "uyuni-13.jpg": "The salt flat seen from the top of the island",
+    "uyuni-14.jpg": "The tip of the island, the white salt and mountains in the distance",
+    "uyuni-15.jpg": "Two people on top of the rock, facing the vastness of the salt flat",
+    "uyuni-16.jpg": "A cactus with several arms among the rocks of the island",
+    "uyuni-17.jpg": "Golden spines against the light",
+    "uyuni-18.jpg": "A cactus with its top fanned out",
+    "uyuni-19.jpg": "Where the island meets the salt",
+    "uyuni-20.jpg": "Llamas with their young on the Altiplano",
+    "uyuni-21.jpg": "Stone houses and walls at the foot of the rocks",
+    "uyuni-22.jpg": "Stone houses with thatched roofs"
    }
   },
   "laguna-torre": {
@@ -515,11 +530,13 @@ const TRADUCOES={
     "El Salar de Uyuni está en el suroeste de Bolivia, a unos 3.650 metros de altitud. Es el desierto de sal más grande del mundo, con más de 10.000 kilómetros cuadrados.",
     "Lagos muy antiguos cubrían la región. Cuando se secaron, dejaron en su lugar una costra de sal. Después de la lluvia, una capa fina de agua lo convierte todo en un gran espejo.",
     "Los dibujos en el suelo son comunes en los desiertos de sal. Un estudio de 2023 explica que el agua salada circula debajo de la costra, y la sal se acumula más en los bordes de cada figura.",
+    "En medio del salar está la Isla Incahuasi, la “casa del inca”, con unas 24 hectáreas. Es la cima de un volcán antiguo, que quedó bajo el agua cuando un gran lago cubría la región. Los cactus gigantes de la isla crecen cerca de 1 centímetro por año y pueden llegar a 12 metros. El mirador está a 3.742 metros de altitud.",
     "El monumento Dakar se hizo con bloques de sal en 2014, cuando el rally pasó por Bolivia por primera vez. A su lado están las banderas, muchas dejadas por visitantes.",
     "A 3 kilómetros de la ciudad de Uyuni está el Cementerio de Trenes, con locomotoras abandonadas desde la crisis de la minería, en los años 1940. Las esculturas de metal aparecen cerca de los trenes. Un grupo de artistas de Uyuni, Metal Art Uyuni, hace este tipo de piezas con chatarra recogida en la región."
    ],
    "fontes": [
     "Wikipedia en inglés",
+    "Wikipedia, Isla Incahuasi",
     "Science News",
     "Huillca Expedition",
     "eju.tv"
@@ -533,7 +550,20 @@ const TRADUCOES={
     "uyuni-06.jpg": "Un camión antiguo en la puerta de un alojamiento",
     "uyuni-07.jpg": "El monumento de sal del rally Dakar, en el Salar de Uyuni",
     "uyuni-08.jpg": "Banderas de varios países al viento, entre ellas la de Brasil",
-    "uyuni-09.jpg": "Los dibujos de la sal llegan hasta el horizonte"
+    "uyuni-09.jpg": "Los dibujos de la sal llegan hasta el horizonte",
+    "uyuni-10.jpg": "Cactus gigantes en la Isla Incahuasi, en medio del salar",
+    "uyuni-11.jpg": "La ladera cubierta de cactus y, abajo, los autos estacionados en la sal",
+    "uyuni-12.jpg": "Las espinas de un cactus joven, vistas desde arriba",
+    "uyuni-13.jpg": "El salar visto desde lo alto de la isla",
+    "uyuni-14.jpg": "La punta de la isla, el blanco de la sal y las montañas a lo lejos",
+    "uyuni-15.jpg": "Dos personas en lo alto de la roca, ante la inmensidad del salar",
+    "uyuni-16.jpg": "Un cactus de varios brazos entre las piedras de la isla",
+    "uyuni-17.jpg": "Las espinas doradas a contraluz",
+    "uyuni-18.jpg": "Un cactus con la punta abierta en abanico",
+    "uyuni-19.jpg": "Donde la isla se encuentra con la sal",
+    "uyuni-20.jpg": "Llamas con sus crías en el Altiplano",
+    "uyuni-21.jpg": "Casas y muros de piedra al pie de las rocas",
+    "uyuni-22.jpg": "Casas de piedra con techo de paja"
    }
   },
   "laguna-torre": {
