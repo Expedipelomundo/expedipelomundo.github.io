@@ -47,7 +47,8 @@ const ALBUNS=[
     "largura": 1512,
     "altura": 2016
    }
-  ]
+  ],
+  "relato": "Uma cidade aos pés de vulcões imponentes."
  },
  {
   "id": "yaxha",
