@@ -40,7 +40,17 @@ const TRADUCOES={
     "laguna-torre-20.jpg": "Glaciar Grande reaches the laguna, covered in pieces of ice",
     "laguna-torre-21.jpg": "Ice that breaks off from Glaciar Grande floats on the laguna",
     "laguna-torre-22.jpg": "Clouds cover the top of Cerro Torre",
-    "laguna-torre-23.jpg": "The crevasses of Glaciar Grande, above the laguna"
+    "laguna-torre-23.jpg": "The crevasses of Glaciar Grande, above the laguna",
+    "laguna-torre-24.jpg": "A white-throated caracara, on the left, facing Cerro Torre among the clouds",
+    "laguna-torre-25.jpg": "The caracara in the snow, at the edge of the laguna",
+    "laguna-torre-26.jpg": "The caracara on top of a rock, under the clouds",
+    "laguna-torre-27.jpg": "Log steps covered in snow on the trail",
+    "laguna-torre-28.jpg": "The valley between Cerro Solo and the clouds over Cerro Torre",
+    "laguna-torre-29.jpg": "Wind-stretched clouds over the valley",
+    "laguna-torre-30.jpg": "The sign at the Cerro Torre viewpoint",
+    "laguna-torre-31.jpg": "A male Magellanic woodpecker, with its all-red head",
+    "laguna-torre-32.jpg": "The woodpecker on the trunk, showing its red crest",
+    "laguna-torre-33.jpg": "The woodpecker in the forest, with snow on the ground"
    }
   },
   "fitz-roy": {
@@ -477,7 +487,17 @@ const TRADUCOES={
     "laguna-torre-20.jpg": "El Glaciar Grande llega a la laguna, cubierta de trozos de hielo",
     "laguna-torre-21.jpg": "El hielo que se desprende del Glaciar Grande flota en la laguna",
     "laguna-torre-22.jpg": "Las nubes cubren la cima del Cerro Torre",
-    "laguna-torre-23.jpg": "Las grietas del Glaciar Grande, sobre la laguna"
+    "laguna-torre-23.jpg": "Las grietas del Glaciar Grande, sobre la laguna",
+    "laguna-torre-24.jpg": "Un matamico blanco, a la izquierda, frente al Cerro Torre entre nubes",
+    "laguna-torre-25.jpg": "El matamico en la nieve, a la orilla de la laguna",
+    "laguna-torre-26.jpg": "El matamico sobre una piedra, bajo las nubes",
+    "laguna-torre-27.jpg": "Escalones de troncos cubiertos de nieve en el sendero",
+    "laguna-torre-28.jpg": "El valle entre el Cerro Solo y las nubes sobre el Cerro Torre",
+    "laguna-torre-29.jpg": "Nubes alargadas por el viento sobre el valle",
+    "laguna-torre-30.jpg": "El cartel del Mirador del Cerro Torre",
+    "laguna-torre-31.jpg": "Un carpintero gigante macho, con la cabeza toda roja",
+    "laguna-torre-32.jpg": "El carpintero en el tronco, con el copete rojo a la vista",
+    "laguna-torre-33.jpg": "El carpintero en el bosque, con nieve en el suelo"
    }
   },
   "fitz-roy": {

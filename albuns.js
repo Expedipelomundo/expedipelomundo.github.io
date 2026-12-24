@@ -170,6 +170,66 @@ const ALBUNS=[
     "legenda": "As fendas do Glaciar Grande, acima da laguna",
     "largura": 2016,
     "altura": 1512
+   },
+   {
+    "arquivo": "laguna-torre-24.jpg",
+    "legenda": "Um carancho-de-garganta-branca, à esquerda, diante do Cerro Torre entre nuvens",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "laguna-torre-25.jpg",
+    "legenda": "O carancho na neve, na beira da laguna",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "laguna-torre-26.jpg",
+    "legenda": "O carancho em cima de uma pedra, sob as nuvens",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "laguna-torre-27.jpg",
+    "legenda": "Degraus de troncos cobertos de neve na trilha",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "laguna-torre-28.jpg",
+    "legenda": "O vale entre o Cerro Solo e as nuvens sobre o Cerro Torre",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "laguna-torre-29.jpg",
+    "legenda": "Nuvens alongadas pelo vento sobre o vale",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "laguna-torre-30.jpg",
+    "legenda": "A placa do Mirador del Cerro Torre",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "laguna-torre-31.jpg",
+    "legenda": "Um pica-pau-de-magalhães macho, de cabeça toda vermelha",
+    "largura": 1134,
+    "altura": 2016
+   },
+   {
+    "arquivo": "laguna-torre-32.jpg",
+    "legenda": "O pica-pau no tronco, com o topete vermelho à mostra",
+    "largura": 1378,
+    "altura": 2016
+   },
+   {
+    "arquivo": "laguna-torre-33.jpg",
+    "legenda": "O pica-pau no bosque, com neve no chão",
+    "largura": 1134,
+    "altura": 2016
    }
   ]
  },
