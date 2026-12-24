@@ -380,8 +380,22 @@ const TRADUCOES={
   "huayhuash": {
    "nome": "Huayhuash Circuit",
    "texto": "Cordillera Huayhuash, Peru.",
-   "abertura": [],
-   "fontes": [],
+   "relato": "The Huayhuash trekking circuit is one of those places where the photos speak for themselves: the most beautiful trek in the world.",
+   "abertura": [
+    "The Cordillera Huayhuash is in the Andes of Peru, between the regions of Áncash, Huánuco and Lima. It is only 30 kilometers long from north to south, but it has seven peaks over 6,000 meters high.",
+    "The highest is Yerupajá, at about 6,600 meters, the second highest in Peru. The first to reach the summit were the Americans Dave Harrah and Jim Maxwell, on July 31, 1950.",
+    "The classic circuit goes all the way around the range. It is about 120 kilometers long, and the hike usually takes 10 to 14 days.",
+    "Laguna Carhuacocha, in the photos with the peaks reflected in the water, is on the eastern side, at about 4,150 meters.",
+    "Nearby stands Siula Grande, at 6,344 meters. In 1985, the British climber Joe Simpson broke his leg while coming down this mountain and survived. He told the story in the book “Touching the Void,” which became a film in 2003.",
+    "Since 2002, the range has been a protected area, the Cordillera Huayhuash Reserved Zone."
+   ],
+   "fontes": [
+    "Andina news agency",
+    "Wikipedia in English, Cordillera Huayhuash",
+    "Yerupajá",
+    "Laguna Carhuacocha",
+    "Siula Grande"
+   ],
    "fotos": {
     "huayhuash-01.jpg": "Rock face and cows on the hillside",
     "huayhuash-02.jpg": "Trail to the rocky peak",
@@ -409,7 +423,13 @@ const TRADUCOES={
     "huayhuash-26.jpg": "The narrow trail on the hillside, above the lake",
     "huayhuash-27.jpg": "The snowy tip of Jirishanca among the clouds",
     "huayhuash-28.jpg": "The lake looking the other way, far from the snowy peaks",
-    "huayhuash-29.jpg": "The open valley in front of the Cordillera Huayhuash"
+    "huayhuash-29.jpg": "The open valley in front of the Cordillera Huayhuash",
+    "huayhuash-30.jpg": "Stone walls and trees, with the range in the background",
+    "huayhuash-31.jpg": "Snowy tips appear behind the rocky slope",
+    "huayhuash-32.jpg": "Clear water at the edge of the turquoise lake",
+    "huayhuash-33.jpg": "Water from the glacier runs down to the turquoise lake",
+    "huayhuash-34.jpg": "The turquoise lake between golden grass and the glacier",
+    "huayhuash-35.jpg": "Meltwater waterfalls on the rock walls above the lake"
    }
   },
   "quatro-lagunas": {
@@ -840,8 +860,22 @@ const TRADUCOES={
   "huayhuash": {
    "nome": "Circuito de Huayhuash",
    "texto": "Cordillera Huayhuash, Perú.",
-   "abertura": [],
-   "fontes": [],
+   "relato": "El circuito de trekking de Huayhuash es uno de esos lugares donde las fotos hablan por sí solas: el trekking más lindo del mundo.",
+   "abertura": [
+    "La Cordillera Huayhuash está en los Andes del Perú, entre las regiones de Áncash, Huánuco y Lima. Tiene solo 30 kilómetros de norte a sur, pero reúne siete picos de más de 6.000 metros de altitud.",
+    "El más alto es el Yerupajá, con unos 6.600 metros, el segundo más alto del Perú. Los primeros en llegar a la cumbre fueron los estadounidenses Dave Harrah y Jim Maxwell, el 31 de julio de 1950.",
+    "El circuito clásico da la vuelta a la cordillera. Son unos 120 kilómetros, y la caminata suele llevar de 10 a 14 días.",
+    "La Laguna Carhuacocha, la de las fotos con los picos reflejados en el agua, está en el lado este, a unos 4.150 metros de altitud.",
+    "Cerca de allí está el Siula Grande, con 6.344 metros. En 1985, el británico Joe Simpson se rompió la pierna al bajar de esa montaña y sobrevivió. Contó la historia en el libro “Touching the Void”, que se convirtió en película en 2003.",
+    "Desde 2002, la cordillera es un área protegida, la Zona Reservada Cordillera Huayhuash."
+   ],
+   "fontes": [
+    "Agencia Andina",
+    "Wikipedia en inglés, Cordillera Huayhuash",
+    "Yerupajá",
+    "Laguna Carhuacocha",
+    "Siula Grande"
+   ],
    "fotos": {
     "huayhuash-01.jpg": "Paredón de piedra y vacas en la ladera",
     "huayhuash-02.jpg": "Sendero hasta el pico de roca",
@@ -869,7 +903,13 @@ const TRADUCOES={
     "huayhuash-26.jpg": "El sendero estrecho en la ladera, sobre la laguna",
     "huayhuash-27.jpg": "La punta nevada del Jirishanca entre las nubes",
     "huayhuash-28.jpg": "La laguna vista hacia el otro lado, lejos de los picos nevados",
-    "huayhuash-29.jpg": "El valle abierto frente a la Cordillera Huayhuash"
+    "huayhuash-29.jpg": "El valle abierto frente a la Cordillera Huayhuash",
+    "huayhuash-30.jpg": "Muros de piedra y árboles, con la cordillera al fondo",
+    "huayhuash-31.jpg": "Las puntas nevadas aparecen detrás de la ladera de piedras",
+    "huayhuash-32.jpg": "El agua transparente a la orilla de la laguna turquesa",
+    "huayhuash-33.jpg": "El agua del glaciar baja hasta la laguna turquesa",
+    "huayhuash-34.jpg": "La laguna turquesa entre el pasto dorado y el glaciar",
+    "huayhuash-35.jpg": "Cascadas de deshielo en las paredes sobre la laguna"
    }
   },
   "quatro-lagunas": {

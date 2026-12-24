@@ -1557,6 +1557,37 @@ const ALBUNS=[
   "texto": "Cordilheira Huayhuash, Peru.",
   "capa": "huayhuash-06.jpg",
   "foco": "50% 45%",
+  "relato": "O circuito de trekking de Huayhuash é um daqueles lugares onde as fotos falam por si: o trekking mais lindo do mundo.",
+  "abertura": [
+   "A Cordilheira Huayhuash fica nos Andes do Peru, entre as regiões de Áncash, Huánuco e Lima. Ela tem só 30 quilômetros de norte a sul, mas reúne sete picos com mais de 6.000 metros de altitude.",
+   "O mais alto é o Yerupajá, com cerca de 6.600 metros, o segundo maior do Peru. Os primeiros a chegar ao cume foram os americanos Dave Harrah e Jim Maxwell, em 31 de julho de 1950.",
+   "O circuito clássico dá a volta na cordilheira. São cerca de 120 quilômetros, e a caminhada costuma levar de 10 a 14 dias.",
+   "A Laguna Carhuacocha, das fotos com os picos refletidos na água, fica no lado leste, a cerca de 4.150 metros de altitude.",
+   "Ali perto está o Siula Grande, com 6.344 metros. Em 1985, o britânico Joe Simpson quebrou a perna na descida dessa montanha e sobreviveu. Ele contou a história no livro “Touching the Void”, que virou filme em 2003.",
+   "Desde 2002, a cordilheira é uma área protegida, a Zona Reservada Cordilheira Huayhuash."
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Andina",
+    "url": "https://andina.pe/agencia/noticia-por-que-cordillera-huayhuash-es-las-mejores-rutas-excursionismo-y-montanismo-985990.aspx"
+   },
+   {
+    "nome": "Wikipédia em inglês, Cordilheira Huayhuash",
+    "url": "https://en.wikipedia.org/wiki/Cordillera_Huayhuash"
+   },
+   {
+    "nome": "Yerupajá",
+    "url": "https://en.wikipedia.org/wiki/Yerupaj%C3%A1"
+   },
+   {
+    "nome": "Laguna Carhuacocha",
+    "url": "https://en.wikipedia.org/wiki/Lake_Carhuacocha_(Jes%C3%BAs-Queropalca)"
+   },
+   {
+    "nome": "Siula Grande",
+    "url": "https://en.wikipedia.org/wiki/Siula_Grande"
+   }
+  ],
   "fotos": [
    {
     "arquivo": "huayhuash-01.jpg",
@@ -1720,6 +1751,44 @@ const ALBUNS=[
     "largura": 2576,
     "altura": 1122,
     "destaque": true
+   },
+   {
+    "arquivo": "huayhuash-30.jpg",
+    "legenda": "Muros de pedra e árvores, com a cordilheira ao fundo",
+    "largura": 2576,
+    "altura": 942,
+    "destaque": true
+   },
+   {
+    "arquivo": "huayhuash-31.jpg",
+    "legenda": "As pontas nevadas aparecem atrás da encosta de pedras",
+    "largura": 3000,
+    "altura": 956,
+    "destaque": true
+   },
+   {
+    "arquivo": "huayhuash-32.jpg",
+    "legenda": "A água transparente na beira da laguna turquesa",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-33.jpg",
+    "legenda": "A água da geleira desce até a laguna turquesa",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-34.jpg",
+    "legenda": "A laguna turquesa entre o capim dourado e a geleira",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-35.jpg",
+    "legenda": "Cachoeiras de degelo nas paredes acima da laguna",
+    "largura": 2016,
+    "altura": 1512
    }
   ]
  },
