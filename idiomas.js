@@ -426,10 +426,10 @@ const TRADUCOES={
     "huayhuash-29.jpg": "The open valley in front of the Cordillera Huayhuash",
     "huayhuash-30.jpg": "Stone walls and trees, with the range in the background",
     "huayhuash-31.jpg": "Snowy tips appear behind the rocky slope",
-    "huayhuash-32.jpg": "Clear water at the edge of the turquoise lake",
-    "huayhuash-33.jpg": "Water from the glacier runs down to the turquoise lake",
-    "huayhuash-34.jpg": "The turquoise lake between golden grass and the glacier",
-    "huayhuash-35.jpg": "Meltwater waterfalls on the rock walls above the lake"
+    "huayhuash-32.jpg": "Clear water at the edge of Laguna Siula",
+    "huayhuash-33.jpg": "Water from the glacier runs down to Laguna Siula",
+    "huayhuash-34.jpg": "Laguna Siula between golden grass and the glacier",
+    "huayhuash-35.jpg": "Meltwater waterfalls on the rock walls above Laguna Siula"
    }
   },
   "quatro-lagunas": {
@@ -906,10 +906,10 @@ const TRADUCOES={
     "huayhuash-29.jpg": "El valle abierto frente a la Cordillera Huayhuash",
     "huayhuash-30.jpg": "Muros de piedra y árboles, con la cordillera al fondo",
     "huayhuash-31.jpg": "Las puntas nevadas aparecen detrás de la ladera de piedras",
-    "huayhuash-32.jpg": "El agua transparente a la orilla de la laguna turquesa",
-    "huayhuash-33.jpg": "El agua del glaciar baja hasta la laguna turquesa",
-    "huayhuash-34.jpg": "La laguna turquesa entre el pasto dorado y el glaciar",
-    "huayhuash-35.jpg": "Cascadas de deshielo en las paredes sobre la laguna"
+    "huayhuash-32.jpg": "El agua transparente a la orilla de la Laguna Siula",
+    "huayhuash-33.jpg": "El agua del glaciar baja hasta la Laguna Siula",
+    "huayhuash-34.jpg": "La Laguna Siula entre el pasto dorado y el glaciar",
+    "huayhuash-35.jpg": "Cascadas de deshielo en las paredes sobre la Laguna Siula"
    }
   },
   "quatro-lagunas": {

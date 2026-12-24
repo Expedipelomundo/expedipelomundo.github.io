@@ -1768,25 +1768,25 @@ const ALBUNS=[
    },
    {
     "arquivo": "huayhuash-32.jpg",
-    "legenda": "A água transparente na beira da laguna turquesa",
+    "legenda": "A água transparente na beira da Laguna Siula",
     "largura": 2016,
     "altura": 1512
    },
    {
     "arquivo": "huayhuash-33.jpg",
-    "legenda": "A água da geleira desce até a laguna turquesa",
+    "legenda": "A água da geleira desce até a Laguna Siula",
     "largura": 1512,
     "altura": 2016
    },
    {
     "arquivo": "huayhuash-34.jpg",
-    "legenda": "A laguna turquesa entre o capim dourado e a geleira",
+    "legenda": "A Laguna Siula entre o capim dourado e a geleira",
     "largura": 2016,
     "altura": 1512
    },
    {
     "arquivo": "huayhuash-35.jpg",
-    "legenda": "Cachoeiras de degelo nas paredes acima da laguna",
+    "legenda": "Cachoeiras de degelo nas paredes acima da Laguna Siula",
     "largura": 2016,
     "altura": 1512
    }
