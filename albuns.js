@@ -1,6 +1,129 @@
 // Um bloco por viagem. Cada foto fica em "fotos" (grande) e em "mini" (para a galeria).
 const ALBUNS=[
  {
+  "id": "yaxha",
+  "nome": "Yaxhá",
+  "texto": "Cidade maia em Petén, Guatemala.",
+  "capa": "yaxha-01.jpg",
+  "foco": "12% 50%",
+  "abertura": [
+   "Yaxhá quer dizer “água verde-azul” em maia: yax é o verde-azul, e ha, a água. A cidade fica em uma crista entre as lagoas Yaxhá e Sacnab, a cerca de 30 quilômetros de Tikal.",
+   "As primeiras famílias chegaram vários séculos antes de Cristo, e a cidade viveu até perto do ano 900. Tinha mais de 500 construções, entre templos, palácios, praças e dois campos de jogo de bola.",
+   "O Templo 216 é o mais alto da cidade, com mais de 30 metros. Do topo se vê o sol se pôr sobre a lagoa.",
+   "Assim como em Tikal, há sinais da influência de Teotihuacan, a grande cidade do centro do México. Uma das estelas mostra um guerreiro vestido como Tlaloc, o deus da chuva.",
+   "Yaxhá esteve em guerra com Tikal e foi queimada duas vezes pela cidade vizinha de Naranjo, em 710 e em 799.",
+   "Calçadas largas ligavam as praças. A das Canteras servia para levar grandes blocos de pedra sobre rolos de madeira. Na dos Peregrinos, o governante e os sacerdotes celebravam o caminho do sol. Algumas pedreiras viraram depois reservatórios de água."
+  ],
+  "fontes": [
+   {
+    "nome": "Placas do sítio arqueológico"
+   },
+   {
+    "nome": "Wikipédia em inglês",
+    "url": "https://en.wikipedia.org/wiki/Yaxha"
+   }
+  ],
+  "fotos": [
+   {
+    "arquivo": "yaxha-01.jpg",
+    "legenda": "Pôr do sol sobre a lagoa Yaxhá, do alto do Templo 216",
+    "largura": 2576,
+    "altura": 1438,
+    "destaque": true
+   },
+   {
+    "arquivo": "yaxha-02.jpg",
+    "legenda": "O Templo 216, o mais alto da cidade",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "yaxha-03.jpg",
+    "legenda": "Uma pirâmide de Yaxhá vista do alto",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "yaxha-04.jpg",
+    "legenda": "Pirâmide da Acrópole Norte",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "yaxha-05.jpg",
+    "legenda": "A estela 11, com um guerreiro vestido como Tlaloc",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "yaxha-06.jpg",
+    "legenda": "Estela com relevos gastos pelo tempo",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "yaxha-07.jpg",
+    "legenda": "Por dentro de um arco maia, com as vigas de madeira",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "yaxha-08.jpg",
+    "legenda": "Construção de pedra na encosta",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "yaxha-09.jpg",
+    "legenda": "Uma pirâmide e a sua escadaria",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "yaxha-10.jpg",
+    "legenda": "A Praça das Sombras",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "yaxha-11.jpg",
+    "legenda": "Uma escadaria entre as árvores",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "yaxha-12.jpg",
+    "legenda": "Os degraus arredondados de uma pirâmide",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "yaxha-13.jpg",
+    "legenda": "Uma pirâmide coberta de verde",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "yaxha-14.jpg",
+    "legenda": "Degraus de pedra e portas ao fundo",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "yaxha-15.jpg",
+    "legenda": "Uma pirâmide no meio da floresta",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "yaxha-16.jpg",
+    "legenda": "O mapa do sítio arqueológico",
+    "largura": 1512,
+    "altura": 2016
+   }
+  ]
+ },
+ {
   "id": "tikal",
   "nome": "Cidade Maia de Tikal",
   "texto": "Petén, Guatemala.",
