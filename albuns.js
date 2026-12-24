@@ -224,12 +224,6 @@ const ALBUNS=[
     "legenda": "Construções de pedra ao redor do gramado",
     "largura": 2016,
     "altura": 1512
-   },
-   {
-    "arquivo": "tikal-25.jpg",
-    "legenda": "A placa do chechén negro, árvore que irrita a pele e os olhos",
-    "largura": 1512,
-    "altura": 2016
    }
   ],
   "relato": "Tikal, um mundo perdido em meio à selva."
