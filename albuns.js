@@ -93,7 +93,8 @@ const ALBUNS=[
     "largura": 2016,
     "altura": 1512
    }
-  ]
+  ],
+  "relato": "Ushuaia, fim do mundo ou início do mundo: depende da perspectiva."
  },
  {
   "id": "tierra-del-fuego",
@@ -146,12 +147,19 @@ const ALBUNS=[
     "altura": 2016
    },
    {
+    "arquivo": "tierra-del-fuego-06.jpg",
+    "legenda": "Um pica-pau de cabeça vermelha no tronco seco",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
     "arquivo": "tierra-del-fuego-05.jpg",
     "legenda": "Cavalos na estrada de pedras",
     "largura": 1512,
     "altura": 2016
    }
-  ]
+  ],
+  "relato": "Uma incrível caminhada costeira pelo Parque Nacional Tierra del Fuego."
  },
  {
   "id": "intipunku",
