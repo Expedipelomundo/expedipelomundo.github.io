@@ -121,7 +121,8 @@ const ALBUNS=[
     "largura": 1512,
     "altura": 2016
    }
-  ]
+  ],
+  "relato": "Yaxhá, uma cidade engolida pela selva."
  },
  {
   "id": "tikal",
