@@ -45,7 +45,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;
 #album nav{border-bottom:1px solid light-dark(#12303a22,#ffffff22)}
 #album header{padding-block:clamp(28px,5vw,60px) 28px}
 #album header p{margin-top:12px;max-width:60ch;color:var(--soft)}
-#abre{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:16px clamp(24px,5vw,72px);padding-block:8px clamp(32px,5vw,60px)}#abre:empty{display:none}
+#abre{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:16px clamp(24px,5vw,72px);padding-block:clamp(36px,5vw,64px) 12px}#abre:empty{display:none}
 #abre figure,#abre blockquote{margin:0}#abre figcaption{margin-top:12px;font-weight:600;color:var(--soft)}
 #abre>p,#abre blockquote{font-size:clamp(21px,2.3vw,26px);line-height:1.45;max-width:30em}#nome:focus{outline:0}#abre div{display:grid;align-content:start;gap:16px;font-size:18px;line-height:1.6;max-width:62ch}
 #abre small{font-size:15px;color:var(--soft)}
@@ -76,7 +76,7 @@ dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
 <footer><div class="in"><span>© Expedi pelo mundo. Todos os direitos reservados. As fotos não podem ser copiadas nem usadas sem autorização.</span><a href="#inicio">Voltar ao topo</a></div></footer>
 </main>
 <main id="album" hidden><div class="in"><nav><a href="#inicio">Expedi</a><div><a href="#viagens">Todas as viagens</a></div></nav>
-<header><h2 id="nome" tabindex="-1"></h2><p id="texto"></p></header><div id="abre"></div><div id="fotos"></div><div id="prox"></div></div>
+<header><h2 id="nome" tabindex="-1"></h2><p id="texto"></p></header><div id="fotos"></div><div id="abre"></div><div id="prox"></div></div>
 <footer><div class="in"><span>© Expedi pelo mundo. Todos os direitos reservados. As fotos não podem ser copiadas nem usadas sem autorização.</span></div></footer></main>
 <dialog id="tela" aria-label="Foto em tela cheia"><div class="bar"><span id="conta"></span><button id="fecha">Fechar</button></div><div id="rolo" tabindex="0"></div><div class="bar"><button id="ant" aria-label="Foto anterior">←</button><span id="leg"></span><button id="seg" aria-label="Próxima foto">→</button></div></dialog>
 <script src="albuns.js"></script>
