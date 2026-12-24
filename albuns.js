@@ -1,6 +1,55 @@
 // Um bloco por viagem. Cada foto fica em "fotos" (grande) e em "mini" (para a galeria).
 const ALBUNS=[
  {
+  "id": "antigua",
+  "nome": "Antigua Guatemala",
+  "texto": "Sacatepéquez, Guatemala.",
+  "capa": "antigua-01.jpg",
+  "foco": "50% 72%",
+  "abertura": [
+   "Antigua fica a cerca de 1.500 metros de altitude, cercada por três vulcões: o de Água, ao sul, e o de Fuego e o Acatenango, a oeste.",
+   "A cidade foi fundada neste vale em março de 1543, com o nome de Santiago. As ruas formam uma grade, de norte a sul e de leste a oeste, em volta de uma praça central.",
+   "Durante mais de dois séculos, foi a capital da região. Em 1773, terremotos destruíram boa parte dela, e a capital mudou para onde hoje está a Cidade da Guatemala. A antiga ficou com o nome que tem até hoje: Antigua Guatemala, a “velha Guatemala”.",
+   "Muitas construções coloniais continuam de pé, e outras foram preservadas como ruínas. A cidade é Patrimônio Mundial da UNESCO desde 1979."
+  ],
+  "fontes": [
+   {
+    "nome": "UNESCO",
+    "url": "https://whc.unesco.org/en/list/65"
+   },
+   {
+    "nome": "Wikipédia em inglês",
+    "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala"
+   }
+  ],
+  "fotos": [
+   {
+    "arquivo": "antigua-01.jpg",
+    "legenda": "Ônibus colorido na 6ª Avenida Sur, com os vulcões de Fuego, soltando fumaça, e Acatenango",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "antigua-02.jpg",
+    "legenda": "Casas coloridas e o Vulcão de Água ao fundo",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "antigua-03.jpg",
+    "legenda": "Lampiões no fim da tarde, com o Vulcão de Água entre as nuvens",
+    "largura": 1455,
+    "altura": 2016
+   },
+   {
+    "arquivo": "antigua-04.jpg",
+    "legenda": "O Vulcão de Água acima das ruas de pedra",
+    "largura": 1512,
+    "altura": 2016
+   }
+  ]
+ },
+ {
   "id": "yaxha",
   "nome": "Yaxhá",
   "texto": "Cidade maia em Petén, Guatemala.",
