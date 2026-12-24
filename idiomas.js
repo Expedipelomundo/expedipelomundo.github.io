@@ -3,7 +3,7 @@ const TRADUCOES={
   "laguna-torre": {
    "nome": "Laguna Torre Trail",
    "texto": "El Chaltén, in Los Glaciares National Park, Argentina.",
-   "relato": "A trail straight out of a “snowy tale.”",
+   "relato": "The Laguna Torre Trail in the depths of the Patagonian winter.",
    "abertura": [
     "The trail starts in El Chaltén and is 9 kilometers long one way, with mostly gentle climbs. It follows the Fitz Roy river valley to the place where the river begins, Laguna Torre.",
     "The laguna is formed by meltwater. The blocks of ice floating in it break off from Glaciar Grande, the glacier seen at the end of the valley.",
@@ -450,7 +450,7 @@ const TRADUCOES={
   "laguna-torre": {
    "nome": "Sendero Laguna Torre",
    "texto": "El Chaltén, en el Parque Nacional Los Glaciares, Argentina.",
-   "relato": "Un camino de “cuento de nieves”.",
+   "relato": "Sendero Laguna Torre en pleno invierno patagónico.",
    "abertura": [
     "El sendero sale de El Chaltén y tiene 9 kilómetros solo de ida, casi siempre con subidas suaves. Acompaña el valle del río Fitz Roy hasta el lugar donde nace, la Laguna Torre.",
     "La laguna se forma con el agua del deshielo. Los bloques que flotan en ella se desprenden del Glaciar Grande, el glaciar que aparece al fondo del valle.",

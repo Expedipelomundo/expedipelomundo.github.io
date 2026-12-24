@@ -6,7 +6,7 @@ const ALBUNS=[
   "texto": "El Chaltén, no Parque Nacional Los Glaciares, Argentina.",
   "capa": "laguna-torre-19.jpg",
   "foco": "50% 39%",
-  "relato": "Um caminho de “conto de neves”.",
+  "relato": "Sendero Laguna Torre em pleno inverno patagônico.",
   "abertura": [
    "A trilha sai de El Chaltén e tem 9 quilômetros só de ida, quase sempre com subidas suaves. Ela acompanha o vale do rio Fitz Roy até o lugar onde ele nasce, a Laguna Torre.",
    "A laguna é formada pela água do degelo. Os blocos que flutuam nela se soltam do Glaciar Grande, a geleira que aparece no fundo do vale.",
