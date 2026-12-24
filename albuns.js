@@ -8,6 +8,8 @@ const ALBUNS=[
   "foco": "50% 70%",
   "abertura": [
    "Tikal foi uma das grandes cidades maias. Os primeiros moradores chegaram por volta de 800 a.C., e a cidade entrou em declínio perto do ano 900. Hoje as ruínas ficam dentro de um parque de 57.600 hectares de selva, Patrimônio Mundial da UNESCO desde 1979.",
+   "O Templo I fica no lado leste da Grande Praça. Foi erguido por volta de 732 e guarda o túmulo do rei Jasaw Chan K’awiil I, que governou de 682 a 734.",
+   "Atrás dele está um edifício em estilo de Teotihuacan, a grande cidade do centro do México, com imagens de Tlaloc, o deus da chuva. Ele também é conhecido como “a Embaixada”.",
    "O Templo IV tem 64,6 metros. Foi construído por volta de 741, no reinado de Yik’in Chan K’awiil, que as placas chamam de Governante B. Lá do alto se veem os Templos I, II e III acima das árvores.",
    "O Mundo Perdido é um conjunto de 38 estruturas. A Grande Pirâmide, com mais de 30 metros, servia para observar as estrelas e o ciclo do sol.",
    "O Templo V tem mais de 50 metros e está voltado para o norte. Segundo a placa, foi o primeiro dos grandes templos da cidade. Perto dele, a Praça dos Sete Templos tem três campos de jogo de bola lado a lado.",
@@ -22,6 +24,10 @@ const ALBUNS=[
     "url": "https://whc.unesco.org/en/list/64"
    },
    {
+    "nome": "Wikipédia em inglês, Templo I",
+    "url": "https://en.wikipedia.org/wiki/Tikal_Temple_I"
+   },
+   {
     "nome": "Wikipédia em inglês, Templo IV",
     "url": "https://en.wikipedia.org/wiki/Tikal_Temple_IV"
    }
@@ -32,6 +38,12 @@ const ALBUNS=[
     "legenda": "O Templo IV acima da selva, visto do Mundo Perdido",
     "largura": 1512,
     "altura": 2016
+   },
+   {
+    "arquivo": "tikal-26.jpg",
+    "legenda": "O Templo I, na Grande Praça",
+    "largura": 1512,
+    "altura": 1860
    },
    {
     "arquivo": "tikal-02.jpg",
@@ -66,6 +78,48 @@ const ALBUNS=[
    {
     "arquivo": "tikal-07.jpg",
     "legenda": "A placa do Templo IV, ao lado da escadaria",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-27.jpg",
+    "legenda": "O Templo I e a sua escadaria",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-28.jpg",
+    "legenda": "O Templo I sob as nuvens",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-29.jpg",
+    "legenda": "Construções da Acrópole Central, com o Templo I ao fundo",
+    "largura": 1722,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-30.jpg",
+    "legenda": "A “Embaixada”, com o Templo I ao fundo",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "tikal-31.jpg",
+    "legenda": "Os círculos de pedra lembram os olhos de Tlaloc, deus da chuva",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-32.jpg",
+    "legenda": "Os relevos da “Embaixada”",
+    "largura": 1512,
+    "altura": 1841
+   },
+   {
+    "arquivo": "tikal-33.jpg",
+    "legenda": "A placa do Edifício Teotihuacano",
     "largura": 1512,
     "altura": 2016
    },
