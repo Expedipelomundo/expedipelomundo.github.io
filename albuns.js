@@ -1,6 +1,159 @@
 // Um bloco por viagem. Cada foto fica em "fotos" (grande) e em "mini" (para a galeria).
 const ALBUNS=[
  {
+  "id": "ushuaia",
+  "nome": "Ushuaia, o fim do mundo",
+  "texto": "Terra do Fogo, Argentina.",
+  "capa": "ushuaia-07.jpg",
+  "foco": "50% 40%",
+  "abertura": [
+   "O nome Ushuaia vem da língua dos yámanas, povo que vivia nas duas margens do Canal Beagle. Costuma ser traduzido como “baía que entra para o poente”.",
+   "A data oficial de fundação é 12 de outubro de 1884, quando uma expedição argentina hasteou a bandeira na baía.",
+   "Boa parte da cidade foi feita por presos. A partir de 1902, eles ergueram o próprio presídio, e também ruas, pontes e prédios públicos. A prisão fechou em 1947 e hoje é museu.",
+   "O barco encalhado é o Saint Christopher, um rebocador lançado ao mar em 1943, que serviu à marinha britânica na Segunda Guerra. Em 1953 trabalhou no resgate do navio Monte Cervantes, naufragado no Canal Beagle em 1930. Com problemas no motor e no leme, acabou encalhado e abandonado em 1957."
+  ],
+  "fontes": [
+   {
+    "nome": "Governo da Argentina",
+    "url": "https://www.argentina.gob.ar/node/149823"
+   },
+   {
+    "nome": "Museu Marítimo e do Presídio de Ushuaia",
+    "url": "https://museomaritimo.com/en/museum-of-the-prison-of-ushuaia"
+   },
+   {
+    "nome": "Turismo Ushuaia, “Barcos y buques”",
+    "url": "https://turismoushuaia.com/wp-content/uploads/2018/05/Barcos-y-buques.pdf"
+   }
+  ],
+  "fotos": [
+   {
+    "arquivo": "ushuaia-01.jpg",
+    "legenda": "Ushuaia, fim do mundo",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "ushuaia-02.jpg",
+    "legenda": "O Saint Christopher, encalhado na baía",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "ushuaia-03.jpg",
+    "legenda": "Telhados coloridos no fim da tarde",
+    "largura": 2576,
+    "altura": 1652
+   },
+   {
+    "arquivo": "ushuaia-04.jpg",
+    "legenda": "Uma ave de rapina no poste",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "ushuaia-05.jpg",
+    "legenda": "Casinha de madeira entre as árvores",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "ushuaia-06.jpg",
+    "legenda": "Neve no caminho do Glaciar Martial",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "ushuaia-07.jpg",
+    "legenda": "A cidade e as montanhas refletidas na água",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "ushuaia-08.jpg",
+    "legenda": "As casas ao pé das montanhas nevadas",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "ushuaia-09.jpg",
+    "legenda": "Sol baixo sobre a baía",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "ushuaia-10.jpg",
+    "legenda": "A mochila no letreiro de Ushuaia",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "ushuaia-11.jpg",
+    "legenda": "Barcos na baía",
+    "largura": 2016,
+    "altura": 1512
+   }
+  ]
+ },
+ {
+  "id": "tierra-del-fuego",
+  "nome": "Parque Nacional Tierra del Fuego",
+  "texto": "Perto de Ushuaia, na Terra do Fogo, Argentina.",
+  "capa": "tierra-del-fuego-01.jpg",
+  "foco": "50% 50%",
+  "abertura": [
+   "A entrada do parque fica a 12 quilômetros do centro de Ushuaia. Ele foi criado em 1960 e tem 68.909 hectares, que vão das montanhas até a costa do Canal Beagle.",
+   "Segundo a administração do parque, este é o único lugar da Argentina onde a floresta andino-patagônica chega ao mar. As árvores mais comuns são a lenga e o guindo, e mais de cem espécies de aves vivem ali.",
+   "É também o fim da Ruta 3, a estrada que sai de Buenos Aires e termina dentro do parque, na Baía Lapataia."
+  ],
+  "fontes": [
+   {
+    "nome": "Parques Nacionais da Argentina, informação ao visitante",
+    "url": "https://argentina.gob.ar/sites/default/files/2019/03/1_informacion_al_visitante_pntdf_23-05-24_espanol.pdf"
+   },
+   {
+    "nome": "Parques Nacionais da Argentina, trilhas do parque",
+    "url": "https://www.argentina.gob.ar/node/306441"
+   },
+   {
+    "nome": "Wikipédia em espanhol",
+    "url": "https://es.wikipedia.org/wiki/Parque_nacional_Tierra_del_Fuego"
+   }
+  ],
+  "fotos": [
+   {
+    "arquivo": "tierra-del-fuego-01.jpg",
+    "legenda": "Uma enseada de água verde, à beira da floresta",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "tierra-del-fuego-02.jpg",
+    "legenda": "Pedras, musgo e floresta em volta da água",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "tierra-del-fuego-03.jpg",
+    "legenda": "Praia de pedrinhas à beira da água",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "tierra-del-fuego-04.jpg",
+    "legenda": "Dois patos-vapor na pedra, debaixo de chuva",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tierra-del-fuego-05.jpg",
+    "legenda": "Cavalos na estrada de pedras",
+    "largura": 1512,
+    "altura": 2016
+   }
+  ]
+ },
+ {
   "id": "intipunku",
   "nome": "Intipunku, a Porta do Sol",
   "texto": "Ollantaytambo, região de Cusco, Peru.",
