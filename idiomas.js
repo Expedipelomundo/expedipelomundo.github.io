@@ -1,5 +1,50 @@
 const TRADUCOES={
  "en": {
+  "fitz-roy": {
+   "nome": "Fitz Roy",
+   "texto": "El Chaltén, in Los Glaciares National Park, Argentina.",
+   "relato": "Fitz Roy, a cold, silent and moving sunrise.",
+   "abertura": [
+    "Fitz Roy is 3,405 meters high and stands in Patagonia, on the border between Argentina and Chile. At its foot lies the village of El Chaltén.",
+    "The Tehuelche people called the mountain Chaltén, “smoking mountain,” because of the cloud that often forms around the peak. Its current name dates from 1877, when the explorer Francisco Moreno honored Robert FitzRoy, captain of the ship Beagle.",
+    "The frozen lake at the foot of the mountain, in the sunrise photos, is Laguna de los Tres. The name comes from three summits that dominate the view. From left to right, they are Aguja Saint-Exupéry, Aguja Poincenot and Fitz Roy itself.",
+    "The trail from El Chaltén is about 10 kilometers long one way, with 750 meters of elevation gain. The last kilometer is the hardest.",
+    "The summit was first reached on February 2, 1952, by the French climbers Lionel Terray and Guido Magnone."
+   ],
+   "fontes": [
+    "Los Glaciares National Park, trail brochure",
+    "El Chaltén, trail guide",
+    "InterPatagonia",
+    "Wikipedia in English"
+   ],
+   "fotos": {
+    "fitz-roy-01.jpg": "Fitz Roy still in darkness, under the stars",
+    "fitz-roy-02.jpg": "The first color on the peaks, with stars still in the sky",
+    "fitz-roy-03.jpg": "The peaks glowing orange under a starry sky",
+    "fitz-roy-04.jpg": "Pink snow and the rocks at the edge of the laguna",
+    "fitz-roy-05.jpg": "The last stars before sunrise",
+    "fitz-roy-06.jpg": "The peaks turn golden as the light arrives",
+    "fitz-roy-07.jpg": "The sky brightens over the frozen Laguna de los Tres",
+    "fitz-roy-08.jpg": "The laguna covered in ice and snow, at the foot of Fitz Roy",
+    "fitz-roy-09.jpg": "The first morning light high on Fitz Roy",
+    "fitz-roy-10.jpg": "The frozen laguna and the mountains around it",
+    "fitz-roy-11.jpg": "The ice of the laguna and the granite wall",
+    "fitz-roy-12.jpg": "Fitz Roy seen from the snow-covered shore",
+    "fitz-roy-13.jpg": "Aguja Poincenot, on the left, and Fitz Roy",
+    "fitz-roy-14.jpg": "Granite peaks above the snow",
+    "fitz-roy-15.jpg": "The walls of Fitz Roy and Laguna de los Tres",
+    "fitz-roy-16.jpg": "The top of Fitz Roy begins to take on color",
+    "fitz-roy-17.jpg": "The sun reaches the mountains while the laguna stays in shadow",
+    "fitz-roy-18.jpg": "Aguja Poincenot and Fitz Roy lit by the sun",
+    "fitz-roy-19.jpg": "Light and shadow on Laguna de los Tres",
+    "fitz-roy-20.jpg": "A rock turned orange by the sun, with Fitz Roy in the background",
+    "fitz-roy-21.jpg": "The morning lights up the peaks above the ice",
+    "fitz-roy-22.jpg": "Blue sky over Fitz Roy and wind-carved snow",
+    "fitz-roy-23.jpg": "The trail sign points the way to Laguna de los Tres",
+    "fitz-roy-24.jpg": "Laguna Capri frozen at the end of the day, with Fitz Roy in the background",
+    "fitz-roy-25.jpg": "Fitz Roy seen from afar, among the clouds"
+   }
+  },
   "antigua": {
    "nome": "Antigua Guatemala",
    "texto": "Sacatepéquez, Guatemala.",
@@ -339,6 +384,51 @@ const TRADUCOES={
   }
  },
  "es": {
+  "fitz-roy": {
+   "nome": "Fitz Roy",
+   "texto": "El Chaltén, en el Parque Nacional Los Glaciares, Argentina.",
+   "relato": "Fitz Roy, un amanecer frío, silencioso y emocionante.",
+   "abertura": [
+    "El Fitz Roy tiene 3.405 metros de altitud y está en la Patagonia, en la frontera entre Argentina y Chile. A sus pies está el pueblo de El Chaltén.",
+    "El pueblo tehuelche llamaba a la montaña Chaltén, “montaña que humea”, por la nube que suele formarse alrededor del pico. El nombre actual es de 1877, cuando el explorador Francisco Moreno rindió homenaje a Robert FitzRoy, capitán del barco Beagle.",
+    "El lago congelado al pie de la montaña, en las fotos del amanecer, es la Laguna de los Tres. El nombre viene de tres cumbres que dominan la vista. De izquierda a derecha, son la Aguja Saint-Exupéry, la Aguja Poincenot y el propio Fitz Roy.",
+    "El sendero que sale de El Chaltén tiene unos 10 kilómetros solo de ida, con 750 metros de desnivel. El último kilómetro es el más difícil.",
+    "La cumbre fue alcanzada por primera vez el 2 de febrero de 1952, por los franceses Lionel Terray y Guido Magnone."
+   ],
+   "fontes": [
+    "Parque Nacional Los Glaciares, folleto de senderos",
+    "El Chaltén, guía de senderos",
+    "InterPatagonia",
+    "Wikipedia en inglés"
+   ],
+   "fotos": {
+    "fitz-roy-01.jpg": "El Fitz Roy todavía en la oscuridad, bajo las estrellas",
+    "fitz-roy-02.jpg": "El primer color en los picos, con el cielo aún estrellado",
+    "fitz-roy-03.jpg": "Los picos anaranjados bajo el cielo estrellado",
+    "fitz-roy-04.jpg": "La nieve rosada y las piedras a la orilla de la laguna",
+    "fitz-roy-05.jpg": "Las últimas estrellas antes del amanecer",
+    "fitz-roy-06.jpg": "Los picos dorados con la llegada de la luz",
+    "fitz-roy-07.jpg": "El cielo se aclara sobre la Laguna de los Tres congelada",
+    "fitz-roy-08.jpg": "La laguna cubierta de hielo y nieve, a los pies del Fitz Roy",
+    "fitz-roy-09.jpg": "La primera luz de la mañana en lo alto del Fitz Roy",
+    "fitz-roy-10.jpg": "La laguna congelada y las montañas que la rodean",
+    "fitz-roy-11.jpg": "El hielo de la laguna y la pared de granito",
+    "fitz-roy-12.jpg": "El Fitz Roy visto desde la orilla cubierta de nieve",
+    "fitz-roy-13.jpg": "La Aguja Poincenot, a la izquierda, y el Fitz Roy",
+    "fitz-roy-14.jpg": "Los picos de granito sobre la nieve",
+    "fitz-roy-15.jpg": "Las paredes del Fitz Roy y la Laguna de los Tres",
+    "fitz-roy-16.jpg": "La cima del Fitz Roy empieza a tomar color",
+    "fitz-roy-17.jpg": "El sol llega a las montañas y la laguna sigue en la sombra",
+    "fitz-roy-18.jpg": "La Aguja Poincenot y el Fitz Roy iluminados por el sol",
+    "fitz-roy-19.jpg": "Luz y sombra en la Laguna de los Tres",
+    "fitz-roy-20.jpg": "Una roca anaranjada por el sol, con el Fitz Roy al fondo",
+    "fitz-roy-21.jpg": "La mañana ilumina los picos sobre el hielo",
+    "fitz-roy-22.jpg": "El cielo azul sobre el Fitz Roy y la nieve marcada por el viento",
+    "fitz-roy-23.jpg": "El cartel del sendero indica el camino a la Laguna de los Tres",
+    "fitz-roy-24.jpg": "La Laguna Capri congelada al final del día, con el Fitz Roy al fondo",
+    "fitz-roy-25.jpg": "El Fitz Roy visto de lejos, entre las nubes"
+   }
+  },
   "antigua": {
    "nome": "Antigua Guatemala",
    "texto": "Sacatepéquez, Guatemala.",

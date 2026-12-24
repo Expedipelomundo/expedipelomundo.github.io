@@ -1,6 +1,191 @@
 // Um bloco por viagem. Cada foto fica em "fotos" (grande) e em "mini" (para a galeria).
 const ALBUNS=[
  {
+  "id": "fitz-roy",
+  "nome": "Fitz Roy",
+  "texto": "El Chaltén, no Parque Nacional Los Glaciares, Argentina.",
+  "capa": "fitz-roy-03.jpg",
+  "foco": "50% 35%",
+  "relato": "Fitz Roy, um amanhecer frio, silencioso e emocionante.",
+  "abertura": [
+   "O Fitz Roy tem 3.405 metros de altitude e fica na Patagônia, na fronteira entre a Argentina e o Chile. Ao pé dele está a vila de El Chaltén.",
+   "O povo tehuelche chamava a montanha de Chaltén, “montanha que fumega”, por causa da nuvem que costuma se formar em volta do pico. O nome atual veio em 1877, quando o explorador Francisco Moreno homenageou Robert FitzRoy, capitão do navio Beagle.",
+   "O lago congelado aos pés da montanha, nas fotos do amanhecer, é a Laguna de los Tres. O nome vem de três cumes que dominam a vista. Da esquerda para a direita, são a Aguja Saint-Exupéry, a Aguja Poincenot e o próprio Fitz Roy.",
+   "A trilha que sai de El Chaltén tem cerca de 10 quilômetros só de ida, com 750 metros de desnivel. O último quilômetro é o mais difícil.",
+   "O cume foi alcançado pela primeira vez em 2 de fevereiro de 1952, pelos franceses Lionel Terray e Guido Magnone."
+  ],
+  "fontes": [
+   {
+    "nome": "Parque Nacional Los Glaciares, folheto de trilhas",
+    "url": "https://argentina.gob.ar/sites/default/files/2019/06/folleto_senderos_zona_norte_pnlg_espanol.pdf"
+   },
+   {
+    "nome": "El Chaltén, guia de trilhas",
+    "url": "https://elchalten.com/v4/en/laguna-de-los-tres-trek-el-chalten.php"
+   },
+   {
+    "nome": "InterPatagonia",
+    "url": "https://www.interpatagonia.com/elchalten/laguna-tres-cerro-fitz-roy.html"
+   },
+   {
+    "nome": "Wikipédia em inglês",
+    "url": "https://en.wikipedia.org/wiki/Fitz_Roy"
+   }
+  ],
+  "fotos": [
+   {
+    "arquivo": "fitz-roy-01.jpg",
+    "legenda": "O Fitz Roy ainda na escuridão, sob as estrelas",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "fitz-roy-02.jpg",
+    "legenda": "A primeira cor nos picos, com o céu ainda estrelado",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-03.jpg",
+    "legenda": "Os picos alaranjados sob o céu estrelado",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-04.jpg",
+    "legenda": "A neve cor-de-rosa e as pedras na beira da laguna",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "fitz-roy-05.jpg",
+    "legenda": "As últimas estrelas antes do amanhecer",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-06.jpg",
+    "legenda": "Os picos dourados com a chegada da luz",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-07.jpg",
+    "legenda": "O céu clareia sobre a Laguna de los Tres congelada",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-08.jpg",
+    "legenda": "A laguna coberta de gelo e neve, aos pés do Fitz Roy",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "fitz-roy-09.jpg",
+    "legenda": "A primeira luz da manhã no alto do Fitz Roy",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-10.jpg",
+    "legenda": "A laguna congelada e as montanhas em volta",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-11.jpg",
+    "legenda": "O gelo da laguna e o paredão de granito",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-12.jpg",
+    "legenda": "O Fitz Roy visto da margem coberta de neve",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "fitz-roy-13.jpg",
+    "legenda": "A Aguja Poincenot, à esquerda, e o Fitz Roy",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "fitz-roy-14.jpg",
+    "legenda": "Os picos de granito acima da neve",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-15.jpg",
+    "legenda": "As paredes do Fitz Roy e a Laguna de los Tres",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-16.jpg",
+    "legenda": "O topo do Fitz Roy começa a ganhar cor",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-17.jpg",
+    "legenda": "O sol chega às montanhas, e a laguna continua na sombra",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-18.jpg",
+    "legenda": "A Aguja Poincenot e o Fitz Roy iluminados pelo sol",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-19.jpg",
+    "legenda": "Luz e sombra na Laguna de los Tres",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "fitz-roy-20.jpg",
+    "legenda": "Uma rocha alaranjada pelo sol, com o Fitz Roy ao fundo",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "fitz-roy-21.jpg",
+    "legenda": "A manhã ilumina os picos acima do gelo",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-22.jpg",
+    "legenda": "O céu azul sobre o Fitz Roy e a neve marcada pelo vento",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "fitz-roy-23.jpg",
+    "legenda": "A placa na trilha indica o caminho para a Laguna de los Tres",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "fitz-roy-24.jpg",
+    "legenda": "A Laguna Capri congelada no fim do dia, com o Fitz Roy ao fundo",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "fitz-roy-25.jpg",
+    "legenda": "O Fitz Roy visto de longe, entre as nuvens",
+    "largura": 2016,
+    "altura": 1512
+   }
+  ]
+ },
+ {
   "id": "antigua",
   "nome": "Antigua Guatemala",
   "texto": "Sacatepéquez, Guatemala.",
