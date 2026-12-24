@@ -1,5 +1,48 @@
 const TRADUCOES={
  "en": {
+  "laguna-torre": {
+   "nome": "Laguna Torre Trail",
+   "texto": "El Chaltén, in Los Glaciares National Park, Argentina.",
+   "relato": "A trail straight out of a “snowy tale.”",
+   "abertura": [
+    "The trail starts in El Chaltén and is 9 kilometers long one way, with mostly gentle climbs. It follows the Fitz Roy river valley to the place where the river begins, Laguna Torre.",
+    "The laguna is formed by meltwater. The blocks of ice floating in it break off from Glaciar Grande, the glacier seen at the end of the valley.",
+    "The thinnest peak in the landscape is Cerro Torre, about 3,100 meters high. To its right stand Torre Egger, Punta Herron and Cerro Standhardt. Strong winds cover the top of Cerro Torre with a mushroom of ice, which makes the end of the climb even harder.",
+    "In 1959, the Italian Cesare Maestri said he had reached the summit, but most mountaineers doubt it. The first undisputed ascent was in 1974, by Daniele Chiappa, Mario Conti, Casimiro Ferrari and Pino Negri.",
+    "The lens-shaped clouds in some of the photos are called lenticular clouds. They form when wind passes over the mountains and the air rises and falls in waves."
+   ],
+   "fontes": [
+    "El Chaltén, trail guide",
+    "Los Glaciares National Park, trail brochure",
+    "Wikipedia in English",
+    "Met Office"
+   ],
+   "fotos": {
+    "laguna-torre-01.jpg": "The sign for kilometer 2 of 9, still in the half-light",
+    "laguna-torre-02.jpg": "The arrow on the trail and the first light on Cerro Solo, on the left, and Cerro Torre, on the right",
+    "laguna-torre-03.jpg": "Snow-covered branches and Cerro Solo in the light",
+    "laguna-torre-04.jpg": "Sunrise behind the snow-white trees",
+    "laguna-torre-05.jpg": "Pink sky over the snowy forest",
+    "laguna-torre-06.jpg": "The path leads toward Cerro Torre",
+    "laguna-torre-07.jpg": "The snow-covered forest with Cerro Torre in the background",
+    "laguna-torre-08.jpg": "The white forest and the needle of Cerro Torre",
+    "laguna-torre-09.jpg": "Dark water between snowy banks",
+    "laguna-torre-10.jpg": "The trail in the snow, with Cerro Solo on the left",
+    "laguna-torre-11.jpg": "The river runs down among the rocks, with Cerro Torre in the background",
+    "laguna-torre-12.jpg": "Cerro Torre and its neighboring spires above the forest",
+    "laguna-torre-13.jpg": "Blocks of ice on Laguna Torre, at the foot of Cerro Torre",
+    "laguna-torre-14.jpg": "Snow-covered logs at the edge of the laguna",
+    "laguna-torre-15.jpg": "Clouds reach Cerro Torre",
+    "laguna-torre-16.jpg": "A long cloud over the laguna and the mountains",
+    "laguna-torre-17.jpg": "Lenticular clouds, shaped like lenses, above the peaks",
+    "laguna-torre-18.jpg": "The half-frozen laguna under the clouds",
+    "laguna-torre-19.jpg": "Cerro Torre reflected in the water of the laguna",
+    "laguna-torre-20.jpg": "Glaciar Grande reaches the laguna, covered in pieces of ice",
+    "laguna-torre-21.jpg": "Ice that breaks off from Glaciar Grande floats on the laguna",
+    "laguna-torre-22.jpg": "Clouds cover the top of Cerro Torre",
+    "laguna-torre-23.jpg": "The crevasses of Glaciar Grande, above the laguna"
+   }
+  },
   "fitz-roy": {
    "nome": "Fitz Roy",
    "texto": "El Chaltén, in Los Glaciares National Park, Argentina.",
@@ -394,6 +437,49 @@ const TRADUCOES={
   }
  },
  "es": {
+  "laguna-torre": {
+   "nome": "Sendero Laguna Torre",
+   "texto": "El Chaltén, en el Parque Nacional Los Glaciares, Argentina.",
+   "relato": "Un camino de “cuento de nieves”.",
+   "abertura": [
+    "El sendero sale de El Chaltén y tiene 9 kilómetros solo de ida, casi siempre con subidas suaves. Acompaña el valle del río Fitz Roy hasta el lugar donde nace, la Laguna Torre.",
+    "La laguna se forma con el agua del deshielo. Los bloques que flotan en ella se desprenden del Glaciar Grande, el glaciar que aparece al fondo del valle.",
+    "El pico más fino del paisaje es el Cerro Torre, con unos 3.100 metros de altitud. A su derecha están la Torre Egger, la Punta Herron y el Cerro Standhardt. El viento fuerte cubre la cima del Cerro Torre con un hongo de hielo, que hace aún más difícil el final de la escalada.",
+    "En 1959, el italiano Cesare Maestri dijo haber llegado a la cumbre, pero la mayoría de los montañistas lo duda. La primera ascensión sin discusión es de 1974, hecha por Daniele Chiappa, Mario Conti, Casimiro Ferrari y Pino Negri.",
+    "Las nubes en forma de lente que aparecen en algunas fotos se llaman lenticulares. Se forman cuando el viento pasa por encima de las montañas y el aire sube y baja en ondas."
+   ],
+   "fontes": [
+    "El Chaltén, guía de senderos",
+    "Parque Nacional Los Glaciares, folleto de senderos",
+    "Wikipedia en inglés",
+    "Met Office"
+   ],
+   "fotos": {
+    "laguna-torre-01.jpg": "El cartel del kilómetro 2 de 9, todavía en la penumbra",
+    "laguna-torre-02.jpg": "La flecha en el sendero y la primera luz en el Cerro Solo, a la izquierda, y en el Cerro Torre, a la derecha",
+    "laguna-torre-03.jpg": "Las ramas cubiertas de nieve y el Cerro Solo iluminado",
+    "laguna-torre-04.jpg": "El amanecer detrás de los árboles blancos de nieve",
+    "laguna-torre-05.jpg": "El cielo rosado sobre el bosque nevado",
+    "laguna-torre-06.jpg": "El camino sigue hacia el Cerro Torre",
+    "laguna-torre-07.jpg": "El bosque cubierto de nieve y el Cerro Torre al fondo",
+    "laguna-torre-08.jpg": "El bosque blanco y la aguja del Cerro Torre",
+    "laguna-torre-09.jpg": "El agua oscura entre las orillas nevadas",
+    "laguna-torre-10.jpg": "El sendero en la nieve, con el Cerro Solo a la izquierda",
+    "laguna-torre-11.jpg": "El río baja entre las piedras, con el Cerro Torre al fondo",
+    "laguna-torre-12.jpg": "El Cerro Torre y las agujas vecinas sobre el bosque",
+    "laguna-torre-13.jpg": "Bloques de hielo en la Laguna Torre, a los pies del Cerro Torre",
+    "laguna-torre-14.jpg": "Troncos cubiertos de nieve a la orilla de la laguna",
+    "laguna-torre-15.jpg": "Las nubes llegan al Cerro Torre",
+    "laguna-torre-16.jpg": "Una nube alargada sobre la laguna y las montañas",
+    "laguna-torre-17.jpg": "Nubes lenticulares, en forma de lente, sobre los picos",
+    "laguna-torre-18.jpg": "La laguna medio congelada bajo las nubes",
+    "laguna-torre-19.jpg": "El Cerro Torre reflejado en el agua de la laguna",
+    "laguna-torre-20.jpg": "El Glaciar Grande llega a la laguna, cubierta de trozos de hielo",
+    "laguna-torre-21.jpg": "El hielo que se desprende del Glaciar Grande flota en la laguna",
+    "laguna-torre-22.jpg": "Las nubes cubren la cima del Cerro Torre",
+    "laguna-torre-23.jpg": "Las grietas del Glaciar Grande, sobre la laguna"
+   }
+  },
   "fitz-roy": {
    "nome": "Fitz Roy",
    "texto": "El Chaltén, en el Parque Nacional Los Glaciares, Argentina.",
