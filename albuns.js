@@ -1,6 +1,185 @@
 // Um bloco por viagem. Cada foto fica em "fotos" (grande) e em "mini" (para a galeria).
 const ALBUNS=[
  {
+  "id": "tikal",
+  "nome": "Cidade Maia de Tikal",
+  "texto": "Petén, Guatemala.",
+  "capa": "tikal-01.jpg",
+  "foco": "50% 70%",
+  "abertura": [
+   "Tikal foi uma das grandes cidades maias. Os primeiros moradores chegaram por volta de 800 a.C., e a cidade entrou em declínio perto do ano 900. Hoje as ruínas ficam dentro de um parque de 57.600 hectares de selva, Patrimônio Mundial da UNESCO desde 1979.",
+   "O Templo IV tem 64,6 metros. Foi construído por volta de 741, no reinado de Yik’in Chan K’awiil, que as placas chamam de Governante B. Lá do alto se veem os Templos I, II e III acima das árvores.",
+   "O Mundo Perdido é um conjunto de 38 estruturas. A Grande Pirâmide, com mais de 30 metros, servia para observar as estrelas e o ciclo do sol.",
+   "O Templo V tem mais de 50 metros e está voltado para o norte. Segundo a placa, foi o primeiro dos grandes templos da cidade. Perto dele, a Praça dos Sete Templos tem três campos de jogo de bola lado a lado.",
+   "As partes da cidade eram ligadas por calçadas elevadas, as sacbé, que quer dizer “caminho branco”. No meio de uma delas, a Calzada Maler, fica o Petrogravado nº 1: um prisioneiro, provavelmente um nobre de uma cidade rival, talhado na rocha entre 740 e 750."
+  ],
+  "fontes": [
+   {
+    "nome": "Placas do Parque Nacional Tikal"
+   },
+   {
+    "nome": "UNESCO",
+    "url": "https://whc.unesco.org/en/list/64"
+   },
+   {
+    "nome": "Wikipédia em inglês, Templo IV",
+    "url": "https://en.wikipedia.org/wiki/Tikal_Temple_IV"
+   }
+  ],
+  "fotos": [
+   {
+    "arquivo": "tikal-01.jpg",
+    "legenda": "O Templo IV acima da selva, visto do Mundo Perdido",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-02.jpg",
+    "legenda": "Vista do alto do Templo IV: os Templos I e II ao longe e o Templo III à direita",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-03.jpg",
+    "legenda": "Os Templos II e I acima das árvores",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-04.jpg",
+    "legenda": "O Templo III visto de lado",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-05.jpg",
+    "legenda": "A selva de Tikal, com o Templo III à esquerda",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-06.jpg",
+    "legenda": "O Templo IV e a selva sob as nuvens",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-07.jpg",
+    "legenda": "A placa do Templo IV, ao lado da escadaria",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-08.jpg",
+    "legenda": "A placa do Mundo Perdido diante da Grande Pirâmide",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-09.jpg",
+    "legenda": "A Grande Pirâmide do Mundo Perdido",
+    "largura": 1956,
+    "altura": 1512
+   },
+   {
+    "arquivo": "tikal-10.jpg",
+    "legenda": "Um templo coberto de musgo",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-11.jpg",
+    "legenda": "A placa da Praça dos Sete Templos. Foto da placa: AECID",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-12.jpg",
+    "legenda": "O Templo V entre as árvores",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-13.jpg",
+    "legenda": "A placa do Templo V",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-14.jpg",
+    "legenda": "O mapa do parque",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "tikal-15.jpg",
+    "legenda": "Uma pirâmide atrás das árvores",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-16.jpg",
+    "legenda": "Estelas e altares diante da pirâmide",
+    "largura": 1534,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-17.jpg",
+    "legenda": "A placa do Petrogravado nº 1",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "tikal-18.jpg",
+    "legenda": "Glifos maias talhados na rocha",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "tikal-19.jpg",
+    "legenda": "A placa da Zona Norte",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "tikal-20.jpg",
+    "legenda": "Templo na Zona Norte",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-21.jpg",
+    "legenda": "Degraus de pedra tomados pelo musgo",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "tikal-22.jpg",
+    "legenda": "Ruínas entre as árvores",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "tikal-23.jpg",
+    "legenda": "Muros antigos e, ao fundo, o alto de um templo",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "tikal-24.jpg",
+    "legenda": "Construções de pedra ao redor do gramado",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "tikal-25.jpg",
+    "legenda": "A placa do chechén negro, árvore que irrita a pele e os olhos",
+    "largura": 1512,
+    "altura": 2016
+   }
+  ]
+ },
+ {
   "id": "ushuaia",
   "nome": "Ushuaia, o fim do mundo",
   "texto": "Terra do Fogo, Argentina.",
