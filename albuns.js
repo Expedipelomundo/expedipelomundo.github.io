@@ -177,7 +177,8 @@ const ALBUNS=[
     "largura": 1512,
     "altura": 2016
    }
-  ]
+  ],
+  "relato": "Tikal, um mundo perdido em meio à selva."
  },
  {
   "id": "ushuaia",
