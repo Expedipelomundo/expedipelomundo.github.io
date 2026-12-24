@@ -1,5 +1,33 @@
 const TRADUCOES={
  "en": {
+  "uyuni": {
+   "nome": "Uyuni",
+   "texto": "Salar de Uyuni and surroundings, Bolivia.",
+   "abertura": [
+    "The Salar de Uyuni is in southwestern Bolivia, at about 3,650 meters above sea level. It is the largest salt flat in the world, covering more than 10,000 square kilometers.",
+    "Ancient lakes once covered the region. When they dried up, they left a crust of salt behind. After rain, a thin layer of water turns it all into a huge mirror.",
+    "The patterns on the ground are common in salt flats. A 2023 study explains that salty water circulates beneath the crust, and salt builds up faster along the edges of each shape.",
+    "The Dakar monument was built from blocks of salt in 2014, when the rally came through Bolivia for the first time. Next to it are the flags, many of them left by visitors.",
+    "The Train Cemetery is 3 kilometers from the town of Uyuni, with locomotives abandoned since the mining collapse of the 1940s. The metal sculptures stand near the trains. A group of artists from Uyuni, Metal Art Uyuni, makes pieces like these from scrap collected in the area."
+   ],
+   "fontes": [
+    "Wikipedia in English",
+    "Science News",
+    "Huillca Expedition",
+    "eju.tv"
+   ],
+   "fotos": {
+    "uyuni-01.jpg": "Two scrap-metal robots in the desert, reminiscent of the Transformers",
+    "uyuni-02.jpg": "The metal robots under the blue sky",
+    "uyuni-03.jpg": "A winged horse and a dragon made of scrap metal",
+    "uyuni-04.jpg": "The dragon with its wings spread, next to the winged horse",
+    "uyuni-05.jpg": "Science fiction characters in metal, with old trains in the background",
+    "uyuni-06.jpg": "An old truck outside a guesthouse",
+    "uyuni-07.jpg": "The salt monument to the Dakar Rally, on the Salar de Uyuni",
+    "uyuni-08.jpg": "Flags of many countries in the wind, including Brazil’s",
+    "uyuni-09.jpg": "The patterns in the salt stretch to the horizon"
+   }
+  },
   "laguna-torre": {
    "nome": "Laguna Torre Trail",
    "texto": "El Chaltén, in Los Glaciares National Park, Argentina.",
@@ -480,6 +508,34 @@ const TRADUCOES={
   }
  },
  "es": {
+  "uyuni": {
+   "nome": "Uyuni",
+   "texto": "Salar de Uyuni y alrededores, Bolivia.",
+   "abertura": [
+    "El Salar de Uyuni está en el suroeste de Bolivia, a unos 3.650 metros de altitud. Es el desierto de sal más grande del mundo, con más de 10.000 kilómetros cuadrados.",
+    "Lagos muy antiguos cubrían la región. Cuando se secaron, dejaron en su lugar una costra de sal. Después de la lluvia, una capa fina de agua lo convierte todo en un gran espejo.",
+    "Los dibujos en el suelo son comunes en los desiertos de sal. Un estudio de 2023 explica que el agua salada circula debajo de la costra, y la sal se acumula más en los bordes de cada figura.",
+    "El monumento Dakar se hizo con bloques de sal en 2014, cuando el rally pasó por Bolivia por primera vez. A su lado están las banderas, muchas dejadas por visitantes.",
+    "A 3 kilómetros de la ciudad de Uyuni está el Cementerio de Trenes, con locomotoras abandonadas desde la crisis de la minería, en los años 1940. Las esculturas de metal aparecen cerca de los trenes. Un grupo de artistas de Uyuni, Metal Art Uyuni, hace este tipo de piezas con chatarra recogida en la región."
+   ],
+   "fontes": [
+    "Wikipedia en inglés",
+    "Science News",
+    "Huillca Expedition",
+    "eju.tv"
+   ],
+   "fotos": {
+    "uyuni-01.jpg": "Dos robots de chatarra en el desierto, que recuerdan a los Transformers",
+    "uyuni-02.jpg": "Los robots de metal bajo el cielo azul",
+    "uyuni-03.jpg": "Un caballo alado y un dragón hechos de chatarra",
+    "uyuni-04.jpg": "El dragón con las alas abiertas, junto al caballo alado",
+    "uyuni-05.jpg": "Personajes de ciencia ficción en metal, con trenes antiguos al fondo",
+    "uyuni-06.jpg": "Un camión antiguo en la puerta de un alojamiento",
+    "uyuni-07.jpg": "El monumento de sal del rally Dakar, en el Salar de Uyuni",
+    "uyuni-08.jpg": "Banderas de varios países al viento, entre ellas la de Brasil",
+    "uyuni-09.jpg": "Los dibujos de la sal llegan hasta el horizonte"
+   }
+  },
   "laguna-torre": {
    "nome": "Sendero Laguna Torre",
    "texto": "El Chaltén, en el Parque Nacional Los Glaciares, Argentina.",

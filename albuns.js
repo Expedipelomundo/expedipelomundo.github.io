@@ -1,6 +1,95 @@
 // Um bloco por viagem. Cada foto fica em "fotos" (grande) e em "mini" (para a galeria).
 const ALBUNS=[
  {
+  "id": "uyuni",
+  "nome": "Uyuni",
+  "texto": "Salar de Uyuni e arredores, Bolívia.",
+  "pais": "BO",
+  "capa": "uyuni-09.jpg",
+  "foco": "50% 78%",
+  "abertura": [
+   "O Salar de Uyuni fica no sudoeste da Bolívia, a cerca de 3.650 metros de altitude. É o maior deserto de sal do mundo, com mais de 10.000 quilômetros quadrados.",
+   "Lagos muito antigos cobriam a região. Quando secaram, deixaram no lugar uma crosta de sal. Depois da chuva, uma camada fina de água transforma tudo em um grande espelho.",
+   "Os desenhos no chão são comuns em desertos de sal. Um estudo de 2023 explica que a água salgada circula embaixo da crosta, e o sal se acumula mais nas bordas de cada figura.",
+   "O monumento Dakar foi feito com blocos de sal em 2014, quando o rali passou pela Bolívia pela primeira vez. Ao lado dele ficam as bandeiras, muitas deixadas por visitantes.",
+   "A 3 quilômetros da cidade de Uyuni fica o Cemitério de Trens, com locomotivas abandonadas desde a crise da mineração, nos anos 1940. As esculturas de metal aparecem perto dos trens. Um grupo de artistas de Uyuni, o Metal Art Uyuni, faz esse tipo de peça com sucata recolhida na região."
+  ],
+  "fontes": [
+   {
+    "nome": "Wikipédia em inglês",
+    "url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+   },
+   {
+    "nome": "Science News",
+    "url": "https://www.sciencenews.org/article/geometric-patterns-salt-flats-worldwide"
+   },
+   {
+    "nome": "Huillca Expedition",
+    "url": "https://www.huillcaexpedition.com/blog/dakar-monument-uyuni"
+   },
+   {
+    "nome": "eju.tv",
+    "url": "https://eju.tv/?p=3091434"
+   }
+  ],
+  "fotos": [
+   {
+    "arquivo": "uyuni-01.jpg",
+    "legenda": "Dois robôs de sucata no deserto, que lembram os Transformers",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "uyuni-02.jpg",
+    "legenda": "Os robôs de metal sob o céu azul",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "uyuni-03.jpg",
+    "legenda": "Um cavalo alado e um dragão feitos de sucata",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "uyuni-04.jpg",
+    "legenda": "O dragão de asas abertas, ao lado do cavalo alado",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "uyuni-05.jpg",
+    "legenda": "Personagens de ficção científica em metal, com trens antigos ao fundo",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "uyuni-06.jpg",
+    "legenda": "Um caminhão antigo na porta de um alojamento",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "uyuni-07.jpg",
+    "legenda": "O monumento de sal do rali Dakar, no Salar de Uyuni",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "uyuni-08.jpg",
+    "legenda": "Bandeiras de vários países ao vento, entre elas a do Brasil",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "uyuni-09.jpg",
+    "legenda": "Os desenhos do sal vão até o horizonte",
+    "largura": 1512,
+    "altura": 2016
+   }
+  ]
+ },
+ {
   "id": "laguna-torre",
   "nome": "Sendero Laguna Torre",
   "texto": "El Chaltén, no Parque Nacional Los Glaciares, Argentina.",
