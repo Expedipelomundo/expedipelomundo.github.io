@@ -2068,13 +2068,13 @@ const ALBUNS=[
    },
    {
     "arquivo": "huayhuash-51.jpg",
-    "legenda": "As rochas alaranjadas refletidas na laguna",
+    "legenda": "A pequena laguna que alimenta a Darwincocha",
     "largura": 2016,
     "altura": 1512
    },
    {
     "arquivo": "huayhuash-52.jpg",
-    "legenda": "Uma laguna transparente cercada de pedra",
+    "legenda": "Rochas alaranjadas refletidas na pequena laguna, acima da Darwincocha",
     "largura": 2576,
     "altura": 1042,
     "destaque": true
