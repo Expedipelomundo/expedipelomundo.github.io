@@ -1747,7 +1747,8 @@ const ALBUNS=[
    "A Laguna Carhuacocha, das fotos com os picos refletidos na água, fica no lado leste, a cerca de 4.150 metros de altitude.",
    "Ali perto está o Siula Grande, com 6.344 metros. Em 1985, o britânico Joe Simpson quebrou a perna na descida dessa montanha e sobreviveu. Ele contou a história no livro “Touching the Void”, que virou filme em 2003.",
    "Depois das lagunas Gangrajanca, Siula e Quesillacocha, a trilha sobe até o Paso Siula, a 4.800 metros. Mais adiante, o Paso Trapecio, a cerca de 5.000 metros, passa ao lado da geleira do Nevado Trapecio. Do outro lado fica o acampamento Pampacuyoc. Perto do fim do circuito, a trilha passa acima das lagunas Jahuacocha e Solteracocha.",
-   "Desde 2002, a cordilheira é uma área protegida, a Zona Reservada Cordilheira Huayhuash."
+   "Desde 2002, a cordilheira é uma área protegida, a Zona Reservada Cordilheira Huayhuash.",
+   "A rota desta caminhada, registrada no Wikiloc, tem 123,71 quilômetros e 6.580 metros de subida acumulada."
   ],
   "fontes": [
    {
@@ -2158,7 +2159,8 @@ const ALBUNS=[
     "largura": 1512,
     "altura": 2016
    }
-  ]
+  ],
+  "rota": "https://loc.wiki/t/184323672?h=3z5r6bgnyp&wa=so&la=es"
  },
  {
   "id": "quatro-lagunas",

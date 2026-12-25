@@ -431,7 +431,8 @@ const TRADUCOES={
     "Laguna Carhuacocha, in the photos with the peaks reflected in the water, is on the eastern side, at about 4,150 meters.",
     "Nearby stands Siula Grande, at 6,344 meters. In 1985, the British climber Joe Simpson broke his leg while coming down this mountain and survived. He told the story in the book “Touching the Void,” which became a film in 2003.",
     "After the lakes Gangrajanca, Siula and Quesillacocha, the trail climbs to Paso Siula, at 4,800 meters. Farther on, Paso Trapecio, at about 5,000 meters, passes beside the glacier of Nevado Trapecio. On the other side is the Pampacuyoc campsite. Near the end of the circuit, the trail passes above the lakes Jahuacocha and Solteracocha.",
-    "Since 2002, the range has been a protected area, the Cordillera Huayhuash Reserved Zone."
+    "Since 2002, the range has been a protected area, the Cordillera Huayhuash Reserved Zone.",
+    "The route of this hike, recorded on Wikiloc, is 123.71 kilometers long, with 6,580 meters of total climbing."
    ],
    "fontes": [
     "Andina news agency",
@@ -986,7 +987,8 @@ const TRADUCOES={
     "La Laguna Carhuacocha, la de las fotos con los picos reflejados en el agua, está en el lado este, a unos 4.150 metros de altitud.",
     "Cerca de allí está el Siula Grande, con 6.344 metros. En 1985, el británico Joe Simpson se rompió la pierna al bajar de esa montaña y sobrevivió. Contó la historia en el libro “Touching the Void”, que se convirtió en película en 2003.",
     "Después de las lagunas Gangrajanca, Siula y Quesillacocha, el sendero sube hasta el Paso Siula, a 4.800 metros. Más adelante, el Paso Trapecio, a unos 5.000 metros, pasa al lado del glaciar del Nevado Trapecio. Al otro lado está el campamento Pampacuyoc. Cerca del final del circuito, el sendero pasa por encima de las lagunas Jahuacocha y Solteracocha.",
-    "Desde 2002, la cordillera es un área protegida, la Zona Reservada Cordillera Huayhuash."
+    "Desde 2002, la cordillera es un área protegida, la Zona Reservada Cordillera Huayhuash.",
+    "La ruta de esta caminata, registrada en Wikiloc, tiene 123,71 kilómetros y 6.580 metros de subida acumulada."
    ],
    "fontes": [
     "Agencia Andina",
