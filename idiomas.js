@@ -506,7 +506,23 @@ const TRADUCOES={
     "huayhuash-62.jpg": "The trail on the right and the whole range on the horizon",
     "huayhuash-63.jpg": "From above, the snowy peaks and bands of red earth",
     "huayhuash-64.jpg": "Laguna Jahuacocha, below, and Solteracocha, higher up",
-    "huayhuash-65.jpg": "Lagunas Jahuacocha and Solteracocha at the foot of the snowy peaks"
+    "huayhuash-65.jpg": "Lagunas Jahuacocha and Solteracocha at the foot of the snowy peaks",
+    "huayhuash-66.jpg": "The last sun turns the peaks gold above the Jahuacocha valley",
+    "huayhuash-67.jpg": "The hillside glowing orange at sunset, above the lakes",
+    "huayhuash-68.jpg": "The light climbs the mountains as the valley darkens",
+    "huayhuash-69.jpg": "Reaching the Jahuacocha valley at the end of the day",
+    "huayhuash-70.jpg": "A cross on the hill, facing the wall of snow",
+    "huayhuash-71.jpg": "Sunrise at the door of the tent, at the Jahuacocha campsite",
+    "huayhuash-72.jpg": "The open field of the valley, at the foot of the range",
+    "huayhuash-73.jpg": "Birds take flight near the lake",
+    "huayhuash-74.jpg": "Golden grass and the peaks among the clouds",
+    "huayhuash-75.jpg": "The tent at the Jahuacocha campsite, at dusk",
+    "huayhuash-76.jpg": "The whole valley in shades of copper",
+    "huayhuash-77.jpg": "Only the peaks still catch the sunlight",
+    "huayhuash-78.jpg": "The blue water of Laguna Jahuacocha among the reeds",
+    "huayhuash-79.jpg": "The shore of Jahuacocha, with rocks and trees",
+    "huayhuash-80.jpg": "A cow poses in front of the rock wall",
+    "huayhuash-81.jpg": "The cow, the water and the rock wall across the lake"
    }
   },
   "quatro-lagunas": {
@@ -1063,7 +1079,23 @@ const TRADUCOES={
     "huayhuash-62.jpg": "El sendero a la derecha y toda la cordillera en el horizonte",
     "huayhuash-63.jpg": "Desde lo alto, los picos nevados y las franjas de tierra roja",
     "huayhuash-64.jpg": "La Laguna Jahuacocha, abajo, y la Solteracocha, más arriba",
-    "huayhuash-65.jpg": "Las lagunas Jahuacocha y Solteracocha a los pies de los picos nevados"
+    "huayhuash-65.jpg": "Las lagunas Jahuacocha y Solteracocha a los pies de los picos nevados",
+    "huayhuash-66.jpg": "El último sol dora los picos sobre el valle de la Jahuacocha",
+    "huayhuash-67.jpg": "La ladera anaranjada del atardecer, sobre las lagunas",
+    "huayhuash-68.jpg": "La luz sube por las montañas mientras el valle oscurece",
+    "huayhuash-69.jpg": "La llegada al valle de la Jahuacocha al final del día",
+    "huayhuash-70.jpg": "Una cruz en la colina, frente a la pared de nieve",
+    "huayhuash-71.jpg": "El sol sale en la puerta de la carpa, en el campamento Jahuacocha",
+    "huayhuash-72.jpg": "El campo abierto del valle, a los pies de la cordillera",
+    "huayhuash-73.jpg": "Aves levantan vuelo cerca de la laguna",
+    "huayhuash-74.jpg": "El pasto dorado y los picos entre las nubes",
+    "huayhuash-75.jpg": "La carpa en el campamento Jahuacocha, al atardecer",
+    "huayhuash-76.jpg": "Todo el valle en tonos de cobre",
+    "huayhuash-77.jpg": "Solo los picos reciben todavía la luz del sol",
+    "huayhuash-78.jpg": "El agua azul de la Laguna Jahuacocha entre los juncos",
+    "huayhuash-79.jpg": "La orilla de la Jahuacocha, con piedras y árboles",
+    "huayhuash-80.jpg": "Una vaca posa frente al paredón de piedra",
+    "huayhuash-81.jpg": "La vaca, el agua y el paredón al otro lado de la laguna"
    }
   },
   "quatro-lagunas": {

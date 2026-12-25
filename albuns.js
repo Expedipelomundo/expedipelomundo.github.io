@@ -2200,6 +2200,102 @@ const ALBUNS=[
     "legenda": "As lagunas Jahuacocha e Solteracocha aos pés dos picos nevados",
     "largura": 1512,
     "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-66.jpg",
+    "legenda": "O último sol doura os picos sobre o vale da Jahuacocha",
+    "largura": 1920,
+    "altura": 1080
+   },
+   {
+    "arquivo": "huayhuash-67.jpg",
+    "legenda": "A encosta alaranjada do entardecer, acima das lagunas",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-68.jpg",
+    "legenda": "A luz sobe pelas montanhas enquanto o vale escurece",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-69.jpg",
+    "legenda": "A chegada ao vale da Jahuacocha no fim do dia",
+    "largura": 2576,
+    "altura": 1449
+   },
+   {
+    "arquivo": "huayhuash-70.jpg",
+    "legenda": "Uma cruz na colina, diante da parede de neve",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-71.jpg",
+    "legenda": "O sol nasce na porta da barraca, no acampamento Jahuacocha",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-72.jpg",
+    "legenda": "O campo aberto do vale, aos pés da cordilheira",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-73.jpg",
+    "legenda": "Aves levantam voo perto da laguna",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-74.jpg",
+    "legenda": "O capim dourado e os picos entre as nuvens",
+    "largura": 2576,
+    "altura": 1450
+   },
+   {
+    "arquivo": "huayhuash-75.jpg",
+    "legenda": "A barraca no acampamento Jahuacocha, ao entardecer",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-76.jpg",
+    "legenda": "O vale inteiro em tons de cobre",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-77.jpg",
+    "legenda": "Só os picos ainda recebem a luz do sol",
+    "largura": 2576,
+    "altura": 1450
+   },
+   {
+    "arquivo": "huayhuash-78.jpg",
+    "legenda": "A água azul da Laguna Jahuacocha entre os juncos",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-79.jpg",
+    "legenda": "A margem da Jahuacocha, com pedras e árvores",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-80.jpg",
+    "legenda": "Uma vaca posa diante do paredão de pedra",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-81.jpg",
+    "legenda": "A vaca, a água e o paredão do outro lado da laguna",
+    "largura": 1512,
+    "altura": 2016
    }
   ],
   "rota": "https://loc.wiki/t/184323672?h=3z5r6bgnyp&wa=so&la=es",
