@@ -7,11 +7,13 @@ const TRADUCOES={
    "abertura": [
     "Choquequirao, “cradle of gold” in Quechua, is an Inca city at about 3,050 meters above sea level, built in the fifteenth and sixteenth centuries. It can only be reached on foot or by mule, and much of it has never been excavated.",
     "The top of the hill in the photos was leveled to form a platform of about 30 by 50 meters.",
+    "On the western slope, the terrace walls hold llamas drawn with white stones. The place is known as Llamas del Sol. Archaeologists have recorded 25 figures there, and the largest are almost 2 meters tall. They were discovered in 2004.",
     "In the first half of 2022, the site had 2,353 visitors, compared with almost 413,000 at Machu Picchu."
    ],
    "fontes": [
     "National Geographic",
-    "Wikipedia in English"
+    "Wikipedia in English",
+    "Echevarría and Valencia, on the llamas"
    ],
    "fotos": {
     "choquequirao-01.jpg": "Flowers along the trail, on the way in to Choquequirao",
@@ -33,7 +35,35 @@ const TRADUCOES={
     "choquequirao-17.jpg": "Doorways and niches in the long stone wall",
     "choquequirao-18.jpg": "The grassy plaza and the hill at the end of the ridge",
     "choquequirao-19.jpg": "The path between the wall and the drop",
-    "choquequirao-20.jpg": "The plaza and the terraces on the mountainside"
+    "choquequirao-20.jpg": "The plaza and the terraces on the mountainside",
+    "choquequirao-21.jpg": "Morning mist rises from the valley",
+    "choquequirao-22.jpg": "Stone walls on several levels",
+    "choquequirao-23.jpg": "The stone walls facing the cloud-covered mountain",
+    "choquequirao-24.jpg": "A passage between the buildings",
+    "choquequirao-25.jpg": "A row of niches in the stone wall",
+    "choquequirao-26.jpg": "Inca terraces on the slope, below the clouds",
+    "choquequirao-27.jpg": "The plaza appears through the branches",
+    "choquequirao-28.jpg": "The Inca city among the clouds",
+    "choquequirao-29.jpg": "The mist takes over the mountain",
+    "choquequirao-30.jpg": "The clouds lift, and the terraces appear",
+    "choquequirao-31.jpg": "The mountain ridge, with ruins on two levels",
+    "choquequirao-32.jpg": "The leveled top of the hill, ringed with stones",
+    "choquequirao-33.jpg": "The sun broke through the clouds right over the main plaza. The Inca was happy to welcome me",
+    "choquequirao-34.jpg": "Choquequirao in the sun, under a clearing sky",
+    "choquequirao-35.jpg": "A stone doorway in front of the plaza and the terraces",
+    "choquequirao-36.jpg": "The same doorway, with the whole mountain behind it",
+    "choquequirao-37.jpg": "The terraces drop toward the Apurímac River",
+    "choquequirao-38.jpg": "High walls at the edge of the drop",
+    "choquequirao-39.jpg": "Expedi walks down the Inca stairway, with the Apurímac far below",
+    "choquequirao-40.jpg": "The terraces climb the steep slope",
+    "choquequirao-41.jpg": "Expedi on the way up between the terraces",
+    "choquequirao-42.jpg": "The llama sector, across the slope",
+    "choquequirao-43.jpg": "The llama terraces, clinging to the mountain",
+    "choquequirao-44.jpg": "White stone llamas on the terrace walls",
+    "choquequirao-45.jpg": "A break at the edge of the terraces, above the Apurímac",
+    "choquequirao-46.jpg": "A zigzag of light stones in the Inca wall",
+    "choquequirao-47.jpg": "The flat-topped hill and the ruins along the ridge",
+    "choquequirao-48.jpg": "Choquequirao on the mountain, above the deep valley"
    }
   },
   "uyuni": {
@@ -643,11 +673,13 @@ const TRADUCOES={
    "abertura": [
     "Choquequirao, “cuna de oro” en quechua, es una ciudad inca a unos 3.050 metros de altitud, construida entre los siglos XV y XVI. Solo se llega a pie o en mula, y buena parte de ella todavía no fue excavada.",
     "La cima del cerro que aparece en las fotos fue aplanada para formar una plataforma de unos 30 por 50 metros.",
+    "En la ladera oeste, los muros de los andenes tienen llamas dibujadas con piedras blancas. El lugar se conoce como Llamas del Sol. Los arqueólogos registraron allí 25 figuras, y las más grandes miden casi 2 metros de altura. El descubrimiento fue en 2004.",
     "En el primer semestre de 2022, el lugar recibió 2.353 visitantes, frente a casi 413.000 en Machu Picchu."
    ],
    "fontes": [
     "National Geographic",
-    "Wikipedia en inglés"
+    "Wikipedia en inglés",
+    "Echevarría y Valencia, sobre las llamas"
    ],
    "fotos": {
     "choquequirao-01.jpg": "Flores en el sendero, al llegar a Choquequirao",
@@ -669,7 +701,35 @@ const TRADUCOES={
     "choquequirao-17.jpg": "Puertas y nichos en la larga pared de piedra",
     "choquequirao-18.jpg": "La plaza de césped y el cerro al final de la cresta",
     "choquequirao-19.jpg": "El camino entre el muro y el precipicio",
-    "choquequirao-20.jpg": "La plaza y los andenes en la ladera de la montaña"
+    "choquequirao-20.jpg": "La plaza y los andenes en la ladera de la montaña",
+    "choquequirao-21.jpg": "La neblina de la mañana sube por el valle",
+    "choquequirao-22.jpg": "Muros de piedra en varios niveles",
+    "choquequirao-23.jpg": "Las paredes de piedra frente a la montaña cubierta",
+    "choquequirao-24.jpg": "Un pasillo entre las construcciones",
+    "choquequirao-25.jpg": "Una fila de nichos en la pared de piedra",
+    "choquequirao-26.jpg": "Andenes incas en la ladera, bajo las nubes",
+    "choquequirao-27.jpg": "La plaza aparece entre las ramas",
+    "choquequirao-28.jpg": "La ciudad inca entre las nubes",
+    "choquequirao-29.jpg": "La neblina se apodera de la montaña",
+    "choquequirao-30.jpg": "Las nubes suben y aparecen los andenes",
+    "choquequirao-31.jpg": "La cresta de la montaña, con las ruinas en dos niveles",
+    "choquequirao-32.jpg": "La cima aplanada del cerro, rodeada de piedras",
+    "choquequirao-33.jpg": "El sol se abrió entre las nubes justo sobre la plaza central. El Inca estaba feliz de recibirme",
+    "choquequirao-34.jpg": "Choquequirao bajo el sol, con el cielo casi despejado",
+    "choquequirao-35.jpg": "Una puerta de piedra frente a la plaza y los andenes",
+    "choquequirao-36.jpg": "La misma puerta, con toda la montaña al fondo",
+    "choquequirao-37.jpg": "Los andenes bajan hacia el río Apurímac",
+    "choquequirao-38.jpg": "Muros altos al borde del abismo",
+    "choquequirao-39.jpg": "Expedi baja la escalinata inca, con el Apurímac allá abajo",
+    "choquequirao-40.jpg": "Los andenes suben por la ladera empinada",
+    "choquequirao-41.jpg": "Expedi en la subida entre los andenes",
+    "choquequirao-42.jpg": "El sector de las llamas, al otro lado de la ladera",
+    "choquequirao-43.jpg": "Los andenes de las llamas, colgados de la montaña",
+    "choquequirao-44.jpg": "Llamas de piedra blanca en los muros de los andenes",
+    "choquequirao-45.jpg": "Una pausa al borde de los andenes, sobre el Apurímac",
+    "choquequirao-46.jpg": "Un zigzag de piedras claras en el muro inca",
+    "choquequirao-47.jpg": "El cerro de cima aplanada y las ruinas a lo largo de la cresta",
+    "choquequirao-48.jpg": "Choquequirao en la montaña, sobre el valle profundo"
    }
   },
   "uyuni": {

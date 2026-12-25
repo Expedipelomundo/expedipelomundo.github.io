@@ -14,6 +14,7 @@ const ALBUNS=[
   "abertura": [
    "Choquequirao, “berço de ouro” em quéchua, é uma cidade inca a cerca de 3.050 metros de altitude, erguida entre os séculos XV e XVI. Só se chega a pé ou de mula, e boa parte dela ainda não foi escavada.",
    "O topo do morro que aparece nas fotos foi aplainado para formar uma plataforma de cerca de 30 por 50 metros.",
+   "Na encosta oeste, os muros dos terraços têm lhamas desenhadas com pedras brancas. O lugar é conhecido como Llamas del Sol. Os arqueólogos registraram 25 figuras ali, e as maiores têm quase 2 metros de altura. A descoberta foi em 2004.",
    "No primeiro semestre de 2022, o lugar recebeu 2.353 visitantes, contra quase 413.000 em Machu Picchu."
   ],
   "fontes": [
@@ -24,6 +25,10 @@ const ALBUNS=[
    {
     "nome": "Wikipédia em inglês",
     "url": "https://en.wikipedia.org/wiki/Choquequirao"
+   },
+   {
+    "nome": "Echevarría e Valencia, sobre as lhamas",
+    "url": "https://alicia.concytec.gob.pe/vufind/Record/1818-4758_5122e23d9d41db2981f084945dc30c2c/Details"
    }
   ],
   "fotos": [
@@ -146,6 +151,175 @@ const ALBUNS=[
     "legenda": "A praça e os terraços na encosta da montanha",
     "largura": 2016,
     "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-21.jpg",
+    "legenda": "A neblina da manhã sobe pelo vale",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-22.jpg",
+    "legenda": "Muros de pedra em vários níveis",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-23.jpg",
+    "legenda": "As paredes de pedra diante da montanha encoberta",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-24.jpg",
+    "legenda": "Um corredor entre as construções",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-25.jpg",
+    "legenda": "Uma fileira de nichos na parede de pedra",
+    "largura": 2576,
+    "altura": 1932
+   },
+   {
+    "arquivo": "choquequirao-26.jpg",
+    "legenda": "Terraços incas na encosta, sob as nuvens",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-27.jpg",
+    "legenda": "A praça aparece entre os galhos",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-28.jpg",
+    "legenda": "A cidade inca entre as nuvens",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-29.jpg",
+    "legenda": "A neblina toma conta da montanha",
+    "largura": 1134,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-30.jpg",
+    "legenda": "As nuvens sobem, e os terraços aparecem",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-31.jpg",
+    "legenda": "A crista da montanha, com as ruínas em dois níveis",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-32.jpg",
+    "legenda": "O topo aplainado do morro, cercado de pedras",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-33.jpg",
+    "legenda": "O sol abriu entre as nuvens justo sobre a praça central. O Inca estava feliz em me receber",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-34.jpg",
+    "legenda": "Choquequirao sob o sol, com o céu quase aberto",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-35.jpg",
+    "legenda": "Uma porta de pedra diante da praça e dos terraços",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-36.jpg",
+    "legenda": "A mesma porta, com a montanha inteira ao fundo",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-37.jpg",
+    "legenda": "Os terraços descem em direção ao rio Apurímac",
+    "largura": 1464,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-38.jpg",
+    "legenda": "Muros altos na beira do abismo",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-39.jpg",
+    "legenda": "Expedi desce a escadaria inca, com o Apurímac lá embaixo",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-40.jpg",
+    "legenda": "Os terraços sobem pela encosta íngreme",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-41.jpg",
+    "legenda": "Expedi na subida entre os terraços",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-42.jpg",
+    "legenda": "O setor das lhamas, do outro lado da encosta",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-43.jpg",
+    "legenda": "Os terraços das lhamas, pendurados na montanha",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-44.jpg",
+    "legenda": "Lhamas de pedra branca nos muros dos terraços",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-45.jpg",
+    "legenda": "Uma pausa na beira dos terraços, acima do Apurímac",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-46.jpg",
+    "legenda": "Um zigue-zague de pedras claras no muro inca",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-47.jpg",
+    "legenda": "O morro de topo aplainado e as ruínas ao longo da crista",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-48.jpg",
+    "legenda": "Choquequirao na montanha, acima do vale profundo",
+    "largura": 2576,
+    "altura": 1659,
+    "destaque": true
    }
   ]
  },
