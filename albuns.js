@@ -1746,6 +1746,7 @@ const ALBUNS=[
    "O circuito clássico dá a volta na cordilheira. São cerca de 120 quilômetros, e a caminhada costuma levar de 10 a 14 dias.",
    "A Laguna Carhuacocha, das fotos com os picos refletidos na água, fica no lado leste, a cerca de 4.150 metros de altitude.",
    "Ali perto está o Siula Grande, com 6.344 metros. Em 1985, o britânico Joe Simpson quebrou a perna na descida dessa montanha e sobreviveu. Ele contou a história no livro “Touching the Void”, que virou filme em 2003.",
+   "Depois das lagunas Gangrajanca, Siula e Quesillacocha, a trilha sobe até o Paso Siula, a 4.800 metros. Mais adiante, o Paso Trapecio, a cerca de 5.000 metros, passa ao lado da geleira do Nevado Trapecio. Do outro lado fica o acampamento Pampacuyoc.",
    "Desde 2002, a cordilheira é uma área protegida, a Zona Reservada Cordilheira Huayhuash."
   ],
   "fontes": [
@@ -1768,6 +1769,10 @@ const ALBUNS=[
    {
     "nome": "Siula Grande",
     "url": "https://en.wikipedia.org/wiki/Siula_Grande"
+   },
+   {
+    "nome": "Monkey’s Tale",
+    "url": "https://monkeystale.ca/2022/08/30/trekking-in-perus-cordillera-huayhuash-part-2-huayhuash-to-huayllapa/"
    }
   ],
   "fotos": [
@@ -1971,6 +1976,122 @@ const ALBUNS=[
     "legenda": "Cachoeiras de degelo nas paredes acima da Laguna Siula",
     "largura": 2016,
     "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-37.jpg",
+    "legenda": "As lagunas Quesillacocha, Siula e Gangrajanca, da mais próxima à mais distante",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-38.jpg",
+    "legenda": "As três lagunas aos pés da cordilheira",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-39.jpg",
+    "legenda": "A trilha chega ao mirante das três lagunas",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-40.jpg",
+    "legenda": "O vale de pedras claras na chegada ao Paso Siula",
+    "largura": 2576,
+    "altura": 1026,
+    "destaque": true
+   },
+   {
+    "arquivo": "huayhuash-41.jpg",
+    "legenda": "A placa do Paso Siula, a 4.800 metros de altitude",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-42.jpg",
+    "legenda": "Siula Grande, Yerupajá, Yerupajá Chico e Jirishanca, da esquerda para a direita",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-43.jpg",
+    "legenda": "Os picos nevados acima da crista de rocha escura",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-44.jpg",
+    "legenda": "A cordilheira em tons de azul, sob as nuvens",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-45.jpg",
+    "legenda": "Um olho d’água entre as almofadas verdes do altiplano",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-46.jpg",
+    "legenda": "Os raios de sol atravessam as nuvens sobre o vale",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-47.jpg",
+    "legenda": "O céu rosado visto da barraca, no acampamento Huayhuash",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-48.jpg",
+    "legenda": "O Nevado Trapecio e uma pequena laguna no caminho",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-49.jpg",
+    "legenda": "A geleira do Trapecio desce até perto da trilha",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-50.jpg",
+    "legenda": "A parede de gelo e rocha do Trapecio",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-51.jpg",
+    "legenda": "As rochas alaranjadas refletidas na laguna",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-52.jpg",
+    "legenda": "Uma laguna transparente cercada de pedra",
+    "largura": 2576,
+    "altura": 1042,
+    "destaque": true
+   },
+   {
+    "arquivo": "huayhuash-53.jpg",
+    "legenda": "O azul intenso de outra laguna, entre paredões",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-54.jpg",
+    "legenda": "O Trapecio visto de longe, acima do vale de pedras",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-55.jpg",
+    "legenda": "A vista da barraca no acampamento Pampacuyoc",
+    "largura": 1512,
+    "altura": 2016
    }
   ]
  },
