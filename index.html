@@ -53,6 +53,9 @@ footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;
 #abre>p,#abre blockquote{font-size:clamp(21px,2.3vw,26px);line-height:1.45;max-width:30em}#nome:focus{outline:0}#abre div{display:grid;align-content:start;gap:16px;font-size:18px;line-height:1.6;max-width:62ch}
 #abre .rota{display:flex;align-items:center;gap:20px;width:fit-content}.rota img{display:block;flex:none;width:clamp(180px,24vw,240px);height:auto}
 #abre small{font-size:15px;color:var(--soft)}
+#assistir{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+#assistir button{min-height:48px;padding:0 20px;border:0;background:var(--sea);color:#fff;font:600 16px Figtree,sans-serif;cursor:pointer}#assistir button:hover{text-decoration:underline;text-underline-offset:5px}
+#assistir button:first-child{display:inline-flex;align-items:center;gap:11px;background:var(--sun);color:#2a1b3f}#assistir button:first-child::before{content:"";border:solid #0000;border-width:7px 0 7px 12px;border-left-color:currentColor}
 #fotos,.fila{display:flex;gap:clamp(6px,.9vw,12px)}#fotos{flex-direction:column}
 #fotos button{flex:var(--r) 1 0;aspect-ratio:var(--r);padding:0;border:0;background:var(--sea);cursor:zoom-in;overflow:hidden}
 #fotos button:hover img{opacity:.9}
@@ -64,12 +67,13 @@ dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 14px}
 .bar button{min-width:48px;min-height:48px;border:0;background:#ffffff1f;color:#fff;font:600 16px Figtree,sans-serif;padding:0 16px;cursor:pointer}
 .bar button:hover{background:#ffffff3d}.bar button:disabled{opacity:.3;cursor:default}
-#leg{text-align:center;flex:1}
+#leg{text-align:center;flex:1}#conta{margin-right:auto}
 #rolo{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 #rolo div{flex:0 0 100%;scroll-snap-align:center;height:100%;padding:0 min(2vw,20px)}#rolo img{object-fit:contain}
 @media(max-width:1000px){.hero::after{background:radial-gradient(100% 58% at 8% 16%,#0b2a3abf,#0b2a3a99 55%,#0000)}}
 @media(max-width:640px){.hero{height:min(86svh,680px)}.hero::after{background:linear-gradient(#0b2a3a8c,#0b2a3a94 350px,#0000 490px)}#lista a,#lista a:nth-child(n){grid-column:1/-1;height:74vw}.sobre .in{grid-template-columns:minmax(0,1fr)}nav{flex-wrap:wrap;gap:0 20px;padding-block:8px}nav div{display:contents}nav .lin:not(.filtro){order:1}nav::after{content:"";order:2;flex-basis:100%}nav div a,nav .filtro{order:3}nav{justify-content:flex-start}nav .lin:not(.filtro){margin-left:auto}#abre{grid-template-columns:minmax(0,1fr);row-gap:32px}}
 @media(max-width:380px){nav{gap:0 9px}#viagens header{gap:6px 12px}nav a,.lin{font-size:15px}.lin{gap:4px}}
+@media(max-height:500px){dialog[open]{grid-template-rows:auto 1fr auto}#rolo{grid-area:1/1/4/2}dialog .bar{z-index:1;grid-column:1;padding:6px 10px;pointer-events:none;text-shadow:0 1px 3px #000,0 0 10px #000}.bar button{pointer-events:auto;background:#07141ab3}dialog .bar:first-child{grid-row:1}dialog .bar:last-child{grid-row:3}#rolo div{padding:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <main id="casa">
@@ -82,17 +86,17 @@ dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
 <footer><div class="in"><span data-t="direitos">© Expedi pelo mundo. Todos os direitos reservados. As fotos não podem ser copiadas nem usadas sem autorização.</span><a href="#inicio" data-t="topo">Voltar ao topo</a></div></footer>
 </main>
 <main id="album" hidden><div class="in"><nav><a href="#inicio">Expedi</a><div><a href="#viagens" data-t="viagens">Viagens</a><label class="lin pais filtro" data-f="pais"><span aria-hidden="true" data-t="paises">Países</span><select data-aria="escolhePais" aria-label="Escolher país"></select></label><label class="lin cat filtro" data-f="cat"><span aria-hidden="true" data-t="categorias">Categorias</span><select data-aria="escolheCategoria" aria-label="Escolher categoria"></select></label><label class="lin"><span aria-hidden="true">PT</span><select aria-label="Idioma"><option value="pt" lang="pt-BR">Português</option><option value="en" lang="en">English</option><option value="es" lang="es">Español</option></select></label></div></nav>
-<header><h2 id="nome" tabindex="-1"></h2><p id="texto"></p></header><div id="fotos"></div><div id="abre"></div><div id="prox"></div></div>
+<header><h2 id="nome" tabindex="-1"></h2><p id="texto"></p><div id="assistir"></div></header><div id="fotos"></div><div id="abre"></div><div id="prox"></div></div>
 <footer><div class="in"><span data-t="direitos">© Expedi pelo mundo. Todos os direitos reservados. As fotos não podem ser copiadas nem usadas sem autorização.</span></div></footer></main>
-<dialog id="tela" data-aria="tela" aria-label="Foto em tela cheia"><div class="bar"><span id="conta"></span><button id="fecha" data-t="fechar">Fechar</button></div><div id="rolo" tabindex="0"></div><div class="bar"><button id="ant" data-aria="anterior" aria-label="Foto anterior">←</button><span id="leg"></span><button id="seg" data-aria="proxima" aria-label="Próxima foto">→</button></div></dialog>
+<dialog id="tela" data-aria="tela" aria-label="Foto em tela cheia"><div class="bar"><span id="conta"></span><button id="pausa" hidden></button><button id="fecha" data-t="fechar">Fechar</button></div><div id="rolo" tabindex="0"></div><div class="bar"><button id="ant" data-aria="anterior" aria-label="Foto anterior">←</button><span id="leg"></span><button id="seg" data-aria="proxima" aria-label="Próxima foto">→</button></div></dialog>
 <script src="albuns.js"></script><script src="idiomas.js"></script>
 <script>{
 const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt()};`);
 const src=f=>`fotos/${E(f.arquivo)}`,n=a=>a.fotos.length+'\u00a0'+U[a.fotos.length==1?'foto':'fotos'];
 // Idiomas: o português está na própria página e em albuns.js; os outros, aqui e em idiomas.js.
-const UI={pt:{lang:'pt-BR',site:document.title,foto:'foto',fotos:'fotos',de:'de',fontes:'Fontes',rota:'Ver a rota no Wikiloc',mapa:'Mapa da trilha',todas:'Todas as viagens',todosPaises:'Todos os países',todasCategorias:'Todas as categorias',cats:{trekking:'Circuitos de trekking',arqueologia:'Sítios arqueológicos',natureza:'Paisagens naturais',cidades:'Cidades'},prox:'Próximo álbum',abrir:'Abrir',idioma:'Idioma'},
-en:{lang:'en',site:'Photos by Expedi',foto:'photo',fotos:'photos',de:'of',fontes:'Sources',rota:'See the route on Wikiloc',mapa:'Trail map',todas:'All trips',prox:'Next album',abrir:'Open',idioma:'Language',paises:'Countries',escolhePais:'Choose a country',todosPaises:'All countries',categorias:'Categories',escolheCategoria:'Choose a category',todasCategorias:'All categories',cats:{trekking:'Trekking routes',arqueologia:'Archaeological sites',natureza:'Natural landscapes',cidades:'Cities'},viagens:'Trips',sobre:'About',titulo:'My travels in photos',frase:'Set off on this visual journey through trails, mountains, lakes and ancient cities, from the Maya jungle to the end of the world.',sobreSite:'About this site',sobreTexto:'I have a lot of photos and have always dreamed of having a website of my own for them. This is it.',direitos:'© Expedi pelo mundo. All rights reserved. The photos may not be copied or used without permission.',topo:'Back to top',fechar:'Close',tela:'Full-screen photo',anterior:'Previous photo',proxima:'Next photo',alt1:'Laguna Palcacocha, blue, among snowy mountains',alt2:'Yellow flowers and rocks on the lake shore'},
-es:{lang:'es',site:'Fotos de Expedi',foto:'foto',fotos:'fotos',de:'de',fontes:'Fuentes',rota:'Ver la ruta en Wikiloc',mapa:'Mapa del sendero',todas:'Todos los viajes',prox:'Próximo álbum',abrir:'Abrir',idioma:'Idioma',paises:'Países',escolhePais:'Elegir país',todosPaises:'Todos los países',categorias:'Categorías',escolheCategoria:'Elegir categoría',todasCategorias:'Todas las categorías',cats:{trekking:'Circuitos de trekking',arqueologia:'Sitios arqueológicos',natureza:'Paisajes naturales',cidades:'Ciudades'},viagens:'Viajes',sobre:'Acerca de',titulo:'Mis viajes en fotos',frase:'Embárcate en este viaje visual por senderos, montañas, lagunas y ciudades antiguas, de la selva maya al fin del mundo.',sobreSite:'Acerca de este sitio',sobreTexto:'Tengo muchas fotos y siempre soñé con tener un sitio propio para ellas. Es este.',direitos:'© Expedi pelo mundo. Todos los derechos reservados. Las fotos no se pueden copiar ni usar sin autorización.',topo:'Volver arriba',fechar:'Cerrar',tela:'Foto en pantalla completa',anterior:'Foto anterior',proxima:'Foto siguiente',alt1:'Laguna Palcacocha, azul, entre montañas nevadas',alt2:'Flores amarillas y piedras en la orilla de la laguna'}};
+const UI={pt:{lang:'pt-BR',site:document.title,foto:'foto',fotos:'fotos',de:'de',fontes:'Fontes',rota:'Ver a rota no Wikiloc',mapa:'Mapa da trilha',todas:'Todas as viagens',todosPaises:'Todos os países',todasCategorias:'Todas as categorias',cats:{trekking:'Circuitos de trekking',arqueologia:'Sítios arqueológicos',natureza:'Paisagens naturais',cidades:'Cidades'},prox:'Próximo álbum',abrir:'Abrir',idioma:'Idioma',assistir:'Assistir às fotos',soH:'Só horizontais',soV:'Só verticais',pausar:'Pausar',continuar:'Continuar',deNovo:'Assistir de novo'},
+en:{lang:'en',site:'Photos by Expedi',foto:'photo',fotos:'photos',de:'of',fontes:'Sources',rota:'See the route on Wikiloc',mapa:'Trail map',todas:'All trips',prox:'Next album',abrir:'Open',assistir:'Watch the photos',soH:'Landscape only',soV:'Portrait only',pausar:'Pause',continuar:'Resume',deNovo:'Watch again',idioma:'Language',paises:'Countries',escolhePais:'Choose a country',todosPaises:'All countries',categorias:'Categories',escolheCategoria:'Choose a category',todasCategorias:'All categories',cats:{trekking:'Trekking routes',arqueologia:'Archaeological sites',natureza:'Natural landscapes',cidades:'Cities'},viagens:'Trips',sobre:'About',titulo:'My travels in photos',frase:'Set off on this visual journey through trails, mountains, lakes and ancient cities, from the Maya jungle to the end of the world.',sobreSite:'About this site',sobreTexto:'I have a lot of photos and have always dreamed of having a website of my own for them. This is it.',direitos:'© Expedi pelo mundo. All rights reserved. The photos may not be copied or used without permission.',topo:'Back to top',fechar:'Close',tela:'Full-screen photo',anterior:'Previous photo',proxima:'Next photo',alt1:'Laguna Palcacocha, blue, among snowy mountains',alt2:'Yellow flowers and rocks on the lake shore'},
+es:{lang:'es',site:'Fotos de Expedi',foto:'foto',fotos:'fotos',de:'de',fontes:'Fuentes',rota:'Ver la ruta en Wikiloc',mapa:'Mapa del sendero',todas:'Todos los viajes',prox:'Próximo álbum',abrir:'Abrir',assistir:'Ver las fotos en automático',soH:'Solo horizontales',soV:'Solo verticales',pausar:'Pausar',continuar:'Continuar',deNovo:'Ver de nuevo',idioma:'Idioma',paises:'Países',escolhePais:'Elegir país',todosPaises:'Todos los países',categorias:'Categorías',escolheCategoria:'Elegir categoría',todasCategorias:'Todas las categorías',cats:{trekking:'Circuitos de trekking',arqueologia:'Sitios arqueológicos',natureza:'Paisajes naturales',cidades:'Ciudades'},viagens:'Viajes',sobre:'Acerca de',titulo:'Mis viajes en fotos',frase:'Embárcate en este viaje visual por senderos, montañas, lagunas y ciudades antiguas, de la selva maya al fin del mundo.',sobreSite:'Acerca de este sitio',sobreTexto:'Tengo muchas fotos y siempre soñé con tener un sitio propio para ellas. Es este.',direitos:'© Expedi pelo mundo. Todos los derechos reservados. Las fotos no se pueden copiar ni usar sin autorización.',topo:'Volver arriba',fechar:'Cerrar',tela:'Foto en pantalla completa',anterior:'Foto anterior',proxima:'Foto siguiente',alt1:'Laguna Palcacocha, azul, entre montañas nevadas',alt2:'Flores amarillas y piedras en la orilla de la laguna'}};
 const marcas=(c,f)=>document.querySelectorAll(`[data-${c}]`).forEach(e=>f(e,e.dataset[c]));
 marcas('t',(e,k)=>UI.pt[k]=e.textContent);marcas('alt',(e,k)=>UI.pt[k]=e.alt);marcas('aria',(e,k)=>UI.pt[k]=e.getAttribute('aria-label'));
 const ORIG=ALBUNS,guarda=v=>{try{return v?localStorage.setItem('idioma',v):localStorage.getItem('idioma')}catch{}};
@@ -155,20 +159,50 @@ const mostra=()=>{
 const desenha=x=>{
   at=lista[x];const p=lista[(x+1)%lista.length];document.title=`${at.nome} | ${U.site}`;
   $('nome').textContent=at.nome;$('texto').textContent=`${at.texto} ${n(at)}.`;
+  // Só oferece a escolha quando o álbum tem fotos dos dois tipos.
+  const H=at.fotos.filter(deitada).length,T=at.fotos.length-H;
+  $('assistir').innerHTML=`<button data-v="">${U.assistir}</button>`+(H&&T?`<button data-v="h">${U.soH} (${H})</button><button data-v="v">${U.soV} (${T})</button>`:'');
   const r=at.relato,t=at.abertura||[],fo=(at.fontes||[]).map(f=>f.url?`<a href="${E(f.url)}">${E(f.nome)}</a>`:E(f.nome)).join('; ');
   $('abre').innerHTML=t.length?`${r?`<figure><blockquote>${E(r)}</blockquote><figcaption>Expedi</figcaption></figure>`:`<p>${E(t[0])}</p>`}<div>${t.slice(r?0:1).map(x=>`<p>${E(x)}</p>`).join('')}${at.rota?`<a class="rota" href="${E(at.rota)}">${at.mapa?`<img src="${E(at.mapa)}" alt="${U.mapa}: ${E(at.nome)}" width="780" height="900" loading="lazy">`:''}<span>${U.rota}</span></a>`:''}${fo?`<small>${U.fontes}: ${fo}.</small>`:''}</div>`:'';
   forma='';galeria();
   $('prox').innerHTML=`<a href="#viagens">${U.todas}</a>`+(p==at?'':`<a href="#album-${E(p.id)}">${U.prox}: ${E(p.nome)}</a>`);
 };
-const info=()=>{$('conta').textContent=`${i+1} ${U.de} ${at.fotos.length}`;$('leg').textContent=at.fotos[i].legenda;$('ant').disabled=!i;$('seg').disabled=i==at.fotos.length-1};
-const vai=(j,b='smooth')=>{j=Math.max(0,Math.min(at.fotos.length-1,j));if(matchMedia('(prefers-reduced-motion:reduce)').matches)b='instant';$('rolo').scrollTo({left:j*$('rolo').clientWidth,behavior:b});i=j;info()};
+// Tela cheia: V são as fotos em exibição, e no modo automático cada uma fica alguns segundos.
+const TEMPO=5000,deitada=f=>f.largura>=f.altura;
+let V=[],auto=false,tocando=false,origem=null,relogio,trava=null;
+const info=()=>{$('conta').textContent=`${i+1} ${U.de} ${V.length}`;$('leg').textContent=V[i].legenda;$('ant').disabled=!i;$('seg').disabled=i==V.length-1;
+  $('pausa').textContent=tocando?U.pausar:i==V.length-1?U.deNovo:U.continuar};
+const agenda=()=>{
+  clearTimeout(relogio);if(!tocando)return;
+  const k=i,g=$('rolo').children[i].firstChild,p=$('rolo').children[i+1]?.firstChild;g.loading='eager';if(p)p.loading='eager';
+  // O tempo só começa a contar quando a foto terminou de carregar.
+  const conta=()=>{if(!tocando||k!=i)return;clearTimeout(relogio);relogio=setTimeout(()=>{
+    if(i==V.length-1)return toca(false);
+    vai(i+1,'instant');if(!matchMedia('(prefers-reduced-motion:reduce)').matches)$('rolo').children[i].animate({opacity:[0,1]},900)},TEMPO)};
+  if(g.complete)conta();else{g.addEventListener('load',conta,{once:true});g.addEventListener('error',conta,{once:true})}
+};
+const toca=v=>{
+  tocando=v;info();agenda();
+  // Mantém a tela acesa enquanto as fotos passam, onde o aparelho permite.
+  if(!v){trava?.release().catch(()=>{});trava=null}
+  else if(!trava)navigator.wakeLock?.request('screen').then(w=>{if(tocando&&!trava)trava=w;else w.release()}).catch(()=>{});
+};
+const alterna=()=>{if(!tocando&&i==V.length-1)vai(0,'instant');toca(!tocando)};
+const abre=(fotos,j,automatico,botao)=>{
+  V=fotos;auto=automatico;origem=botao;i=j;
+  $('rolo').innerHTML=V.map(f=>`<div><img src="${src(f)}" alt="${E(f.legenda)}" loading="lazy"></div>`).join('');
+  $('pausa').hidden=!auto;$('tela').showModal();vai(j,'instant');if(auto){toca(true);$('pausa').focus()}
+};
+const vai=(j,b='smooth')=>{j=Math.max(0,Math.min(V.length-1,j));if(matchMedia('(prefers-reduced-motion:reduce)').matches)b='instant';$('rolo').scrollTo({left:j*$('rolo').clientWidth,behavior:b});i=j;info();agenda()};
 $('fotos').onclick=e=>{const b=e.target.closest('button');if(!b)return;
-  $('rolo').innerHTML=at.fotos.map(f=>`<div><img src="${src(f)}" alt="${E(f.legenda)}" loading="lazy"></div>`).join('');
-  $('tela').showModal();vai(+b.dataset.j,'instant')};
-let t;$('rolo').onscroll=()=>{clearTimeout(t);t=setTimeout(()=>{i=Math.round($('rolo').scrollLeft/$('rolo').clientWidth);info()},90)};
+  abre(at.fotos,+b.dataset.j,false,null)};
+$('assistir').onclick=e=>{const b=e.target.closest('button');if(b)abre(at.fotos.filter(f=>!b.dataset.v||deitada(f)==(b.dataset.v=='h')),0,true,b)};
+let t;$('rolo').onscroll=()=>{clearTimeout(t);t=setTimeout(()=>{const k=Math.round($('rolo').scrollLeft/$('rolo').clientWidth);if(k==i||!V[k])return;i=k;info();agenda()},90)};
+$('pausa').onclick=alterna;$('rolo').onclick=()=>{if(auto)alterna()};
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&tocando)toca(false)});
 $('ant').onclick=()=>vai(i-1);$('seg').onclick=()=>vai(i+1);$('fecha').onclick=()=>$('tela').close();
-$('tela').onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();vai(i+d)}};
-$('tela').onclose=()=>$('fotos').querySelector(`[data-j="${i}"]`)?.focus();
+$('tela').onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();vai(i+d)}else if(auto&&e.key==' '&&!e.target.closest('button')){e.preventDefault();alterna()}};
+$('tela').onclose=()=>{toca(false);(origem||$('fotos').querySelector(`[data-j="${i}"]`))?.focus()};
 // Dificulta salvar as fotos: sem menu de contexto e sem arrastar.
 for(const e of ['contextmenu','dragstart'])addEventListener(e,x=>{if(x.target.closest?.('img,#lista a,#fotos button,#rolo'))x.preventDefault()});
 addEventListener('resize',()=>{galeria();if($('tela').open)vai(i,'instant')});
