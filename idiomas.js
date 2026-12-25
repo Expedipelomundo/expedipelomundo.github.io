@@ -523,7 +523,7 @@ const TRADUCOES={
     "huayhuash-79.jpg": "The shore of Jahuacocha, with rocks and trees",
     "huayhuash-80.jpg": "A cow poses in front of the rock wall",
     "huayhuash-81.jpg": "The cow, the water and the rock wall across the lake",
-    "huayhuash-82.jpg": "The climb to Paso Rasac, among rocks and glaciers",
+    "huayhuash-82.jpg": "The climb to the dangerous Paso Rasac, among rocks and glaciers",
     "huayhuash-83.jpg": "The glacier flows down both sides of the rock",
     "huayhuash-84.jpg": "The valley falls behind on the way up",
     "huayhuash-85.jpg": "The backpack takes a break in front of the glacier",
@@ -549,7 +549,7 @@ const TRADUCOES={
     "huayhuash-105.jpg": "The river follows the trail out of the valley",
     "huayhuash-106.jpg": "A last look at the snowy peaks",
     "huayhuash-107.jpg": "Four-legged company near the end of the trail",
-    "huayhuash-108.jpg": "Sunset on the last night, seen from the tent"
+    "huayhuash-108.jpg": "Sunset on the last night, seen from the tent, in the Engenio Viejo area"
    }
   },
   "quatro-lagunas": {
@@ -1123,7 +1123,7 @@ const TRADUCOES={
     "huayhuash-79.jpg": "La orilla de la Jahuacocha, con piedras y árboles",
     "huayhuash-80.jpg": "Una vaca posa frente al paredón de piedra",
     "huayhuash-81.jpg": "La vaca, el agua y el paredón al otro lado de la laguna",
-    "huayhuash-82.jpg": "La subida al Paso Rasac, entre piedras y glaciares",
+    "huayhuash-82.jpg": "La subida al peligroso Paso Rasac, entre piedras y glaciares",
     "huayhuash-83.jpg": "El glaciar baja por los dos lados de la roca",
     "huayhuash-84.jpg": "El valle queda atrás durante la subida",
     "huayhuash-85.jpg": "Una pausa para la mochila frente al glaciar",
@@ -1149,7 +1149,7 @@ const TRADUCOES={
     "huayhuash-105.jpg": "El río acompaña el sendero hacia la salida del valle",
     "huayhuash-106.jpg": "La última vista de los picos nevados",
     "huayhuash-107.jpg": "Compañía de cuatro patas al final del sendero",
-    "huayhuash-108.jpg": "La puesta de sol de la última noche, vista desde la carpa"
+    "huayhuash-108.jpg": "La puesta de sol de la última noche, vista desde la carpa, en la zona de Engenio Viejo"
    }
   },
   "quatro-lagunas": {

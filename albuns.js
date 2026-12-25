@@ -2299,7 +2299,7 @@ const ALBUNS=[
    },
    {
     "arquivo": "huayhuash-82.jpg",
-    "legenda": "A subida ao Paso Rasac, entre pedras e geleiras",
+    "legenda": "A subida ao perigoso Paso Rasac, entre pedras e geleiras",
     "largura": 2576,
     "altura": 1450
    },
@@ -2455,7 +2455,7 @@ const ALBUNS=[
    },
    {
     "arquivo": "huayhuash-108.jpg",
-    "legenda": "O pôr do sol da última noite, visto da barraca",
+    "legenda": "O pôr do sol da última noite, visto da barraca, na região de Engenio Viejo",
     "largura": 1512,
     "altura": 2016
    }
