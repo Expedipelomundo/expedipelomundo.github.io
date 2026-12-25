@@ -430,7 +430,7 @@ const TRADUCOES={
     "The classic circuit goes all the way around the range. It is about 120 kilometers long, and the hike usually takes 10 to 14 days.",
     "Laguna Carhuacocha, in the photos with the peaks reflected in the water, is on the eastern side, at about 4,150 meters.",
     "Nearby stands Siula Grande, at 6,344 meters. In 1985, the British climber Joe Simpson broke his leg while coming down this mountain and survived. He told the story in the book “Touching the Void,” which became a film in 2003.",
-    "After the lakes Gangrajanca, Siula and Quesillacocha, the trail climbs to Paso Siula, at 4,800 meters. Farther on, Paso Trapecio, at about 5,000 meters, passes beside the glacier of Nevado Trapecio. On the other side is the Pampacuyoc campsite.",
+    "After the lakes Gangrajanca, Siula and Quesillacocha, the trail climbs to Paso Siula, at 4,800 meters. Farther on, Paso Trapecio, at about 5,000 meters, passes beside the glacier of Nevado Trapecio. On the other side is the Pampacuyoc campsite. Near the end of the circuit, the trail passes above the lakes Jahuacocha and Solteracocha.",
     "Since 2002, the range has been a protected area, the Cordillera Huayhuash Reserved Zone."
    ],
    "fontes": [
@@ -439,7 +439,8 @@ const TRADUCOES={
     "Yerupajá",
     "Laguna Carhuacocha",
     "Siula Grande",
-    "Monkey’s Tale"
+    "Monkey’s Tale",
+    "PBase, Huayhuash"
    ],
    "fotos": {
     "huayhuash-01.jpg": "Rock face and cows on the hillside",
@@ -493,7 +494,17 @@ const TRADUCOES={
     "huayhuash-52.jpg": "A clear lake surrounded by rock",
     "huayhuash-53.jpg": "The deep blue of another lake, between rock walls",
     "huayhuash-54.jpg": "Trapecio seen from afar, above the rocky valley",
-    "huayhuash-55.jpg": "The view from the tent at the Pampacuyoc campsite"
+    "huayhuash-55.jpg": "The view from the tent at the Pampacuyoc campsite",
+    "huayhuash-56.jpg": "The mountain in front of the Pampacuyoc campsite",
+    "huayhuash-57.jpg": "A waterfall runs down the rocks, with the peak in the clouds",
+    "huayhuash-58.jpg": "The trail follows the river through the green valley",
+    "huayhuash-59.jpg": "The river runs between the slopes, with snowy peaks in the distance",
+    "huayhuash-60.jpg": "A glacier covers the top of the mountain",
+    "huayhuash-61.jpg": "The white range behind the colorful slopes",
+    "huayhuash-62.jpg": "The trail on the right and the whole range on the horizon",
+    "huayhuash-63.jpg": "From above, the snowy peaks and bands of red earth",
+    "huayhuash-64.jpg": "Laguna Jahuacocha, below, and Solteracocha, higher up",
+    "huayhuash-65.jpg": "Lagunas Jahuacocha and Solteracocha at the foot of the snowy peaks"
    }
   },
   "quatro-lagunas": {
@@ -974,7 +985,7 @@ const TRADUCOES={
     "El circuito clásico da la vuelta a la cordillera. Son unos 120 kilómetros, y la caminata suele llevar de 10 a 14 días.",
     "La Laguna Carhuacocha, la de las fotos con los picos reflejados en el agua, está en el lado este, a unos 4.150 metros de altitud.",
     "Cerca de allí está el Siula Grande, con 6.344 metros. En 1985, el británico Joe Simpson se rompió la pierna al bajar de esa montaña y sobrevivió. Contó la historia en el libro “Touching the Void”, que se convirtió en película en 2003.",
-    "Después de las lagunas Gangrajanca, Siula y Quesillacocha, el sendero sube hasta el Paso Siula, a 4.800 metros. Más adelante, el Paso Trapecio, a unos 5.000 metros, pasa al lado del glaciar del Nevado Trapecio. Al otro lado está el campamento Pampacuyoc.",
+    "Después de las lagunas Gangrajanca, Siula y Quesillacocha, el sendero sube hasta el Paso Siula, a 4.800 metros. Más adelante, el Paso Trapecio, a unos 5.000 metros, pasa al lado del glaciar del Nevado Trapecio. Al otro lado está el campamento Pampacuyoc. Cerca del final del circuito, el sendero pasa por encima de las lagunas Jahuacocha y Solteracocha.",
     "Desde 2002, la cordillera es un área protegida, la Zona Reservada Cordillera Huayhuash."
    ],
    "fontes": [
@@ -983,7 +994,8 @@ const TRADUCOES={
     "Yerupajá",
     "Laguna Carhuacocha",
     "Siula Grande",
-    "Monkey’s Tale"
+    "Monkey’s Tale",
+    "PBase, Huayhuash"
    ],
    "fotos": {
     "huayhuash-01.jpg": "Paredón de piedra y vacas en la ladera",
@@ -1037,7 +1049,17 @@ const TRADUCOES={
     "huayhuash-52.jpg": "Una laguna transparente rodeada de piedra",
     "huayhuash-53.jpg": "El azul intenso de otra laguna, entre paredones",
     "huayhuash-54.jpg": "El Trapecio visto de lejos, sobre el valle de piedras",
-    "huayhuash-55.jpg": "La vista desde la carpa en el campamento Pampacuyoc"
+    "huayhuash-55.jpg": "La vista desde la carpa en el campamento Pampacuyoc",
+    "huayhuash-56.jpg": "La montaña frente al campamento Pampacuyoc",
+    "huayhuash-57.jpg": "Una cascada baja de las rocas, con el pico entre las nubes",
+    "huayhuash-58.jpg": "El sendero acompaña el río por el valle verde",
+    "huayhuash-59.jpg": "El río corre entre las laderas, con picos nevados a lo lejos",
+    "huayhuash-60.jpg": "Un glaciar cubre la cima de la montaña",
+    "huayhuash-61.jpg": "La cordillera blanca detrás de las laderas de colores",
+    "huayhuash-62.jpg": "El sendero a la derecha y toda la cordillera en el horizonte",
+    "huayhuash-63.jpg": "Desde lo alto, los picos nevados y las franjas de tierra roja",
+    "huayhuash-64.jpg": "La Laguna Jahuacocha, abajo, y la Solteracocha, más arriba",
+    "huayhuash-65.jpg": "Las lagunas Jahuacocha y Solteracocha a los pies de los picos nevados"
    }
   },
   "quatro-lagunas": {

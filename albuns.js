@@ -1746,7 +1746,7 @@ const ALBUNS=[
    "O circuito clássico dá a volta na cordilheira. São cerca de 120 quilômetros, e a caminhada costuma levar de 10 a 14 dias.",
    "A Laguna Carhuacocha, das fotos com os picos refletidos na água, fica no lado leste, a cerca de 4.150 metros de altitude.",
    "Ali perto está o Siula Grande, com 6.344 metros. Em 1985, o britânico Joe Simpson quebrou a perna na descida dessa montanha e sobreviveu. Ele contou a história no livro “Touching the Void”, que virou filme em 2003.",
-   "Depois das lagunas Gangrajanca, Siula e Quesillacocha, a trilha sobe até o Paso Siula, a 4.800 metros. Mais adiante, o Paso Trapecio, a cerca de 5.000 metros, passa ao lado da geleira do Nevado Trapecio. Do outro lado fica o acampamento Pampacuyoc.",
+   "Depois das lagunas Gangrajanca, Siula e Quesillacocha, a trilha sobe até o Paso Siula, a 4.800 metros. Mais adiante, o Paso Trapecio, a cerca de 5.000 metros, passa ao lado da geleira do Nevado Trapecio. Do outro lado fica o acampamento Pampacuyoc. Perto do fim do circuito, a trilha passa acima das lagunas Jahuacocha e Solteracocha.",
    "Desde 2002, a cordilheira é uma área protegida, a Zona Reservada Cordilheira Huayhuash."
   ],
   "fontes": [
@@ -1773,6 +1773,10 @@ const ALBUNS=[
    {
     "nome": "Monkey’s Tale",
     "url": "https://monkeystale.ca/2022/08/30/trekking-in-perus-cordillera-huayhuash-part-2-huayhuash-to-huayllapa/"
+   },
+   {
+    "nome": "PBase, Huayhuash",
+    "url": "https://pbase.com/pudgy_groundhog/huayhuash11_12"
    }
   ],
   "fotos": [
@@ -2090,6 +2094,67 @@ const ALBUNS=[
    {
     "arquivo": "huayhuash-55.jpg",
     "legenda": "A vista da barraca no acampamento Pampacuyoc",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-56.jpg",
+    "legenda": "A montanha diante do acampamento Pampacuyoc",
+    "largura": 1466,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-57.jpg",
+    "legenda": "Uma cachoeira desce das rochas, com o pico entre as nuvens",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-58.jpg",
+    "legenda": "A trilha acompanha o rio pelo vale verde",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-59.jpg",
+    "legenda": "O rio corre entre as encostas, com picos nevados ao longe",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-60.jpg",
+    "legenda": "Uma geleira cobre o topo da montanha",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-61.jpg",
+    "legenda": "A cordilheira branca atrás das encostas coloridas",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-62.jpg",
+    "legenda": "A trilha à direita e a cordilheira inteira no horizonte",
+    "largura": 2576,
+    "altura": 1006,
+    "destaque": true
+   },
+   {
+    "arquivo": "huayhuash-63.jpg",
+    "legenda": "Do alto, os picos nevados e as faixas de terra vermelha",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-64.jpg",
+    "legenda": "A Laguna Jahuacocha, embaixo, e a Solteracocha, mais acima",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-65.jpg",
+    "legenda": "As lagunas Jahuacocha e Solteracocha aos pés dos picos nevados",
     "largura": 1512,
     "altura": 2016
    }
