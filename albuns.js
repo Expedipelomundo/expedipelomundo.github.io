@@ -315,7 +315,7 @@ const ALBUNS=[
    },
    {
     "arquivo": "choquequirao-46.jpg",
-    "legenda": "Um zigue-zague de pedras claras no muro inca",
+    "legenda": "Uma serpente de pedras claras no muro inca",
     "largura": 2016,
     "altura": 1512
    },
