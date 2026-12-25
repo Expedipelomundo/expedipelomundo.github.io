@@ -1778,6 +1778,10 @@ const ALBUNS=[
    {
     "nome": "PBase, Huayhuash",
     "url": "https://pbase.com/pudgy_groundhog/huayhuash11_12"
+   },
+   {
+    "nome": "relevo do mapa, Terrain Tiles",
+    "url": "https://registry.opendata.aws/terrain-tiles/"
    }
   ],
   "fotos": [
@@ -2160,7 +2164,8 @@ const ALBUNS=[
     "altura": 2016
    }
   ],
-  "rota": "https://loc.wiki/t/184323672?h=3z5r6bgnyp&wa=so&la=es"
+  "rota": "https://loc.wiki/t/184323672?h=3z5r6bgnyp&wa=so&la=es",
+  "mapa": "mapas/huayhuash.jpg"
  },
  {
   "id": "quatro-lagunas",
@@ -2182,15 +2187,16 @@ const ALBUNS=[
     "url": "https://repositorio.inaigem.gob.pe/items/b0dfd430-cfc3-4266-b33b-99f310edb861"
    },
    {
-    "nome": "rota gravada no Wikiloc"
-   },
-   {
     "nome": "Chaski Trails Huaraz",
     "url": "https://chaskitrailshuaraz.com/4-lagunas/"
    },
    {
     "nome": "South America Exploor",
     "url": "https://www.southamericaexploor.com/blog-es/paso-del-zorro-huaraz/"
+   },
+   {
+    "nome": "relevo do mapa, Terrain Tiles",
+    "url": "https://registry.opendata.aws/terrain-tiles/"
    }
   ],
   "fotos": [
@@ -2290,7 +2296,9 @@ const ALBUNS=[
     "largura": 1512,
     "altura": 2016
    }
-  ]
+  ],
+  "rota": "https://loc.wiki/t/181891623?wa=share&og=fwpXP0W2EcY",
+  "mapa": "mapas/quatro-lagunas.jpg"
  },
  {
   "id": "palcacocha",

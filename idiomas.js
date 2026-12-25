@@ -441,7 +441,8 @@ const TRADUCOES={
     "Laguna Carhuacocha",
     "Siula Grande",
     "Monkey’s Tale",
-    "PBase, Huayhuash"
+    "PBase, Huayhuash",
+    "map relief, Terrain Tiles"
    ],
    "fotos": {
     "huayhuash-01.jpg": "Rock face and cows on the hillside",
@@ -520,9 +521,9 @@ const TRADUCOES={
    ],
    "fontes": [
     "INAIGEM, Technical Report No. 2, Laguna Mullaca, 2016",
-    "route recorded on Wikiloc",
     "Chaski Trails Huaraz",
-    "South America Exploor"
+    "South America Exploor",
+    "map relief, Terrain Tiles"
    ],
    "fotos": {
     "quatro-lagunas-01.jpg": "Clouds reflected in Laguna Ahuac, the first on the route",
@@ -997,7 +998,8 @@ const TRADUCOES={
     "Laguna Carhuacocha",
     "Siula Grande",
     "Monkey’s Tale",
-    "PBase, Huayhuash"
+    "PBase, Huayhuash",
+    "relieve del mapa, Terrain Tiles"
    ],
    "fotos": {
     "huayhuash-01.jpg": "Paredón de piedra y vacas en la ladera",
@@ -1076,9 +1078,9 @@ const TRADUCOES={
    ],
    "fontes": [
     "INAIGEM, Informe Técnico n.º 2, Laguna Mullaca, 2016",
-    "ruta grabada en Wikiloc",
     "Chaski Trails Huaraz",
-    "South America Exploor"
+    "South America Exploor",
+    "relieve del mapa, Terrain Tiles"
    ],
    "fotos": {
     "quatro-lagunas-01.jpg": "Nubes reflejadas en la Laguna Ahuac, la primera del camino",
