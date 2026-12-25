@@ -1,5 +1,41 @@
 const TRADUCOES={
  "en": {
+  "choquequirao": {
+   "nome": "Choquequirao",
+   "texto": "Cusco Region, Peru.",
+   "relato": "If just going to Choquequirao is enough to scare tourists away, what can you say about someone who walks more than 150 km to get there?",
+   "abertura": [
+    "Choquequirao, “cradle of gold” in Quechua, is an Inca city at about 3,050 meters above sea level, built in the fifteenth and sixteenth centuries. It can only be reached on foot or by mule, and much of it has never been excavated.",
+    "The top of the hill in the photos was leveled to form a platform of about 30 by 50 meters.",
+    "In the first half of 2022, the site had 2,353 visitors, compared with almost 413,000 at Machu Picchu."
+   ],
+   "fontes": [
+    "National Geographic",
+    "Wikipedia in English"
+   ],
+   "fotos": {
+    "choquequirao-01.jpg": "Flowers along the trail, on the way in to Choquequirao",
+    "choquequirao-02.jpg": "The ruins come into view on the mountain ridge",
+    "choquequirao-03.jpg": "The sun sinks behind the mountains",
+    "choquequirao-04.jpg": "The hill with its leveled top, and the buildings just below",
+    "choquequirao-05.jpg": "The main plaza at the end of the day, with no one else around",
+    "choquequirao-06.jpg": "The building with many doorways under a pink sky",
+    "choquequirao-07.jpg": "A twisted tree beside the ruins",
+    "choquequirao-08.jpg": "Stone walls, with the hill in the background",
+    "choquequirao-09.jpg": "The buildings follow the ridge to the hill",
+    "choquequirao-10.jpg": "A bromeliad in front of the Inca city",
+    "choquequirao-11.jpg": "Choquequirao among the trees",
+    "choquequirao-12.jpg": "The path down to the ruins",
+    "choquequirao-13.jpg": "The Inca city from above",
+    "choquequirao-14.jpg": "A stone enclosure open to the valley",
+    "choquequirao-15.jpg": "High walls and piled stones",
+    "choquequirao-16.jpg": "The two-story buildings",
+    "choquequirao-17.jpg": "Doorways and niches in the long stone wall",
+    "choquequirao-18.jpg": "The grassy plaza and the hill at the end of the ridge",
+    "choquequirao-19.jpg": "The path between the wall and the drop",
+    "choquequirao-20.jpg": "The plaza and the terraces on the mountainside"
+   }
+  },
   "uyuni": {
    "nome": "Uyuni",
    "texto": "Salar de Uyuni and surroundings, Bolivia.",
@@ -600,6 +636,42 @@ const TRADUCOES={
   }
  },
  "es": {
+  "choquequirao": {
+   "nome": "Choquequirao",
+   "texto": "Región de Cusco, Perú.",
+   "relato": "Si solo ir hasta Choquequirao ya espanta a los turistas, ¿qué decir de quien camina más de 150 km para llegar?",
+   "abertura": [
+    "Choquequirao, “cuna de oro” en quechua, es una ciudad inca a unos 3.050 metros de altitud, construida entre los siglos XV y XVI. Solo se llega a pie o en mula, y buena parte de ella todavía no fue excavada.",
+    "La cima del cerro que aparece en las fotos fue aplanada para formar una plataforma de unos 30 por 50 metros.",
+    "En el primer semestre de 2022, el lugar recibió 2.353 visitantes, frente a casi 413.000 en Machu Picchu."
+   ],
+   "fontes": [
+    "National Geographic",
+    "Wikipedia en inglés"
+   ],
+   "fotos": {
+    "choquequirao-01.jpg": "Flores en el sendero, al llegar a Choquequirao",
+    "choquequirao-02.jpg": "Las ruinas aparecen en la cresta de la montaña",
+    "choquequirao-03.jpg": "El sol baja detrás de las montañas",
+    "choquequirao-04.jpg": "El cerro de cima aplanada y las construcciones justo debajo",
+    "choquequirao-05.jpg": "La plaza central al caer la tarde, sin nadie más",
+    "choquequirao-06.jpg": "La construcción de muchas puertas bajo el cielo rosado",
+    "choquequirao-07.jpg": "Un árbol retorcido al lado de las ruinas",
+    "choquequirao-08.jpg": "Muros de piedra y el cerro al fondo",
+    "choquequirao-09.jpg": "Las construcciones siguen la cresta hasta el cerro",
+    "choquequirao-10.jpg": "Una bromelia frente a la ciudad inca",
+    "choquequirao-11.jpg": "Choquequirao entre los árboles",
+    "choquequirao-12.jpg": "El camino que baja hasta las ruinas",
+    "choquequirao-13.jpg": "La ciudad inca vista desde arriba",
+    "choquequirao-14.jpg": "Un recinto de piedra abierto al valle",
+    "choquequirao-15.jpg": "Paredes altas y piedras apiladas",
+    "choquequirao-16.jpg": "Las construcciones de dos pisos",
+    "choquequirao-17.jpg": "Puertas y nichos en la larga pared de piedra",
+    "choquequirao-18.jpg": "La plaza de césped y el cerro al final de la cresta",
+    "choquequirao-19.jpg": "El camino entre el muro y el precipicio",
+    "choquequirao-20.jpg": "La plaza y los andenes en la ladera de la montaña"
+   }
+  },
   "uyuni": {
    "nome": "Uyuni",
    "texto": "Salar de Uyuni y alrededores, Bolivia.",

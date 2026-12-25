@@ -1,6 +1,155 @@
 // Um bloco por viagem. Cada foto fica em "fotos" (grande) e em "mini" (para a galeria).
 const ALBUNS=[
  {
+  "id": "choquequirao",
+  "nome": "Choquequirao",
+  "texto": "Região de Cusco, Peru.",
+  "pais": "PE",
+  "categorias": [
+   "arqueologia"
+  ],
+  "capa": "choquequirao-10.jpg",
+  "foco": "50% 50%",
+  "relato": "Se só ir até Choquequirao já espanta os turistas, o que dizer de quem caminha mais de 150 km para chegar lá?",
+  "abertura": [
+   "Choquequirao, “berço de ouro” em quéchua, é uma cidade inca a cerca de 3.050 metros de altitude, erguida entre os séculos XV e XVI. Só se chega a pé ou de mula, e boa parte dela ainda não foi escavada.",
+   "O topo do morro que aparece nas fotos foi aplainado para formar uma plataforma de cerca de 30 por 50 metros.",
+   "No primeiro semestre de 2022, o lugar recebeu 2.353 visitantes, contra quase 413.000 em Machu Picchu."
+  ],
+  "fontes": [
+   {
+    "nome": "National Geographic",
+    "url": "https://www.nationalgeographic.com/travel/article/these-remote-inca-ruins-rival-machu-picchu"
+   },
+   {
+    "nome": "Wikipédia em inglês",
+    "url": "https://en.wikipedia.org/wiki/Choquequirao"
+   }
+  ],
+  "fotos": [
+   {
+    "arquivo": "choquequirao-01.jpg",
+    "legenda": "Flores na trilha, na chegada a Choquequirao",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-02.jpg",
+    "legenda": "As ruínas aparecem na crista da montanha",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-03.jpg",
+    "legenda": "O sol baixa atrás das montanhas",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-04.jpg",
+    "legenda": "O morro de topo aplainado e as construções logo abaixo",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-05.jpg",
+    "legenda": "A praça central ao cair da tarde, sem mais ninguém",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-06.jpg",
+    "legenda": "A construção de muitas portas sob o céu rosado",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-07.jpg",
+    "legenda": "Uma árvore retorcida ao lado das ruínas",
+    "largura": 1134,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-08.jpg",
+    "legenda": "Muros de pedra e o morro ao fundo",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-09.jpg",
+    "legenda": "As construções seguem a crista até o morro",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-10.jpg",
+    "legenda": "Uma bromélia diante da cidade inca",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-11.jpg",
+    "legenda": "Choquequirao entre as árvores",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-12.jpg",
+    "legenda": "O caminho que desce até as ruínas",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-13.jpg",
+    "legenda": "A cidade inca vista de cima",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-14.jpg",
+    "legenda": "Um recinto de pedra aberto para o vale",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-15.jpg",
+    "legenda": "Paredes altas e pedras empilhadas",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-16.jpg",
+    "legenda": "As construções de dois andares",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-17.jpg",
+    "legenda": "Portas e nichos na longa parede de pedra",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-18.jpg",
+    "legenda": "A praça gramada e o morro no fim da crista",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-19.jpg",
+    "legenda": "O caminho entre o muro e o precipício",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-20.jpg",
+    "legenda": "A praça e os terraços na encosta da montanha",
+    "largura": 2016,
+    "altura": 1512
+   }
+  ]
+ },
+ {
   "id": "uyuni",
   "nome": "Uyuni",
   "texto": "Salar de Uyuni e arredores, Bolívia.",
