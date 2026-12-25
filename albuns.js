@@ -15,6 +15,7 @@ const ALBUNS=[
    "Choquequirao, “berço de ouro” em quéchua, é uma cidade inca a cerca de 3.050 metros de altitude, erguida entre os séculos XV e XVI. Só se chega a pé ou de mula, e boa parte dela ainda não foi escavada.",
    "O topo do morro que aparece nas fotos foi aplainado para formar uma plataforma de cerca de 30 por 50 metros.",
    "Na encosta oeste, os muros dos terraços têm lhamas desenhadas com pedras brancas. O lugar é conhecido como Llamas del Sol. Os arqueólogos registraram 25 figuras ali, e as maiores têm quase 2 metros de altura. A descoberta foi em 2004.",
+   "Os terraços vistos de longe são do setor Paqchayoq. A restauração deles começou em 2021 e terminou em dezembro de 2024, com 187 terraços recuperados. Expedi passou por ali em julho de 2024, no meio da obra.",
    "No primeiro semestre de 2022, o lugar recebeu 2.353 visitantes, contra quase 413.000 em Machu Picchu."
   ],
   "fontes": [
@@ -29,6 +30,10 @@ const ALBUNS=[
    {
     "nome": "Echevarría e Valencia, sobre as lhamas",
     "url": "https://alicia.concytec.gob.pe/vufind/Record/1818-4758_5122e23d9d41db2981f084945dc30c2c/Details"
+   },
+   {
+    "nome": "Agência Andina",
+    "url": "https://andina.pe/ingles/noticia-choquequirao-todo-su-esplendor-mincul-finaliza-restauracion-187-andenes-incas-1013009.aspx"
    }
   ],
   "fotos": [
@@ -352,13 +357,13 @@ const ALBUNS=[
    },
    {
     "arquivo": "choquequirao-54.jpg",
-    "legenda": "Terraços de cultivo vistos de longe, em um setor que parecia ainda em escavação",
+    "legenda": "Os terraços de cultivo do setor Paqchayoq, vistos de longe, em plena restauração",
     "largura": 1512,
     "altura": 2016
    },
    {
     "arquivo": "choquequirao-55.jpg",
-    "legenda": "Terraços à beira do precipício",
+    "legenda": "Paqchayoq, à beira do precipício",
     "largura": 1512,
     "altura": 2016
    },

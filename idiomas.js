@@ -8,12 +8,14 @@ const TRADUCOES={
     "Choquequirao, “cradle of gold” in Quechua, is an Inca city at about 3,050 meters above sea level, built in the fifteenth and sixteenth centuries. It can only be reached on foot or by mule, and much of it has never been excavated.",
     "The top of the hill in the photos was leveled to form a platform of about 30 by 50 meters.",
     "On the western slope, the terrace walls hold llamas drawn with white stones. The place is known as Llamas del Sol. Archaeologists have recorded 25 figures there, and the largest are almost 2 meters tall. They were discovered in 2004.",
+    "The terraces seen from afar belong to the Paqchayoq sector. Their restoration began in 2021 and ended in December 2024, with 187 terraces recovered. Expedi passed by in July 2024, in the middle of the work.",
     "In the first half of 2022, the site had 2,353 visitors, compared with almost 413,000 at Machu Picchu."
    ],
    "fontes": [
     "National Geographic",
     "Wikipedia in English",
-    "Echevarría and Valencia, on the llamas"
+    "Echevarría and Valencia, on the llamas",
+    "Andina news agency"
    ],
    "fotos": {
     "choquequirao-01.jpg": "Flowers along the trail, on the way in to Choquequirao",
@@ -69,8 +71,8 @@ const TRADUCOES={
     "choquequirao-51.jpg": "Walls, stairs and the valley beyond",
     "choquequirao-52.jpg": "One last view of the ruins, among the flowers",
     "choquequirao-53.jpg": "The rocky hill through the leaves",
-    "choquequirao-54.jpg": "Farming terraces seen from afar, in a sector that still seemed to be under excavation",
-    "choquequirao-55.jpg": "Terraces at the edge of the precipice",
+    "choquequirao-54.jpg": "The farming terraces of the Paqchayoq sector, seen from afar, in the middle of restoration",
+    "choquequirao-55.jpg": "Paqchayoq, at the edge of the precipice",
     "choquequirao-56.jpg": "The sun sets behind the mountain, a farewell to Choquequirao"
    }
   },
@@ -682,12 +684,14 @@ const TRADUCOES={
     "Choquequirao, “cuna de oro” en quechua, es una ciudad inca a unos 3.050 metros de altitud, construida entre los siglos XV y XVI. Solo se llega a pie o en mula, y buena parte de ella todavía no fue excavada.",
     "La cima del cerro que aparece en las fotos fue aplanada para formar una plataforma de unos 30 por 50 metros.",
     "En la ladera oeste, los muros de los andenes tienen llamas dibujadas con piedras blancas. El lugar se conoce como Llamas del Sol. Los arqueólogos registraron allí 25 figuras, y las más grandes miden casi 2 metros de altura. El descubrimiento fue en 2004.",
+    "Los andenes vistos de lejos son del sector Paqchayoq. Su restauración comenzó en 2021 y terminó en diciembre de 2024, con 187 andenes recuperados. Expedi pasó por allí en julio de 2024, en medio de la obra.",
     "En el primer semestre de 2022, el lugar recibió 2.353 visitantes, frente a casi 413.000 en Machu Picchu."
    ],
    "fontes": [
     "National Geographic",
     "Wikipedia en inglés",
-    "Echevarría y Valencia, sobre las llamas"
+    "Echevarría y Valencia, sobre las llamas",
+    "Agencia Andina"
    ],
    "fotos": {
     "choquequirao-01.jpg": "Flores en el sendero, al llegar a Choquequirao",
@@ -743,8 +747,8 @@ const TRADUCOES={
     "choquequirao-51.jpg": "Muros, escaleras y el valle al otro lado",
     "choquequirao-52.jpg": "Una última vista de las ruinas, entre las flores",
     "choquequirao-53.jpg": "El cerro de piedra entre las hojas",
-    "choquequirao-54.jpg": "Andenes de cultivo vistos de lejos, en un sector que parecía aún en excavación",
-    "choquequirao-55.jpg": "Andenes al borde del precipicio",
+    "choquequirao-54.jpg": "Los andenes de cultivo del sector Paqchayoq, vistos de lejos, en plena restauración",
+    "choquequirao-55.jpg": "Paqchayoq, al borde del precipicio",
     "choquequirao-56.jpg": "El sol se pone detrás de la montaña, en la despedida de Choquequirao"
    }
   },
