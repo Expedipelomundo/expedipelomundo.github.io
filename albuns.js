@@ -1786,7 +1786,7 @@ const ALBUNS=[
    "Ali perto está o Siula Grande, com 6.344 metros. Em 1985, o britânico Joe Simpson quebrou a perna na descida dessa montanha e sobreviveu. Ele contou a história no livro “Touching the Void”, que virou filme em 2003.",
    "Depois das lagunas Gangrajanca, Siula e Quesillacocha, a trilha sobe até o Paso Siula, a 4.800 metros. Mais adiante, o Paso Trapecio, a cerca de 5.000 metros, passa ao lado da geleira do Nevado Trapecio. Do outro lado fica o acampamento Pampacuyoc. Perto do fim do circuito, a trilha passa acima das lagunas Jahuacocha e Solteracocha.",
    "Desde 2002, a cordilheira é uma área protegida, a Zona Reservada Cordilheira Huayhuash.",
-   "A rota desta caminhada, registrada no Wikiloc, tem 123,71 quilômetros e 6.580 metros de subida acumulada."
+   "A rota desta caminhada, registrada no Wikiloc, tem 123,71 quilômetros e 6.580 metros de subida acumulada. O trecho mais alto foi no Paso Rasac, a cerca de 5.100 metros, com duas noites de acampamento perto dele."
   ],
   "fontes": [
    {
@@ -2294,6 +2294,168 @@ const ALBUNS=[
    {
     "arquivo": "huayhuash-81.jpg",
     "legenda": "A vaca, a água e o paredão do outro lado da laguna",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-82.jpg",
+    "legenda": "A subida ao Paso Rasac, entre pedras e geleiras",
+    "largura": 2576,
+    "altura": 1450
+   },
+   {
+    "arquivo": "huayhuash-83.jpg",
+    "legenda": "A geleira escorre pelos dois lados da rocha",
+    "largura": 2576,
+    "altura": 1450
+   },
+   {
+    "arquivo": "huayhuash-84.jpg",
+    "legenda": "O vale fica para trás durante a subida",
+    "largura": 2576,
+    "altura": 1450
+   },
+   {
+    "arquivo": "huayhuash-85.jpg",
+    "legenda": "Uma pausa para a mochila diante da geleira",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-86.jpg",
+    "legenda": "O fim do dia a quase 5.000 metros de altitude",
+    "largura": 2576,
+    "altura": 1405
+   },
+   {
+    "arquivo": "huayhuash-87.jpg",
+    "legenda": "As barracas sob o paredão, perto do Paso Rasac",
+    "largura": 1135,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-88.jpg",
+    "legenda": "A geleira e uma laguna no fundo do vale",
+    "largura": 2576,
+    "altura": 1450
+   },
+   {
+    "arquivo": "huayhuash-89.jpg",
+    "legenda": "A última luz entre as pedras do acampamento",
+    "largura": 2576,
+    "altura": 1450
+   },
+   {
+    "arquivo": "huayhuash-90.jpg",
+    "legenda": "A manhã começa azul e fria no alto",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-91.jpg",
+    "legenda": "Uma pedra equilibrada na ponta da rocha",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-92.jpg",
+    "legenda": "As fendas da geleira, com o vale lá embaixo",
+    "largura": 2576,
+    "altura": 1450
+   },
+   {
+    "arquivo": "huayhuash-93.jpg",
+    "legenda": "Caminho de pedras soltas ao lado do gelo",
+    "largura": 1135,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-94.jpg",
+    "legenda": "O pico de rocha e neve acima da encosta de pedras",
+    "largura": 1135,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-95.jpg",
+    "legenda": "Paredes de rocha e cascalho no Paso Rasac, a mais de 5.000 metros",
+    "largura": 1514,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-96.jpg",
+    "legenda": "O outro lado do Paso Rasac, com gelo e pequenas lagunas",
+    "largura": 2576,
+    "altura": 1450
+   },
+   {
+    "arquivo": "huayhuash-97.jpg",
+    "legenda": "As botas na porta da barraca, depois de uma noite a 5.000 metros",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-98.jpg",
+    "legenda": "A barraca diante da geleira, perto do Paso Rasac",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-99.jpg",
+    "legenda": "Montanhas até onde a vista alcança",
+    "largura": 2576,
+    "altura": 1450
+   },
+   {
+    "arquivo": "huayhuash-100.jpg",
+    "legenda": "O sol chega primeiro ao outro lado do vale",
+    "largura": 2576,
+    "altura": 1450
+   },
+   {
+    "arquivo": "huayhuash-101.jpg",
+    "legenda": "A descida de volta, com o Paso Rasac lá no alto",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-102.jpg",
+    "legenda": "A Laguna Jahuacocha e a parede de picos nevados",
+    "largura": 2576,
+    "altura": 1450
+   },
+   {
+    "arquivo": "huayhuash-103.jpg",
+    "legenda": "O rio que sai da Jahuacocha, com a ponte e o acampamento",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-104.jpg",
+    "legenda": "Barracas coloridas à beira da Laguna Jahuacocha",
+    "largura": 2576,
+    "altura": 1450
+   },
+   {
+    "arquivo": "huayhuash-105.jpg",
+    "legenda": "O rio acompanha a trilha para fora do vale",
+    "largura": 2576,
+    "altura": 1450
+   },
+   {
+    "arquivo": "huayhuash-106.jpg",
+    "legenda": "A última vista dos picos nevados",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "huayhuash-107.jpg",
+    "legenda": "Companhia de quatro patas no fim da trilha",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "huayhuash-108.jpg",
+    "legenda": "O pôr do sol da última noite, visto da barraca",
     "largura": 1512,
     "altura": 2016
    }

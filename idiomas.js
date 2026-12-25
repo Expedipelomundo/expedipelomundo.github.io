@@ -432,7 +432,7 @@ const TRADUCOES={
     "Nearby stands Siula Grande, at 6,344 meters. In 1985, the British climber Joe Simpson broke his leg while coming down this mountain and survived. He told the story in the book “Touching the Void,” which became a film in 2003.",
     "After the lakes Gangrajanca, Siula and Quesillacocha, the trail climbs to Paso Siula, at 4,800 meters. Farther on, Paso Trapecio, at about 5,000 meters, passes beside the glacier of Nevado Trapecio. On the other side is the Pampacuyoc campsite. Near the end of the circuit, the trail passes above the lakes Jahuacocha and Solteracocha.",
     "Since 2002, the range has been a protected area, the Cordillera Huayhuash Reserved Zone.",
-    "The route of this hike, recorded on Wikiloc, is 123.71 kilometers long, with 6,580 meters of total climbing."
+    "The route of this hike, recorded on Wikiloc, is 123.71 kilometers long, with 6,580 meters of total climbing. The highest stretch was at Paso Rasac, at about 5,100 meters, with two nights of camping near it."
    ],
    "fontes": [
     "Andina news agency",
@@ -522,7 +522,34 @@ const TRADUCOES={
     "huayhuash-78.jpg": "The blue water of Laguna Jahuacocha among the reeds",
     "huayhuash-79.jpg": "The shore of Jahuacocha, with rocks and trees",
     "huayhuash-80.jpg": "A cow poses in front of the rock wall",
-    "huayhuash-81.jpg": "The cow, the water and the rock wall across the lake"
+    "huayhuash-81.jpg": "The cow, the water and the rock wall across the lake",
+    "huayhuash-82.jpg": "The climb to Paso Rasac, among rocks and glaciers",
+    "huayhuash-83.jpg": "The glacier flows down both sides of the rock",
+    "huayhuash-84.jpg": "The valley falls behind on the way up",
+    "huayhuash-85.jpg": "The backpack takes a break in front of the glacier",
+    "huayhuash-86.jpg": "The end of the day at almost 5,000 meters",
+    "huayhuash-87.jpg": "The tents below the rock wall, near Paso Rasac",
+    "huayhuash-88.jpg": "The glacier and a lake at the bottom of the valley",
+    "huayhuash-89.jpg": "The last light among the rocks at the campsite",
+    "huayhuash-90.jpg": "The morning starts blue and cold up high",
+    "huayhuash-91.jpg": "A stone balanced on the tip of the rock",
+    "huayhuash-92.jpg": "The cracks in the glacier, with the valley far below",
+    "huayhuash-93.jpg": "A path of loose rocks beside the ice",
+    "huayhuash-94.jpg": "The peak of rock and snow above the rocky slope",
+    "huayhuash-95.jpg": "Walls of rock and gravel at Paso Rasac, above 5,000 meters",
+    "huayhuash-96.jpg": "The other side of Paso Rasac, with ice and small lakes",
+    "huayhuash-97.jpg": "Boots at the door of the tent, after a night at 5,000 meters",
+    "huayhuash-98.jpg": "The tent facing the glacier, near Paso Rasac",
+    "huayhuash-99.jpg": "Mountains as far as the eye can see",
+    "huayhuash-100.jpg": "The sun reaches the other side of the valley first",
+    "huayhuash-101.jpg": "The way back down, with Paso Rasac high above",
+    "huayhuash-102.jpg": "Laguna Jahuacocha and its wall of snowy peaks",
+    "huayhuash-103.jpg": "The river flowing out of Jahuacocha, with the bridge and the campsite",
+    "huayhuash-104.jpg": "Colorful tents beside Laguna Jahuacocha",
+    "huayhuash-105.jpg": "The river follows the trail out of the valley",
+    "huayhuash-106.jpg": "A last look at the snowy peaks",
+    "huayhuash-107.jpg": "Four-legged company near the end of the trail",
+    "huayhuash-108.jpg": "Sunset on the last night, seen from the tent"
    }
   },
   "quatro-lagunas": {
@@ -1005,7 +1032,7 @@ const TRADUCOES={
     "Cerca de allí está el Siula Grande, con 6.344 metros. En 1985, el británico Joe Simpson se rompió la pierna al bajar de esa montaña y sobrevivió. Contó la historia en el libro “Touching the Void”, que se convirtió en película en 2003.",
     "Después de las lagunas Gangrajanca, Siula y Quesillacocha, el sendero sube hasta el Paso Siula, a 4.800 metros. Más adelante, el Paso Trapecio, a unos 5.000 metros, pasa al lado del glaciar del Nevado Trapecio. Al otro lado está el campamento Pampacuyoc. Cerca del final del circuito, el sendero pasa por encima de las lagunas Jahuacocha y Solteracocha.",
     "Desde 2002, la cordillera es un área protegida, la Zona Reservada Cordillera Huayhuash.",
-    "La ruta de esta caminata, registrada en Wikiloc, tiene 123,71 kilómetros y 6.580 metros de subida acumulada."
+    "La ruta de esta caminata, registrada en Wikiloc, tiene 123,71 kilómetros y 6.580 metros de subida acumulada. El tramo más alto fue en el Paso Rasac, a unos 5.100 metros, con dos noches de campamento cerca de él."
    ],
    "fontes": [
     "Agencia Andina",
@@ -1095,7 +1122,34 @@ const TRADUCOES={
     "huayhuash-78.jpg": "El agua azul de la Laguna Jahuacocha entre los juncos",
     "huayhuash-79.jpg": "La orilla de la Jahuacocha, con piedras y árboles",
     "huayhuash-80.jpg": "Una vaca posa frente al paredón de piedra",
-    "huayhuash-81.jpg": "La vaca, el agua y el paredón al otro lado de la laguna"
+    "huayhuash-81.jpg": "La vaca, el agua y el paredón al otro lado de la laguna",
+    "huayhuash-82.jpg": "La subida al Paso Rasac, entre piedras y glaciares",
+    "huayhuash-83.jpg": "El glaciar baja por los dos lados de la roca",
+    "huayhuash-84.jpg": "El valle queda atrás durante la subida",
+    "huayhuash-85.jpg": "Una pausa para la mochila frente al glaciar",
+    "huayhuash-86.jpg": "El final del día a casi 5.000 metros de altitud",
+    "huayhuash-87.jpg": "Las carpas bajo el paredón, cerca del Paso Rasac",
+    "huayhuash-88.jpg": "El glaciar y una laguna en el fondo del valle",
+    "huayhuash-89.jpg": "La última luz entre las piedras del campamento",
+    "huayhuash-90.jpg": "La mañana empieza azul y fría en lo alto",
+    "huayhuash-91.jpg": "Una piedra en equilibrio en la punta de la roca",
+    "huayhuash-92.jpg": "Las grietas del glaciar, con el valle allá abajo",
+    "huayhuash-93.jpg": "Camino de piedras sueltas al lado del hielo",
+    "huayhuash-94.jpg": "El pico de roca y nieve sobre la ladera de piedras",
+    "huayhuash-95.jpg": "Paredes de roca y grava en el Paso Rasac, a más de 5.000 metros",
+    "huayhuash-96.jpg": "El otro lado del Paso Rasac, con hielo y pequeñas lagunas",
+    "huayhuash-97.jpg": "Las botas en la puerta de la carpa, después de una noche a 5.000 metros",
+    "huayhuash-98.jpg": "La carpa frente al glaciar, cerca del Paso Rasac",
+    "huayhuash-99.jpg": "Montañas hasta donde alcanza la vista",
+    "huayhuash-100.jpg": "El sol llega primero al otro lado del valle",
+    "huayhuash-101.jpg": "La bajada de regreso, con el Paso Rasac en lo alto",
+    "huayhuash-102.jpg": "La Laguna Jahuacocha y la pared de picos nevados",
+    "huayhuash-103.jpg": "El río que sale de la Jahuacocha, con el puente y el campamento",
+    "huayhuash-104.jpg": "Carpas de colores a orillas de la Laguna Jahuacocha",
+    "huayhuash-105.jpg": "El río acompaña el sendero hacia la salida del valle",
+    "huayhuash-106.jpg": "La última vista de los picos nevados",
+    "huayhuash-107.jpg": "Compañía de cuatro patas al final del sendero",
+    "huayhuash-108.jpg": "La puesta de sol de la última noche, vista desde la carpa"
    }
   },
   "quatro-lagunas": {
