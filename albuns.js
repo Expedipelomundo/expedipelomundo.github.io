@@ -237,6 +237,12 @@ const ALBUNS=[
     "altura": 2016
    },
    {
+    "arquivo": "choquequirao-48.jpg",
+    "legenda": "Choquequirao na montanha, acima do vale profundo",
+    "largura": 2576,
+    "altura": 1659
+   },
+   {
     "arquivo": "choquequirao-35.jpg",
     "legenda": "Uma porta de pedra diante da praça e dos terraços",
     "largura": 2016,
@@ -315,10 +321,52 @@ const ALBUNS=[
     "altura": 2016
    },
    {
-    "arquivo": "choquequirao-48.jpg",
-    "legenda": "Choquequirao na montanha, acima do vale profundo",
-    "largura": 2576,
-    "altura": 1659,
+    "arquivo": "choquequirao-49.jpg",
+    "legenda": "Recintos com nichos ao sol da tarde",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-50.jpg",
+    "legenda": "A parte alta das ruínas, com o morro aplainado ao fundo",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-51.jpg",
+    "legenda": "Muros, escadas e o vale do outro lado",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "choquequirao-52.jpg",
+    "legenda": "Uma última vista das ruínas, entre as flores",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-53.jpg",
+    "legenda": "O morro de pedra entre as folhas",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-54.jpg",
+    "legenda": "Terraços de cultivo vistos de longe, em um setor que parecia ainda em escavação",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-55.jpg",
+    "legenda": "Terraços à beira do precipício",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "choquequirao-56.jpg",
+    "legenda": "O sol se põe atrás da montanha, na despedida de Choquequirao",
+    "largura": 2016,
+    "altura": 1512,
     "destaque": true
    }
   ]

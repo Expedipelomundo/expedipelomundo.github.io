@@ -50,6 +50,7 @@ const TRADUCOES={
     "choquequirao-32.jpg": "The leveled top of the hill, ringed with stones",
     "choquequirao-33.jpg": "The sun broke through the clouds right over the main plaza. The Inca was happy to welcome me",
     "choquequirao-34.jpg": "Choquequirao in the sun, under a clearing sky",
+    "choquequirao-48.jpg": "Choquequirao on the mountain, above the deep valley",
     "choquequirao-35.jpg": "A stone doorway in front of the plaza and the terraces",
     "choquequirao-36.jpg": "The same doorway, with the whole mountain behind it",
     "choquequirao-37.jpg": "The terraces drop toward the Apurímac River",
@@ -63,7 +64,14 @@ const TRADUCOES={
     "choquequirao-45.jpg": "A break at the edge of the terraces, above the Apurímac",
     "choquequirao-46.jpg": "A zigzag of light stones in the Inca wall",
     "choquequirao-47.jpg": "The flat-topped hill and the ruins along the ridge",
-    "choquequirao-48.jpg": "Choquequirao on the mountain, above the deep valley"
+    "choquequirao-49.jpg": "Enclosures with niches in the afternoon sun",
+    "choquequirao-50.jpg": "The upper part of the ruins, with the leveled hill behind",
+    "choquequirao-51.jpg": "Walls, stairs and the valley beyond",
+    "choquequirao-52.jpg": "One last view of the ruins, among the flowers",
+    "choquequirao-53.jpg": "The rocky hill through the leaves",
+    "choquequirao-54.jpg": "Farming terraces seen from afar, in a sector that still seemed to be under excavation",
+    "choquequirao-55.jpg": "Terraces at the edge of the precipice",
+    "choquequirao-56.jpg": "The sun sets behind the mountain, a farewell to Choquequirao"
    }
   },
   "uyuni": {
@@ -716,6 +724,7 @@ const TRADUCOES={
     "choquequirao-32.jpg": "La cima aplanada del cerro, rodeada de piedras",
     "choquequirao-33.jpg": "El sol se abrió entre las nubes justo sobre la plaza central. El Inca estaba feliz de recibirme",
     "choquequirao-34.jpg": "Choquequirao bajo el sol, con el cielo casi despejado",
+    "choquequirao-48.jpg": "Choquequirao en la montaña, sobre el valle profundo",
     "choquequirao-35.jpg": "Una puerta de piedra frente a la plaza y los andenes",
     "choquequirao-36.jpg": "La misma puerta, con toda la montaña al fondo",
     "choquequirao-37.jpg": "Los andenes bajan hacia el río Apurímac",
@@ -729,7 +738,14 @@ const TRADUCOES={
     "choquequirao-45.jpg": "Una pausa al borde de los andenes, sobre el Apurímac",
     "choquequirao-46.jpg": "Un zigzag de piedras claras en el muro inca",
     "choquequirao-47.jpg": "El cerro de cima aplanada y las ruinas a lo largo de la cresta",
-    "choquequirao-48.jpg": "Choquequirao en la montaña, sobre el valle profundo"
+    "choquequirao-49.jpg": "Recintos con nichos al sol de la tarde",
+    "choquequirao-50.jpg": "La parte alta de las ruinas, con el cerro aplanado al fondo",
+    "choquequirao-51.jpg": "Muros, escaleras y el valle al otro lado",
+    "choquequirao-52.jpg": "Una última vista de las ruinas, entre las flores",
+    "choquequirao-53.jpg": "El cerro de piedra entre las hojas",
+    "choquequirao-54.jpg": "Andenes de cultivo vistos de lejos, en un sector que parecía aún en excavación",
+    "choquequirao-55.jpg": "Andenes al borde del precipicio",
+    "choquequirao-56.jpg": "El sol se pone detrás de la montaña, en la despedida de Choquequirao"
    }
   },
   "uyuni": {
