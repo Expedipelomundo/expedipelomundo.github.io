@@ -2081,7 +2081,7 @@ const ALBUNS=[
    },
    {
     "arquivo": "huayhuash-53.jpg",
-    "legenda": "O azul intenso de outra laguna, entre paredões",
+    "legenda": "O azul intenso da Laguna Darwincocha, entre paredões",
     "largura": 2016,
     "altura": 1512
    },
