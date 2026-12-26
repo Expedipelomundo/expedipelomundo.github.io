@@ -12,7 +12,7 @@ const ALBUNS=[
   "foco": "50% 50%",
   "relato": "Se só ir até Choquequirao já espanta os turistas, o que dizer de quem caminha mais de 150 km para chegar lá?",
   "abertura": [
-   "Choquequirao, “berço de ouro” em quéchua, é uma cidade inca a cerca de 3.050 metros de altitude, erguida entre os séculos XV e XVI. Só se chega a pé ou de mula, e boa parte dela ainda não foi escavada.",
+   "Choquequirao, nome que costuma ser traduzido como “berço de ouro”, é uma cidade inca a cerca de 3.050 metros de altitude, erguida entre os séculos XV e XVI. Só se chega a pé ou de mula, e boa parte dela ainda não foi escavada.",
    "O topo do morro que aparece nas fotos foi aplainado para formar uma plataforma de cerca de 30 por 50 metros.",
    "Na encosta oeste, os muros dos terraços têm lhamas desenhadas com pedras brancas. O lugar é conhecido como Llamas del Sol. Os arqueólogos registraram 25 figuras ali, e as maiores têm quase 2 metros de altura. A descoberta foi em 2004.",
    "Os terraços vistos de longe são do setor Paqchayoq. A restauração deles começou em 2021 e terminou em dezembro de 2024, com 187 terraços recuperados. Expedi passou por ali em julho de 2024, no meio da obra.",
@@ -373,6 +373,126 @@ const ALBUNS=[
     "largura": 2016,
     "altura": 1512,
     "destaque": true
+   }
+  ],
+  "artigo": [
+   {
+    "p": "Choquequirao é uma cidade inca a cerca de 3.050 metros de altitude, na região de Cusco, no Peru. Foi erguida entre os séculos XV e XVI na crista de uma montanha, muito acima do rio Apurímac. Só se chega a pé ou de mula, e boa parte dela ainda não foi escavada."
+   },
+   {
+    "foto": "choquequirao-48.jpg"
+   },
+   {
+    "h": "O berço de ouro"
+   },
+   {
+    "p": "O nome costuma ser traduzido como “berço de ouro”. A explicação mais aceita junta duas línguas dos Andes: “choqe”, ouro em aimará, e “k’iraw”, berço em quéchua."
+   },
+   {
+    "h": "Quem construiu"
+   },
+   {
+    "p": "Para os pesquisadores Gary Ziegler e McKim Malville, Choquequirao foi uma propriedade real do inca Túpac Yupanqui, construída no fim do século XV. Eles acreditam que trabalhadores chachapoyas, do norte do Peru, ajudaram na obra."
+   },
+   {
+    "p": "Depois da invasão espanhola, os incas que resistiam em Vilcabamba ainda ocuparam o lugar. A cidade foi abandonada em algum momento após a morte do último inca, em 1572."
+   },
+   {
+    "h": "A praça, a água e o sol"
+   },
+   {
+    "p": "A zona cerimonial se estende por 700 metros ao longo da crista, com a praça principal no meio das construções. Canais forrados de pedra levavam água até os santuários e os banhos."
+   },
+   {
+    "p": "O topo do morro que aparece nas fotos foi aplainado para formar uma plataforma de cerca de 30 por 50 metros. É o ushnu, um lugar de cerimônias. A entrada, com batente duplo, sugere que só a elite e os sacerdotes podiam subir."
+   },
+   {
+    "foto": "choquequirao-32.jpg"
+   },
+   {
+    "p": "O sol também entrou no projeto. Uma grande escadaria se abre para o nascer do sol no solstício de dezembro, e um corredor da praça de baixo, para o de junho."
+   },
+   {
+    "h": "As lhamas de pedra"
+   },
+   {
+    "p": "Na encosta oeste, os muros dos terraços têm lhamas desenhadas com pedras brancas. O lugar é conhecido como Llamas del Sol. Os arqueólogos registraram 25 figuras ali, e as maiores têm quase 2 metros de altura. A descoberta foi em 2004."
+   },
+   {
+    "foto": "choquequirao-44.jpg"
+   },
+   {
+    "h": "Esquecida e reencontrada"
+   },
+   {
+    "p": "O primeiro visitante de que se tem registro foi Juan Arias Díaz Topete, em 1710. No século XIX vieram os franceses Eugène de Sartiges e Léonce Angrand, que desenhou as plantas das ruínas."
+   },
+   {
+    "p": "Em fevereiro de 1909, o americano Hiram Bingham fez o primeiro mapa da cidade e não deu muita importância a ela. Dois anos depois, em 1911, ele chegou a Machu Picchu."
+   },
+   {
+    "h": "Os terraços de Paqchayoq"
+   },
+   {
+    "p": "Os terraços vistos de longe nas fotos são do setor Paqchayoq. A restauração deles começou em 2021 e terminou em dezembro de 2024, com 187 terraços recuperados. Expedi passou por ali em julho de 2024, no meio da obra."
+   },
+   {
+    "foto": "choquequirao-54.jpg"
+   },
+   {
+    "h": "Como se chega"
+   },
+   {
+    "p": "O caminho mais usado sai do povoado de Cachora. São cerca de 63 km de ida e volta, com uma descida até o rio Apurímac e uma subida longa do outro lado. A caminhada costuma levar de dois a quatro dias."
+   },
+   {
+    "p": "Expedi fez outro caminho: partiu de Aguas Calientes, ao pé de Machu Picchu, e chegou às ruínas no nono dia de caminhada. A volta foi por Cachora."
+   },
+   {
+    "h": "Poucos visitantes, por enquanto"
+   },
+   {
+    "p": "No primeiro semestre de 2022, o lugar recebeu 2.353 visitantes, contra quase 413.000 em Machu Picchu. Hoje são cerca de 8.000 por ano."
+   },
+   {
+    "p": "Isso pode mudar. O governo peruano quer construir um teleférico até as ruínas e espera passar de um milhão de visitantes por ano. Em novembro de 2026, quatro concorrentes disputavam a obra, e a escolha estava prevista para o primeiro semestre de 2027."
+   },
+   {
+    "foto": "choquequirao-05.jpg"
+   }
+  ],
+  "artigoFontes": [
+   {
+    "nome": "Ziegler e Malville, 2011",
+    "url": "https://core-prod.cambridgecore.org/core/services/aop-cambridge-core/content/view/32882CCD4C95178F5F9DAE9B760B8B5E/S1743921311012580a.pdf/choquequirao-topa-incas-machu-picchu-a-royal-estate-and-ceremonial-center.pdf"
+   },
+   {
+    "nome": "Patrice Lecoq, na Encyclopædia Universalis",
+    "url": "https://www.universalis.fr/encyclopedie/choqek-iraw-choquequirao/"
+   },
+   {
+    "nome": "Echevarría e Valencia, sobre as lhamas",
+    "url": "https://alicia.concytec.gob.pe/vufind/Record/1818-4758_5122e23d9d41db2981f084945dc30c2c/Details"
+   },
+   {
+    "nome": "National Geographic",
+    "url": "https://www.nationalgeographic.com/travel/article/these-remote-inca-ruins-rival-machu-picchu"
+   },
+   {
+    "nome": "Agência Andina, sobre a cidade",
+    "url": "https://andina.pe/ingles/noticia-choquequirao-conoce-5-aspectos-hacen-este-sitio-arqueologico-un-lugar-fascinante-976095.aspx"
+   },
+   {
+    "nome": "Agência Andina, sobre os terraços",
+    "url": "https://andina.pe/ingles/noticia-choquequirao-todo-su-esplendor-mincul-finaliza-restauracion-187-andenes-incas-1013009.aspx"
+   },
+   {
+    "nome": "Infobae, sobre o teleférico",
+    "url": "https://www.infobae.com/peru/2026/11/25/cuatro-empresas-y-consorcios-competiran-por-la-concesion-del-teleferico-de-choquequirao-demandara-una-inversion-de-usd-41575-millones/"
+   },
+   {
+    "nome": "Wikipédia em inglês",
+    "url": "https://en.wikipedia.org/wiki/Choquequirao"
    }
   ]
  },
