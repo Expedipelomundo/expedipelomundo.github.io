@@ -1339,7 +1339,99 @@ const ALBUNS=[
     "altura": 2016
    }
   ],
-  "relato": "Yaxhá, uma cidade engolida pela selva."
+  "relato": "Yaxhá, uma cidade engolida pela selva.",
+  "artigo": [
+   {
+    "p": "Yaxhá é uma cidade maia em uma crista entre as lagoas Yaxhá e Sacnab, no norte da Guatemala, a cerca de 30 quilômetros de Tikal. As ruínas estão entre as maiores do país."
+   },
+   {
+    "foto": "yaxha-09.jpg"
+   },
+   {
+    "h": "A água verde-azul"
+   },
+   {
+    "p": "Yaxhá quer dizer “água verde-azul” em maia: yax é o verde-azul, e ha, a água. O nome é antigo de verdade: o arqueólogo David Stuart o reconheceu nos glifos deixados pelos próprios maias."
+   },
+   {
+    "h": "A cidade"
+   },
+   {
+    "p": "As primeiras famílias chegaram vários séculos antes de Cristo, e a cidade viveu até perto do ano 900. Teve a sua época mais forte entre os anos 250 e 600. Tinha mais de 500 construções, entre templos, palácios, praças e dois campos de jogo de bola."
+   },
+   {
+    "p": "O Templo 216 é o mais alto da cidade, com mais de 30 metros. Do topo se vê o sol se pôr sobre a lagoa."
+   },
+   {
+    "foto": "yaxha-01.jpg"
+   },
+   {
+    "p": "Na Praça A, duas pirâmides iguais ficam frente a frente. Esse tipo de conjunto é típico de Tikal e muito raro fora de lá. O de Yaxhá é do século VIII e parece não ter sido terminado."
+   },
+   {
+    "h": "O guerreiro da Estela 11"
+   },
+   {
+    "p": "Assim como em Tikal, há sinais da influência de Teotihuacan, a grande cidade do centro do México. A Estela 11 mostra um guerreiro vestido como Tlaloc, o deus da chuva."
+   },
+   {
+    "foto": "yaxha-05.jpg"
+   },
+   {
+    "h": "Guerras com os vizinhos"
+   },
+   {
+    "p": "Yaxhá esteve em guerra com Tikal e foi queimada duas vezes pela cidade vizinha de Naranjo, em 710 e em 799. No segundo ataque, o rei K’inich Lakamtuun foi capturado. A mãe do rei vencedor era uma princesa de Yaxhá."
+   },
+   {
+    "h": "As calçadas"
+   },
+   {
+    "p": "Calçadas largas ligavam as praças. A das Canteras servia para levar grandes blocos de pedra sobre rolos de madeira. Na dos Peregrinos, o governante e os sacerdotes celebravam o caminho do sol. Algumas pedreiras viraram depois reservatórios de água."
+   },
+   {
+    "foto": "yaxha-10.jpg"
+   },
+   {
+    "h": "A ilha de Topoxté"
+   },
+   {
+    "p": "Na lagoa há uma ilha com outra cidade maia, Topoxté. Ela também foi deixada perto do ano 900, mas voltou a ter moradores no século XII e chegou a ser a capital do povo kowoj."
+   },
+   {
+    "h": "Fora da selva"
+   },
+   {
+    "p": "O explorador Teobert Maler contou ao mundo sobre as ruínas em 1904. Os trabalhos para estabilizar as construções só começaram em 1988, e entre 1994 e 2008 muitos templos e palácios foram restaurados."
+   },
+   {
+    "p": "Hoje Yaxhá faz parte de um parque de cerca de 37.000 hectares, junto com Topoxté, Nakum e a antiga inimiga, Naranjo. Em 2005, o parque foi cenário do programa de televisão americano “Survivor”."
+   },
+   {
+    "foto": "yaxha-13.jpg"
+   }
+  ],
+  "artigoFontes": [
+   {
+    "nome": "Placas do sítio arqueológico"
+   },
+   {
+    "nome": "Wikipédia em inglês, Yaxhá",
+    "url": "https://en.wikipedia.org/wiki/Yaxha"
+   },
+   {
+    "nome": "Topoxté",
+    "url": "https://en.wikipedia.org/wiki/Topoxte"
+   },
+   {
+    "nome": "o parque",
+    "url": "https://en.wikipedia.org/wiki/Cultural_Triangle_Yaxha-Nakum-Naranjo_National_Park"
+   },
+   {
+    "nome": "“Survivor: Guatemala”",
+    "url": "https://en.wikipedia.org/wiki/Survivor:_Guatemala"
+   }
+  ]
  },
  {
   "id": "tikal",
@@ -1571,7 +1663,133 @@ const ALBUNS=[
     "altura": 1512
    }
   ],
-  "relato": "Tikal, um mundo perdido em meio à selva."
+  "relato": "Tikal, um mundo perdido em meio à selva.",
+  "artigo": [
+   {
+    "p": "Tikal foi uma das grandes cidades maias. Os primeiros moradores chegaram por volta de 800 a.C., e a cidade entrou em declínio perto do ano 900. Hoje as ruínas ficam dentro de um parque de 57.600 hectares de selva, Patrimônio Mundial da UNESCO desde 1979."
+   },
+   {
+    "foto": "tikal-27.jpg"
+   },
+   {
+    "h": "O nome"
+   },
+   {
+    "p": "“Tikal” talvez venha de uma expressão maia que quer dizer “no poço de água”. O nome antigo da cidade era outro: Yax Mutal."
+   },
+   {
+    "h": "A chegada de Teotihuacan"
+   },
+   {
+    "p": "Por volta de 378, Teotihuacan, a grande cidade do centro do México, interferiu em Tikal: o rei foi derrubado, e outro governante foi posto no lugar dele."
+   },
+   {
+    "p": "As marcas desse encontro continuam lá. Atrás do Templo I está um edifício em estilo de Teotihuacan, com imagens de Tlaloc, o deus da chuva. Ele também é conhecido como “a Embaixada”."
+   },
+   {
+    "foto": "tikal-30.jpg"
+   },
+   {
+    "p": "A história ainda está sendo descoberta. Em 2025, pesquisadores apresentaram um altar do fim do século IV, pintado no estilo de Teotihuacan, encontrado a poucos passos do centro da cidade."
+   },
+   {
+    "h": "Guerra e renascimento"
+   },
+   {
+    "p": "Em 562, Tikal foi derrotada, e por mais de um século quase não se ergueram monumentos com data. A virada veio com o rei Jasaw Chan K’awiil I, que governou de 682 a 734 e venceu a cidade rival de Calakmul em 695."
+   },
+   {
+    "h": "Os grandes templos"
+   },
+   {
+    "p": "O Templo I fica no lado leste da Grande Praça. Foi erguido por volta de 732 e guarda o túmulo de Jasaw Chan K’awiil I."
+   },
+   {
+    "p": "O Templo IV tem 64,6 metros. Foi construído por volta de 741, no reinado de Yik’in Chan K’awiil, que as placas chamam de Governante B. Lá do alto se veem os Templos I, II e III acima das árvores."
+   },
+   {
+    "foto": "tikal-02.jpg"
+   },
+   {
+    "p": "O Templo V tem mais de 50 metros e está voltado para o norte. Segundo a placa, foi o primeiro dos grandes templos da cidade. Perto dele, a Praça dos Sete Templos tem três campos de jogo de bola lado a lado."
+   },
+   {
+    "h": "O Mundo Perdido"
+   },
+   {
+    "p": "O Mundo Perdido é um conjunto de 38 estruturas. A Grande Pirâmide, com mais de 30 metros, servia para observar as estrelas e o ciclo do sol."
+   },
+   {
+    "foto": "tikal-09.jpg"
+   },
+   {
+    "h": "Água e caminhos"
+   },
+   {
+    "p": "Tikal guardava a água da chuva em grandes reservatórios. Em um deles, o Corriental, os maias filtravam a água com quartzo e zeólita, um mineral trazido de cerca de 30 km dali."
+   },
+   {
+    "p": "As partes da cidade eram ligadas por calçadas elevadas, as sacbé, que quer dizer “caminho branco”. No meio de uma delas, a Calzada Maler, fica o Petrogravado nº 1: um prisioneiro, provavelmente um nobre de uma cidade rival, talhado na rocha entre 740 e 750."
+   },
+   {
+    "foto": "tikal-18.jpg"
+   },
+   {
+    "h": "O fim e a redescoberta"
+   },
+   {
+    "p": "O último monumento com data é a Estela 11, de 869. No fim do século X, a cidade já estava abandonada, e a selva tomou conta."
+   },
+   {
+    "p": "Em 1848, Modesto Méndez e Ambrosio Tut fizeram a primeira expedição moderna às ruínas. Entre 1956 e 1970, a Universidade da Pensilvânia mapeou a cidade e registrou mais de 200 monumentos."
+   },
+   {
+    "p": "O cinema também passou por lá: a vista da selva com o alto dos templos aparece no primeiro “Star Wars”, de 1977, como a base rebelde na lua Yavin 4."
+   },
+   {
+    "h": "A selva ao redor"
+   },
+   {
+    "p": "O parque também protege a natureza. Vivem ali mais de 300 espécies de aves e cinco felinos: a onça-pintada, a onça-parda, a jaguatirica, o gato-maracajá e o jaguarundi."
+   },
+   {
+    "foto": "tikal-01.jpg"
+   }
+  ],
+  "artigoFontes": [
+   {
+    "nome": "Placas do Parque Nacional Tikal"
+   },
+   {
+    "nome": "UNESCO",
+    "url": "https://whc.unesco.org/en/list/64"
+   },
+   {
+    "nome": "Universidade Brown, sobre o altar",
+    "url": "https://www.brown.edu/news/2025-04-08/altar"
+   },
+   {
+    "nome": "Universidade de Cincinnati, sobre a água",
+    "url": "https://www.uc.edu/news/articles/2020/10/n20956556.html"
+   },
+   {
+    "nome": "Wikipédia em inglês, Tikal",
+    "url": "https://en.wikipedia.org/wiki/Tikal"
+   },
+   {
+    "nome": "Templo I",
+    "url": "https://en.wikipedia.org/wiki/Tikal_Temple_I"
+   },
+   {
+    "nome": "Templo IV",
+    "url": "https://en.wikipedia.org/wiki/Tikal_Temple_IV"
+   },
+   {
+    "nome": "locações de “Star Wars”",
+    "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_filming_locations"
+   }
+  ],
+  "artigoNome": "Tikal"
  },
  {
   "id": "ushuaia",

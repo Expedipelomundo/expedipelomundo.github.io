@@ -166,7 +166,7 @@ const mostra=()=>{
 };
 const links=F=>(F||[]).map(f=>f.url?`<a href="${E(f.url)}">${E(f.nome)}</a>`:E(f.nome)).join('; ');
 const artigo=()=>{
-  const m=`${U.sobre} ${at.nome}`,fo=links(at.artigoFontes);
+  const m=`${U.sobre} ${at.artigoNome||at.nome}`,fo=links(at.artigoFontes);
   document.title=`${m} | ${U.site}`;$('nome').textContent=m;$('texto').textContent=at.texto;
   $('artigo').innerHTML=at.artigo.map(b=>{
     if(b.h)return`<h3>${E(b.h)}</h3>`;if(b.p)return`<p>${E(b.p)}</p>`;
