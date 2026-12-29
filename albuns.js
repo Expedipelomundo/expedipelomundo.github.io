@@ -1354,10 +1354,22 @@ const ALBUNS=[
     "p": "Yaxhá quer dizer “água verde-azul” em maia: yax é o verde-azul, e ha, a água. O nome é antigo de verdade: o arqueólogo David Stuart o reconheceu nos glifos deixados pelos próprios maias."
    },
    {
+    "h": "De aldeia a cidade"
+   },
+   {
+    "p": "A linha do tempo exposta no parque começa muito antes da cidade: há vestígios de pólen de milho de entre 1500 e 800 a.C. Por volta de 500 a.C., Yaxhá era um povoado rural."
+   },
+   {
+    "p": "As grandes pirâmides da Acrópole Norte são de entre 300 a.C. e 100 d.C. Depois vieram a pintura nos muros e a primeira dinastia de governantes, entre os anos 100 e 250."
+   },
+   {
+    "foto": "yaxha-04.jpg"
+   },
+   {
     "h": "A cidade"
    },
    {
-    "p": "As primeiras famílias chegaram vários séculos antes de Cristo, e a cidade viveu até perto do ano 900. Teve a sua época mais forte entre os anos 250 e 600. Tinha mais de 500 construções, entre templos, palácios, praças e dois campos de jogo de bola."
+    "p": "Yaxhá teve a sua época mais forte entre os anos 250 e 600, e foi abandonada perto do ano 900. Tinha mais de 500 construções, entre templos, palácios, praças e dois campos de jogo de bola."
    },
    {
     "p": "O Templo 216 é o mais alto da cidade, com mais de 30 metros. Do topo se vê o sol se pôr sobre a lagoa."
@@ -1372,7 +1384,7 @@ const ALBUNS=[
     "h": "O guerreiro da Estela 11"
    },
    {
-    "p": "Assim como em Tikal, há sinais da influência de Teotihuacan, a grande cidade do centro do México. A Estela 11 mostra um guerreiro vestido como Tlaloc, o deus da chuva."
+    "p": "Assim como em Tikal, há sinais da influência de Teotihuacan, a grande cidade do centro do México. A Estela 11 mostra um guerreiro vestido como Tlaloc, o deus da chuva. Ela é de entre 250 e 600, a mesma época das estelas 2, 4 e 32."
    },
    {
     "foto": "yaxha-05.jpg"
@@ -1396,7 +1408,10 @@ const ALBUNS=[
     "h": "A ilha de Topoxté"
    },
    {
-    "p": "Na lagoa há uma ilha com outra cidade maia, Topoxté. Ela também foi deixada perto do ano 900, mas voltou a ter moradores no século XII e chegou a ser a capital do povo kowoj."
+    "p": "Na lagoa há uma ilha com outra cidade maia, Topoxté. Ela também foi deixada perto do ano 900, mas, segundo a placa do parque, voltou a ter moradores em 1150, com a chegada dos maias cehaché, e foi abandonada de novo em 1400. Outros estudos dizem que foi a capital do povo kowoj."
+   },
+   {
+    "p": "Em Petén, os maias itzá resistiram aos espanhóis por muito mais tempo: só foram conquistados em 1697."
    },
    {
     "h": "Fora da selva"
@@ -1413,7 +1428,7 @@ const ALBUNS=[
   ],
   "artigoFontes": [
    {
-    "nome": "Placas do sítio arqueológico"
+    "nome": "Placas do parque, entre elas a “Línea del tiempo” (SIGAP)"
    },
    {
     "nome": "Wikipédia em inglês, Yaxhá",
