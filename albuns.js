@@ -1393,6 +1393,12 @@ const ALBUNS=[
     "p": "O jogo era também ritual e política. Segundo a placa do parque, o próprio governante jogava para resolver disputas entre cidades rivais, e um ou mais jogadores da equipe perdedora eram sacrificados."
    },
    {
+    "foto": "yaxha-jogo-de-bola.jpg",
+    "legenda": "O jogo de bola do palácio, com a placa que conta a sua história",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
     "h": "O guerreiro da Estela 11"
    },
    {

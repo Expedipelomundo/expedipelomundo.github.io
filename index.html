@@ -104,8 +104,8 @@ es:{lang:'es',site:'Fotos de Expedi',foto:'foto',fotos:'fotos',de:'de',fontes:'F
 const marcas=(c,f)=>document.querySelectorAll(`[data-${c}]`).forEach(e=>f(e,e.dataset[c]));
 marcas('t',(e,k)=>UI.pt[k]=e.textContent);marcas('alt',(e,k)=>UI.pt[k]=e.alt);marcas('aria',(e,k)=>UI.pt[k]=e.getAttribute('aria-label'));
 const ORIG=ALBUNS,guarda=v=>{try{return v?localStorage.setItem('idioma',v):localStorage.getItem('idioma')}catch{}};
-// O artigo é uma lista de blocos: h (título), p (parágrafo) e foto. Só os dois primeiros têm tradução.
-const artigoDe=(a,t)=>{let k=0;return a.artigo?.map(b=>b.foto?b:{[b.h?'h':'p']:t.artigo?.[k++]||b.h||b.p})};
+// O artigo é uma lista de blocos: h (título), p (parágrafo) e foto. A foto é uma do álbum, ou traz legenda e tamanho próprios quando só existe no artigo.
+const artigoDe=(a,t)=>{let k=0;return a.artigo?.map(b=>{const c=['h','p','legenda'].find(c=>b[c]);return c?{...b,[c]:t.artigo?.[k++]||b[c]}:b})};
 // Sem tradução, um texto novo aparece em português.
 const traduz=a=>{const t=(typeof TRADUCOES=='undefined'?{}:TRADUCOES)[idioma]?.[a.id];return t?{...a,nome:t.nome,texto:t.texto,relato:t.relato||a.relato,abertura:t.abertura?.length?t.abertura:a.abertura,fontes:a.fontes?.map((f,k)=>({...f,nome:t.fontes?.[k]||f.nome})),artigo:artigoDe(a,t),artigoFontes:a.artigoFontes?.map((f,k)=>({...f,nome:t.artigoFontes?.[k]||f.nome})),fotos:a.fotos.map(f=>({...f,legenda:t.fotos?.[f.arquivo]||f.legenda}))}:a};
 let idioma=[new URLSearchParams(location.search).get('lang'),guarda()].find(l=>Object.hasOwn(UI,l))||'pt',U=UI[idioma],lista=ORIG;
@@ -170,7 +170,7 @@ const artigo=()=>{
   document.title=`${m} | ${U.site}`;$('nome').textContent=m;$('texto').textContent=at.texto;
   $('artigo').innerHTML=at.artigo.map(b=>{
     if(b.h)return`<h3>${E(b.h)}</h3>`;if(b.p)return`<p>${E(b.p)}</p>`;
-    const f=at.fotos.find(f=>f.arquivo==b.foto);
+    const f=b.legenda?{...b,arquivo:b.foto}:at.fotos.find(f=>f.arquivo==b.foto);
     return`<figure${deitada(f)?'':' class="alta"'}><img src="mini/${E(f.arquivo)}" alt="${E(f.legenda)}" width="${f.largura}" height="${f.altura}" loading="lazy"><figcaption>${E(f.legenda)}</figcaption></figure>`}).join('')+(fo?`<p class="fontes">${U.fontes}: ${fo}.</p>`:'');
   $('prox').innerHTML=`<a href="#viagens">${U.todas}</a><a href="#album-${E(at.id)}">${U.verFotos}</a>`;
 };
