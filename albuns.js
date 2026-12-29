@@ -1351,13 +1351,13 @@ const ALBUNS=[
     "h": "A água verde-azul"
    },
    {
-    "p": "Yaxhá quer dizer “água verde-azul” em maia: yax é o verde-azul, e ha, a água. O nome é antigo de verdade: o arqueólogo David Stuart o reconheceu nos glifos deixados pelos próprios maias."
+    "p": "Yaxhá quer dizer “água verde-azul” em maia: yax é o verde-azul, e ha, a água. O nome é antigo de verdade: o arqueólogo David Stuart o reconheceu nos glifos deixados pelos próprios maias. O glifo da cidade traz a cabeça de um papagaio."
    },
    {
     "h": "De aldeia a cidade"
    },
    {
-    "p": "A linha do tempo exposta no parque começa muito antes da cidade: há vestígios de pólen de milho de entre 1500 e 800 a.C. Por volta de 500 a.C., Yaxhá era um povoado rural."
+    "p": "A linha do tempo exposta no parque começa muito antes da cidade: há vestígios de pólen de milho de entre 1500 e 800 a.C. As placas situam o começo da ocupação entre 600 e 500 a.C., quando Yaxhá era um povoado rural."
    },
    {
     "p": "As grandes pirâmides da Acrópole Norte são de entre 300 a.C. e 100 d.C. Depois vieram a pintura nos muros e a primeira dinastia de governantes, entre os anos 100 e 250."
@@ -1372,6 +1372,9 @@ const ALBUNS=[
     "p": "Yaxhá teve a sua época mais forte entre os anos 250 e 600, e foi abandonada perto do ano 900. Tinha mais de 500 construções, entre templos, palácios, praças e dois campos de jogo de bola."
    },
    {
+    "p": "O governante vivia com a família no Palácio Real, na Acrópole Sul. Em volta do centro moravam os artesãos, os agricultores e quem cuidava da manutenção da cidade."
+   },
+   {
     "p": "O Templo 216 é o mais alto da cidade, com mais de 30 metros. Do topo se vê o sol se pôr sobre a lagoa."
    },
    {
@@ -1379,6 +1382,15 @@ const ALBUNS=[
    },
    {
     "p": "Na Praça A, duas pirâmides iguais ficam frente a frente. Esse tipo de conjunto é típico de Tikal e muito raro fora de lá. O de Yaxhá é do século VIII e parece não ter sido terminado."
+   },
+   {
+    "h": "O jogo de bola"
+   },
+   {
+    "p": "Um dos dois campos fica diante do palácio, e a corte assistia às partidas lá do alto. O espaço é pequeno, e cada equipe teria no máximo três jogadores. A bola de borracha, que representava o sol, era empurrada com os joelhos e os quadris."
+   },
+   {
+    "p": "O jogo era também ritual e política. Segundo a placa do parque, o próprio governante jogava para resolver disputas entre cidades rivais, e um ou mais jogadores da equipe perdedora eram sacrificados."
    },
    {
     "h": "O guerreiro da Estela 11"
@@ -1428,7 +1440,7 @@ const ALBUNS=[
   ],
   "artigoFontes": [
    {
-    "nome": "Placas do parque, entre elas a “Línea del tiempo” (SIGAP)"
+    "nome": "Placas do parque, fotografadas por Expedi (SIGAP)"
    },
    {
     "nome": "Wikipédia em inglês, Yaxhá",
