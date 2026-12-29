@@ -244,10 +244,19 @@ const ALBUNS=[
     "foto": "kuelap-27.jpg"
    },
    {
-    "p": "Algumas casas têm faixas de losangos e zigue-zagues feitas com as próprias pedras da parede. Hoje os muros estão baixos, e as árvores crescem entre eles."
+    "p": "Algumas casas têm faixas de losangos e zigue-zagues feitas com as próprias pedras da parede."
    },
    {
     "foto": "kuelap-11.jpg"
+   },
+   {
+    "p": "Dentro da fortaleza, o que resta das casas são os muros baixos, com árvores entre eles. A casa da foto abaixo fica fora dela e ajuda a imaginar como eram: paredes redondas de pedra e um telhado alto de palha, em forma de cone."
+   },
+   {
+    "foto": "kuelap-casa.jpg",
+    "legenda": "Uma casa redonda com telhado de palha, fora da fortaleza, mostra como era a construção",
+    "largura": 1512,
+    "altura": 2016
    },
    {
     "h": "O Templo Mayor"
