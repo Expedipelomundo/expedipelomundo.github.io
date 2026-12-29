@@ -1,6 +1,339 @@
 // Um bloco por viagem. Cada foto fica em "fotos" (grande) e em "mini" (para a galeria).
 const ALBUNS=[
  {
+  "id": "kuelap",
+  "nome": "Kuélap",
+  "texto": "Região de Amazonas, Peru.",
+  "pais": "PE",
+  "categorias": [
+   "arqueologia"
+  ],
+  "capa": "kuelap-21.jpg",
+  "foco": "50% 50%",
+  "relato": "Fui a pé, pela trilha. Mas também há um teleférico que leva até lá.",
+  "abertura": [
+   "Kuélap é uma cidade de pedra do povo chachapoya, a cerca de 3.000 metros de altitude, no norte do Peru. Segundo a placa do sítio, foi construída por volta do ano 600 e abandonada na segunda metade do século XVI.",
+   "A cidade tem quase 600 metros de comprimento e fica atrás de uma muralha que chega a 19 metros de altura. São só três entradas, e elas se estreitam até deixar passar uma pessoa por vez.",
+   "Lá dentro foram registradas 421 construções, quase todas circulares. Algumas têm faixas de losangos e zigue-zagues feitas com pedras.",
+   "O Templo Mayor tem a forma de um cone de cabeça para baixo e é conhecido também como El Tintero, “o tinteiro”. Dentro dele foram encontrados ossos humanos. Alguns pesquisadores acham que servia ainda para observar o sol.",
+   "Em 1843, o juiz Juan Crisóstomo Nieto, de Chachapoyas, deu a conhecer as ruínas. Em abril de 2022, um trecho da muralha desabou. A muralha sul foi refeita pedra por pedra e voltou a receber visitantes em 2026.",
+   "A trilha é o antigo caminho de ferradura que sobe de Tingo: são 8,9 km, segundo a placa. O teleférico funciona desde 2017 e deixa os visitantes perto da cidade."
+  ],
+  "fontes": [
+   {
+    "nome": "Infobae",
+    "url": "https://www.infobae.com/peru/2026/06/04/kuelap-estrena-circuito-renovado-la-muralla-sur-vuelve-a-recibir-a-turistas-tras-su-colapso-en-2022/"
+   },
+   {
+    "nome": "Placas do sítio arqueológico"
+   },
+   {
+    "nome": "Agência Andina",
+    "url": "https://andina.pe/ingles/noticia-kuelap-monumental-conoce-importancia-esta-joya-cultural-y-turistica-amazonas-878670.aspx"
+   },
+   {
+    "nome": "Wikipédia em inglês",
+    "url": "https://en.wikipedia.org/wiki/Kuelap"
+   }
+  ],
+  "fotos": [
+   {
+    "arquivo": "kuelap-01.jpg",
+    "legenda": "O começo do caminho de ferradura de Tingo a Kuélap",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "kuelap-02.jpg",
+    "legenda": "A placa na entrada de Kuélap, “lugar sagrado”",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "kuelap-03.jpg",
+    "legenda": "A muralha sul, com a plataforma circular no alto e o escoramento à direita",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "kuelap-04.jpg",
+    "legenda": "A entrada em corredor, entre dois muros altos",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "kuelap-05.jpg",
+    "legenda": "Losangos de pedra na parede de uma casa circular",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "kuelap-06.jpg",
+    "legenda": "O Templo Mayor, mais largo no alto do que na base",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "kuelap-07.jpg",
+    "legenda": "Árvores crescem sobre uma construção circular",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "kuelap-08.jpg",
+    "legenda": "Muros em vários níveis dentro da cidade",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "kuelap-09.jpg",
+    "legenda": "As casas circulares de Kuélap",
+    "largura": 2536,
+    "altura": 897,
+    "destaque": true
+   },
+   {
+    "arquivo": "kuelap-10.jpg",
+    "legenda": "O caminho entre as árvores, na beira da montanha",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "kuelap-11.jpg",
+    "legenda": "Uma faixa de losangos dá a volta na construção",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "kuelap-12.jpg",
+    "legenda": "As pedras da muralha, vistas de perto",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "kuelap-13.jpg",
+    "legenda": "A muralha faz a curva, com árvores no topo",
+    "largura": 2576,
+    "altura": 1160,
+    "destaque": true
+   },
+   {
+    "arquivo": "kuelap-14.jpg",
+    "legenda": "O caminho passa ao pé da muralha",
+    "largura": 2576,
+    "altura": 1213,
+    "destaque": true
+   },
+   {
+    "arquivo": "kuelap-15.jpg",
+    "legenda": "Casas circulares com desenhos em zigue-zague, acima do vale",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "kuelap-16.jpg",
+    "legenda": "A base decorada de uma casa, com as montanhas ao fundo",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "kuelap-17.jpg",
+    "legenda": "A passarela de madeira atravessa as ruínas",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "kuelap-18.jpg",
+    "legenda": "A passarela sobe entre as casas e as árvores",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "kuelap-19.jpg",
+    "legenda": "Um passeio entre os muros da cidade",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "kuelap-20.jpg",
+    "legenda": "Uma casa circular sozinha no gramado, diante do vale",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "kuelap-21.jpg",
+    "legenda": "Por dentro da casa circular, sob as nuvens",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "kuelap-22.jpg",
+    "legenda": "A passarela e uma muralha alta entre as árvores",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "kuelap-23.jpg",
+    "legenda": "A muralha atrás das árvores e das pedras caídas",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "kuelap-24.jpg",
+    "legenda": "Muros escorados na beira da montanha",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "kuelap-25.jpg",
+    "legenda": "A escada sobe até uma entrada estreita na muralha",
+    "largura": 2016,
+    "altura": 1512
+   },
+   {
+    "arquivo": "kuelap-26.jpg",
+    "legenda": "A escada dentro da entrada, espremida entre as muralhas",
+    "largura": 1512,
+    "altura": 2016
+   },
+   {
+    "arquivo": "kuelap-27.jpg",
+    "legenda": "Duas casas circulares lado a lado, cada uma com o seu desenho de pedra",
+    "largura": 2576,
+    "altura": 1533
+   }
+  ],
+  "artigo": [
+   {
+    "p": "Kuélap é uma cidade de pedra no alto de uma montanha do norte do Peru, a cerca de 3.000 metros de altitude, acima do vale do rio Utcubamba. Foi a grande obra dos chachapoyas, um povo das florestas de neblina, na encosta amazônica dos Andes."
+   },
+   {
+    "foto": "kuelap-13.jpg"
+   },
+   {
+    "h": "O povo das nuvens"
+   },
+   {
+    "p": "Ninguém sabe como os chachapoyas chamavam a si mesmos. O nome que conhecemos foi dado pelos incas e viria do quéchua “sach’a phuyu”, floresta de nuvens. Daí o apelido de “guerreiros das nuvens”."
+   },
+   {
+    "p": "As datas de Kuélap mudam conforme a fonte. A placa do sítio diz que a construção começou por volta do ano 600 e reuniu milhares de trabalhadores. Outros estudos encontram gente no lugar já nessa época, mas põem a maior parte das construções entre 900 e 1100."
+   },
+   {
+    "h": "A muralha e as três entradas"
+   },
+   {
+    "p": "A cidade tem quase 600 metros de comprimento e cerca de 110 metros de largura. A muralha que a cerca chega a 19 metros de altura, com blocos de até 3 toneladas."
+   },
+   {
+    "foto": "kuelap-26.jpg"
+   },
+   {
+    "p": "Só há três entradas, duas a leste e uma a oeste. São corredores altos que vão se fechando até deixar passar uma pessoa por vez. Em algumas pedras há rostos, serpentes e animais míticos gravados."
+   },
+   {
+    "p": "Por causa desses muros, Kuélap ficou conhecida como fortaleza. Mas a muralha também guardava os mortos: até 2010, os arqueólogos já tinham encontrado ali entre 300 e 350 sepultamentos. Muitos ossos foram levados de outros lugares para dentro dos muros, em um ritual. A placa descreve a cidade como um centro político, administrativo e religioso."
+   },
+   {
+    "h": "As casas redondas"
+   },
+   {
+    "p": "Lá dentro foram registradas 421 construções, e só cinco não são circulares. Calcula-se que cerca de 3.000 pessoas podem ter vivido na cidade."
+   },
+   {
+    "foto": "kuelap-27.jpg"
+   },
+   {
+    "p": "Algumas casas têm faixas de losangos e zigue-zagues feitas com as próprias pedras da parede. Hoje os muros estão baixos, e as árvores crescem entre eles."
+   },
+   {
+    "foto": "kuelap-11.jpg"
+   },
+   {
+    "h": "O Templo Mayor"
+   },
+   {
+    "p": "No sudoeste da cidade fica a construção mais estranha de Kuélap: uma torre de 5,5 metros de altura, mais larga no alto do que na base. Pela forma, ganhou o nome de El Tintero, “o tinteiro”. Ossos humanos foram encontrados dentro dela, e alguns pesquisadores acham que servia também para observar o sol."
+   },
+   {
+    "foto": "kuelap-06.jpg"
+   },
+   {
+    "h": "Os incas, os espanhóis e o fim"
+   },
+   {
+    "p": "Por volta de 1475, os incas de Túpac Yupanqui conquistaram os chachapoyas, que se rebelaram várias vezes depois disso. As poucas construções retangulares do centro de Kuélap são dessa época."
+   },
+   {
+    "p": "Quando os espanhóis chegaram, muitos chachapoyas ficaram do lado deles, contra os incas. As doenças e a pobreza vieram em seguida. Kuélap foi abandonada na segunda metade do século XVI, por volta de 1570."
+   },
+   {
+    "h": "De volta ao mapa"
+   },
+   {
+    "p": "Em 31 de janeiro de 1843, o juiz Juan Crisóstomo Nieto, de Chachapoyas, visitou as ruínas e deu a notícia ao país."
+   },
+   {
+    "p": "Em abril de 2022, depois de anos de alerta sobre rachaduras e umidade, um trecho da muralha sul desabou. Kuélap reabriu em agosto de 2023. A muralha foi refeita pedra por pedra: cada bloco recebeu um código e voltou ao lugar com a ajuda de fotos antigas. Desde meados de 2026, esse trecho faz parte da visita outra vez."
+   },
+   {
+    "foto": "kuelap-03.jpg"
+   },
+   {
+    "p": "Em outubro de 2026, a National Geographic pôs Kuélap na lista dos melhores destinos do mundo para visitar em 2027."
+   },
+   {
+    "h": "Como chegar: a pé ou de teleférico"
+   },
+   {
+    "p": "Expedi foi a pé, pela trilha. É o antigo caminho de ferradura que sai de Tingo, com 8,9 km segundo a placa. Tingo fica a cerca de 1.800 metros de altitude, então são por volta de 1.200 metros de subida."
+   },
+   {
+    "foto": "kuelap-01.jpg"
+   },
+   {
+    "p": "A outra opção é o teleférico, aberto em março de 2017. A viagem sai de Nuevo Tingo, dura uns 20 minutos e termina a cerca de 2 km das ruínas. Em 2026, ele costumava funcionar de terça a domingo, com pausas para manutenção ou por mau tempo. Vale confirmar antes de ir."
+   }
+  ],
+  "artigoFontes": [
+   {
+    "nome": "Placas do sítio arqueológico"
+   },
+   {
+    "nome": "Agência Andina: Kuélap",
+    "url": "https://andina.pe/ingles/noticia-kuelap-monumental-conoce-importancia-esta-joya-cultural-y-turistica-amazonas-878670.aspx"
+   },
+   {
+    "nome": "RPP: os sepultamentos na muralha",
+    "url": "https://rpp.pe/peru/actualidad/murallas-de-kuelap-fueron-espacios-funerarios-de-los-chachapoyas-noticia-267476"
+   },
+   {
+    "nome": "Infobae: a restauração da muralha sul",
+    "url": "https://www.infobae.com/peru/2026/05/11/restauran-kuelap-al-100-asi-se-reconstruyo-la-muralla-sur-que-ocultaba-tesoros-milenarios-de-los-chachapoyas/"
+   },
+   {
+    "nome": "Infobae: a reabertura do trecho em 2026",
+    "url": "https://www.infobae.com/peru/2026/06/04/kuelap-estrena-circuito-renovado-la-muralla-sur-vuelve-a-recibir-a-turistas-tras-su-colapso-en-2022/"
+   },
+   {
+    "nome": "El Peruano: a lista da National Geographic",
+    "url": "https://elperuano.pe/noticia/307209-national-geographic-incluye-a-kuelap-entre-los-mejores-destinos-del-mundo-para-visitar-en-2027"
+   },
+   {
+    "nome": "Travel1 Tours: o teleférico em 2026",
+    "url": "https://travel1tours.com/kuelap/"
+   },
+   {
+    "nome": "Wikipédia em inglês: Kuélap",
+    "url": "https://en.wikipedia.org/wiki/Kuelap"
+   },
+   {
+    "nome": "Wikipédia em inglês: os chachapoyas",
+    "url": "https://en.wikipedia.org/wiki/Chachapoya_culture"
+   }
+  ]
+ },
+ {
   "id": "choquequirao",
   "nome": "Choquequirao",
   "texto": "Região de Cusco, Peru.",
