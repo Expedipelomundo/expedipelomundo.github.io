@@ -312,7 +312,7 @@ const TRADUCOES={
     "Temple 216 is the tallest in the city, at more than 30 meters. From the top you can watch the sun set over the lake.",
     "In Plaza A, two matching pyramids face each other. This kind of complex is typical of Tikal and very rare anywhere else. The one at Yaxhá dates from the eighth century and seems never to have been finished.",
     "The ball game",
-    "One of the two courts is in front of the palace, and the court watched the matches from above. The space is small, and each team would have had no more than three players. The rubber ball, which represented the sun, was struck with the knees and hips.",
+    "One of the two courts is in front of the palace, and the royal family and nobles watched the matches from above. The space is small, and each team would have had no more than three players. The rubber ball, which represented the sun, was struck with the knees and hips.",
     "The game was also ritual and politics. According to the park sign, the ruler himself played to settle disputes between rival cities, and one or more players from the losing team were sacrificed.",
     "The warrior on Stela 11",
     "As in Tikal, there are signs of influence from Teotihuacan, the great city of central Mexico. Stela 11 shows a warrior dressed as Tlaloc, the rain god. It dates from between 250 and 600, the same period as stelae 2, 4 and 32.",
