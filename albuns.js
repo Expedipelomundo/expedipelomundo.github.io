@@ -1546,6 +1546,13 @@ const ALBUNS=[
     "altura": 2016
    },
    {
+    "arquivo": "tikal-34.jpg",
+    "legenda": "A Grande Praça, com o Templo I ao centro e a Acrópole Norte à esquerda",
+    "largura": 2576,
+    "altura": 1151,
+    "destaque": true
+   },
+   {
     "arquivo": "tikal-27.jpg",
     "legenda": "O Templo I e a sua escadaria",
     "largura": 1512,
